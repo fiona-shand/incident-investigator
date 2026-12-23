@@ -10,6 +10,7 @@ from pathlib import Path
 from claude_agent_sdk import ClaudeSDKError
 
 from investigator.agent import ROOT, Investigation, InvestigationError, investigate
+from lab.hard import find_case
 
 
 def load_env(path: Path) -> None:
@@ -48,7 +49,7 @@ def main() -> None:
     load_env(ROOT / ".env")
     if not os.environ.get("ANTHROPIC_API_KEY"):
         sys.exit("ANTHROPIC_API_KEY is not set. Copy .env.example to .env and add your key.")
-    case = Path(args.case) if Path(args.case).is_dir() else ROOT / "cases" / args.case
+    case = Path(args.case) if Path(args.case).is_dir() else find_case(args.case)
     run_dir = ROOT / "runs" / f"{datetime.now():%Y%m%d-%H%M%S}-{case.name}"
     try:
         result = asyncio.run(investigate(case, run_dir))

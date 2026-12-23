@@ -1,10 +1,15 @@
 """Reads one saved case. Knows nothing about answers, and never writes."""
 
 import json
+import math
+from collections import Counter
 from datetime import datetime
 from pathlib import Path
 
 LEVELS = ("info", "warning", "error")
+MOST_POINTS = 24
+MOST_GROUPS = 40
+COMMON_FIELDS = {"ref", "time", "service", "level", "request_id", "message", "note"}
 
 
 class BadRequest(ValueError):
@@ -75,10 +80,9 @@ class CaseStore:
                              for name, about in self.services.items()}}
 
     def search_logs(self, service=None, level=None, contains=None, request_id=None,
-                    start=None, end=None, limit=30) -> dict:
+                    start=None, end=None, limit=15) -> dict:
         self._check_service(service)
-        if level is not None and level not in LEVELS:
-            raise BadRequest(f"unknown level '{level}'. Use one of: {', '.join(LEVELS)}")
+        self._check_level(level)
         in_window = self._window(start, end)
         text = contains.lower() if contains else None
         return page([line for line in self.logs
@@ -95,10 +99,55 @@ class CaseStore:
         if metric not in self.metrics[service]:
             raise BadRequest(f"'{service}' has no metric '{metric}'. Use one of: {', '.join(self.metrics[service])}")
         in_window = self._window(start, end)
-        points = [{"ref": f"metric:{service}:{metric}:{number}", **point}
-                  for number, point in enumerate(self.metrics[service][metric], 1)]
-        return {"service": service, "metric": metric,
-                **page([point for point in points if in_window(point["time"])], 200, 200)}
+        points = [(f"metric:{service}:{metric}:{number}", point["time"], point["value"])
+                  for number, point in enumerate(self.metrics[service][metric], 1) if in_window(point["time"])]
+        # Long ranges are shortened by keeping the highest point in each step, so a spike still shows.
+        step = max(1, math.ceil(len(points) / MOST_POINTS))
+        kept = [max(points[i:i + step], key=lambda point: point[2] or 0) for i in range(0, len(points), step)]
+        result = {"service": service, "metric": metric, "format": "ref time value",
+                  "points": [f"{ref} {time[:19]} {value}" for ref, time, value in kept]}
+        if step > 1:
+            result["note"] = f"The highest of every {step} points. Give start and end to see every point."
+        return result
+
+    def count_logs(self, service=None, level=None, start=None, end=None) -> dict:
+        """Group similar lines and count them over time: the quickest way to see what changed."""
+        self._check_service(service)
+        self._check_level(level)
+        in_window = self._window(start, end)
+        lines = [line for line in self.logs if (service is None or line["service"] == service)
+                 and (level is None or line["level"] == level) and in_window(line["time"])]
+        if not lines:
+            return page([], MOST_GROUPS, MOST_GROUPS)
+        first = datetime.fromisoformat(lines[0]["time"]).timestamp()
+        width = max(1, (datetime.fromisoformat(lines[-1]["time"]).timestamp() - first) / 12)
+        groups: dict[tuple, list[dict]] = {}
+        for line in lines:
+            groups.setdefault(self._kind(line), []).append(line)
+        found = []
+        for (name, severity, message, detail), members in groups.items():
+            counts = Counter(min(11, int((datetime.fromisoformat(m["time"]).timestamp() - first) / width))
+                             for m in members)
+            found.append({"service": name, "level": severity, "message": message, **dict(detail),
+                          "count": len(members), "over_time": [counts[i] for i in range(12)],
+                          "first": {"ref": members[0]["ref"], "time": members[0]["time"]},
+                          "last": {"ref": members[-1]["ref"], "time": members[-1]["time"]}})
+        severity = {"error": 0, "warning": 1, "info": 2}
+        found.sort(key=lambda group: (severity[group["level"]], -group["count"]))
+        return {"over_time_covers": [lines[0]["time"], lines[-1]["time"]], **page(found[:MOST_GROUPS], MOST_GROUPS,
+                                                                                  MOST_GROUPS)}
+
+    @staticmethod
+    def _kind(line: dict) -> tuple:
+        """Lines are alike if they differ only in who, when and how long."""
+        detail = tuple((key, value) for key, value in line.items()
+                       if key not in COMMON_FIELDS and (isinstance(value, str) or key.endswith("status")))
+        return line["service"], line["level"], line["message"], detail
+
+    @staticmethod
+    def _check_level(level: str | None) -> None:
+        if level is not None and level not in LEVELS:
+            raise BadRequest(f"unknown level '{level}'. Use one of: {', '.join(LEVELS)}")
 
     def refs(self) -> set[str]:
         """Every piece of evidence that exists, used to catch invented citations."""

@@ -2,6 +2,7 @@
 
     python -m evals                          # ten tuning cases, agent and baseline, once each
     python -m evals --set heldout --repeats 3 --save final
+    python -m evals --set hard --model claude-haiku-5-5
     python -m evals --cases case-03 --mode agent
 """
 
@@ -21,6 +22,8 @@ from evals.score import Score, score, summary
 from investigator.__main__ import load_env
 from investigator.agent import ROOT, InvestigationError, investigate
 from lab.faults import CASES as TUNING
+from lab.hard import CASES as HARD
+from lab.hard import answer_to, find_case
 
 LABELS = {"agent": "Agent with tools", "baseline": "Baseline: one prompt, no tools"}
 
@@ -57,6 +60,10 @@ def write_report(scores: list[Score], about: dict) -> str:
         "## By case", table(per_case, ["Case", *[LABELS[mode] for mode in modes]])]) + "\n"
 
 
+def set_of(case: str) -> str:
+    return "tuning" if case in TUNING else "hard" if case in HARD else "heldout"
+
+
 def commit() -> str:
     def git(*args):
         return subprocess.run(["git", *args], cwd=ROOT, capture_output=True, text=True).stdout.strip()
@@ -68,13 +75,13 @@ async def run(cases: list[str], modes: list[str], repeats: int, max_usd: float, 
     """Returns the scores, and why it stopped early if it did."""
     scores, spent = [], 0.0
     for case in cases:
-        answer = json.loads((ROOT / "answers" / f"{case}.json").read_text())
+        answer, folder = answer_to(case), find_case(case)
         for mode in modes:
             for attempt in range(1, repeats + 1):
                 if spent >= max_usd:
                     return scores, "it reached the spending limit"
                 try:
-                    result = await investigate(ROOT / "cases" / case, out / "runs" / f"{case}-{mode}-{attempt}",
+                    result = await investigate(folder, out / "runs" / f"{case}-{mode}-{attempt}",
                                                baseline=mode == "baseline")
                 except (InvestigationError, ClaudeSDKError) as error:
                     return scores, f"Claude could not be reached: {error}"
@@ -91,19 +98,22 @@ async def run(cases: list[str], modes: list[str], repeats: int, max_usd: float, 
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("--set", choices=["tuning", "heldout"], default="tuning")
+    parser.add_argument("--set", choices=["tuning", "hard", "heldout"], default="tuning")
     parser.add_argument("--cases", nargs="+", help="run only these cases")
     parser.add_argument("--mode", choices=["agent", "baseline", "both"], default="both")
     parser.add_argument("--repeats", type=int, default=1)
     parser.add_argument("--max-usd", type=float, default=5, help="stop starting new runs after this much")
+    parser.add_argument("--model", help="use this model for the agent and the baseline")
     parser.add_argument("--save", metavar="NAME", help="keep the table in evals/results/NAME.md, to commit")
     args = parser.parse_args()
     load_env(ROOT / ".env")
+    if args.model:
+        os.environ["INVESTIGATOR_MODEL"] = args.model
     if not os.environ.get("ANTHROPIC_API_KEY"):
         sys.exit("ANTHROPIC_API_KEY is not set. Copy .env.example to .env and add your key.")
 
-    saved = sorted(path.name for path in (ROOT / "cases").glob("case-*"))
-    cases = args.cases or [case for case in saved if (case in TUNING) == (args.set == "tuning")]
+    saved = [*sorted(path.name for path in (ROOT / "cases").glob("case-*")), *HARD]
+    cases = args.cases or [case for case in saved if set_of(case) == args.set]
     if missing := [case for case in cases if case not in saved]:
         sys.exit(f"not recorded yet: {', '.join(missing)}")
     if not cases:

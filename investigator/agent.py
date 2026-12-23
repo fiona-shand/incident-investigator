@@ -20,8 +20,9 @@ from investigator.report import Report, citation_problems
 ROOT = Path(__file__).resolve().parent.parent
 SERVER = "evidence"
 TOOLS = [f"mcp__{SERVER}__{name}" for name in
-         ("list_alerts", "list_deploys", "get_service_map", "search_logs", "get_metrics")]
-REF = re.compile(r'"ref":\s*"([^"]+)"')
+         ("list_alerts", "list_deploys", "get_service_map", "count_logs", "search_logs",
+          "get_metrics")]
+REF = re.compile(r'"((?:log|metric|deploy|alert):[\w-]+(?::[\w-]+)*)(?=[" ])')
 
 GOAL = """Find the root cause, not the loudest symptom. The service that raised an alert is often only
 passing on a failure from a service it calls."""
@@ -39,6 +40,7 @@ SYSTEM_PROMPT = f"""You investigate incidents in a small online shop, using read
 
 How to work:
 - Start with the alerts, the service map and the deploys.
+- Count the warnings and errors to see which are new. Some are always there and mean nothing.
 - Follow a few failing requests across services by request ID.
 - Compare before and after. A deploy close in time is a lead, not proof: find evidence of how it
   caused the failure.
@@ -109,7 +111,8 @@ async def investigate(case: Path, run_dir: Path, baseline: bool = False) -> Inve
             trace.write(json.dumps({"at_s": round(time.monotonic() - started, 2), "kind": kind, **details}) + "\n")
             trace.flush()
 
-        prompt = "Look into this case: someone was worried about the shop. What happened, if anything?"
+        prompt = f"Look into this report: \"{store.info.get('reported', 'Something may be wrong with the shop.')}\""
+        prompt += " What happened, if anything?"
         if baseline:
             prompt += "\n\n" + everything_at_once(store)
         seen = set(REF.findall(prompt))

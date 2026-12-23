@@ -47,9 +47,19 @@ def build_server(store: CaseStore) -> MCPServer:
         return answer(store.get_service_map)
 
     @server.tool(annotations=READ_ONLY)
+    def count_logs(service: str | None = None, level: str | None = None, start: str | None = None,
+                   end: str | None = None) -> dict[str, Any]:
+        """Group similar log lines and count them. Start here before searching.
+
+        over_time splits the period into 12 equal parts, so you can tell a new problem from an
+        error that is always there. Each group gives its first and last line to cite. Filters
+        work as in search_logs."""
+        return answer(store.count_logs, service, level, start, end)
+
+    @server.tool(annotations=READ_ONLY)
     def search_logs(service: str | None = None, level: str | None = None, contains: str | None = None,
                     request_id: str | None = None, start: str | None = None, end: str | None = None,
-                    limit: int = 30) -> dict[str, Any]:
+                    limit: int = 15) -> dict[str, Any]:
         """Search log lines, oldest first. All filters are optional and combine.
 
         level is info, warning or error. contains matches any text, ignoring case.
@@ -60,7 +70,7 @@ def build_server(store: CaseStore) -> MCPServer:
     @server.tool(annotations=READ_ONLY)
     def get_metrics(service: str, metric: str, start: str | None = None,
                     end: str | None = None) -> dict[str, Any]:
-        """Get one metric for one service in 5-second steps.
+        """Get one metric for one service over time. Long ranges show the highest value in each step.
 
         Every service has request_count, failure_rate (5xx responses), rejection_rate (4xx
         responses) and p95_ms. Rates run from 0 to 1. Some services have more, such as memory or

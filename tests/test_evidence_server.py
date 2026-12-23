@@ -45,6 +45,25 @@ def test_long_results_say_they_were_cut(store):
     assert found["truncated"] and found["total"] > 10 and "Narrow the filters" in found["note"]
 
 
+def test_counting_shows_when_a_problem_began(store):
+    rejected = store.count_logs(service="payments", level="warning")["results"]
+    assert len(rejected) == 1 and rejected[0]["count"] == rejected[0]["over_time"][0] + sum(
+        rejected[0]["over_time"][1:])
+    everything = store.count_logs()["results"]
+    started = next(group for group in everything if group["message"] == "charge accepted")
+    assert started["over_time"][0] > 0 and started["over_time"][-1] == 0
+
+
+def test_long_metrics_are_shortened_but_keep_their_peak():
+    from lab.hard import find_case
+    hard = CaseStore(find_case("hard-01"))
+    shown = hard.get_metrics("web", "failure_rate")
+    peak = max(point["value"] for point in hard.metrics["web"]["failure_rate"])
+    assert len(shown["points"]) <= 24 and "highest of every" in shown["note"]
+    assert max(float(point.split()[2]) for point in shown["points"]) == peak
+    assert {point.split()[0] for point in shown["points"]} <= hard.refs()
+
+
 def test_no_matches_is_an_empty_result(store):
     found = store.search_logs(contains="text that is not there")
     assert found == {"returned": 0, "total": 0, "truncated": False, "results": []}
@@ -52,10 +71,11 @@ def test_no_matches_is_an_empty_result(store):
 
 def test_time_window(store):
     deploy = store.list_deploys()["results"][1]["time"]
-    before = store.get_metrics("payments", "rejection_rate", end=deploy)["results"]
-    after = store.get_metrics("payments", "rejection_rate", start=deploy)["results"]
-    assert max(p["value"] for p in before[:-1]) < 0.2
-    assert min(p["value"] for p in after[1:]) == 1
+    def values(**window):
+        points = store.get_metrics("payments", "rejection_rate", **window)["points"]
+        return [float(point.split()[2]) for point in points]
+    assert max(values(end=deploy)[:-1]) < 0.2
+    assert min(values(start=deploy)[1:]) == 1
 
 
 @pytest.mark.parametrize("arguments, message", [
@@ -93,7 +113,7 @@ def test_any_mcp_client_can_use_the_server():
 
     tools, good, bad = asyncio.run(go())
     assert {t.name for t in tools} == {"list_alerts", "list_deploys", "get_service_map",
-                                       "search_logs", "get_metrics"}
+                                       "count_logs", "search_logs", "get_metrics"}
     assert all(t.annotations.read_only_hint for t in tools)
     assert json.loads(good.content[0].text)["total"] == 2
     assert bad.is_error and "Use one of: web, payments, stock, database, cardnet" in bad.content[0].text

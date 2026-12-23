@@ -7,8 +7,18 @@ on:
       cases:
         description: What to run
         type: choice
-        options: [one case, all ten]
-        default: one case
+        options: [one small case, ten small cases, one hard case, twelve hard cases]
+        default: one hard case
+      model:
+        description: Model for both the agent and the baseline
+        type: choice
+        options: [claude-haiku-5-5, claude-sonnet-5-6]
+        default: claude-haiku-5-5
+      repeats:
+        description: Times to run each case
+        type: choice
+        options: ["1", "2", "3"]
+        default: "1"
       max_usd:
         description: Stop starting new runs after this many dollars
         type: choice
@@ -37,9 +47,16 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           CASES: ${{ inputs.cases }}
           MAX_USD: ${{ inputs.max_usd }}
+          MODEL: ${{ inputs.model }}
+          REPEATS: ${{ inputs.repeats }}
         run: |
-          if [ "$CASES" = "one case" ]; then set -- --cases case-01; else set --; fi
-          .venv/bin/python -m evals "$@" --max-usd "$MAX_USD"
+          case "$CASES" in
+            "one small case") set -- --cases case-01 ;;
+            "ten small cases") set -- --set tuning ;;
+            "one hard case") set -- --cases hard-01 ;;
+            "twelve hard cases") set -- --set hard ;;
+          esac
+          .venv/bin/python -m evals "$@" --model "$MODEL" --repeats "$REPEATS" --max-usd "$MAX_USD"
       - name: Show the results table
         if: always()
         run: cat runs/eval-*/results.md >> "$GITHUB_STEP_SUMMARY" || echo "No results"
