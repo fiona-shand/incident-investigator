@@ -6,6 +6,9 @@ I break the shop on purpose, save what an engineer would have seen (logs, metric
 deploys), then ask the agent for the cause. It can only look: it has six read-only tools and
 no way to change anything. Code then checks that every piece of evidence it cites is real.
 
+**[Demo page](demo/):** pick an incident, guess the cause, then step through what the agent did. It replays
+saved runs, so it needs no key. To see it locally: `python3 -m http.server -d demo`.
+
 ## Results so far
 
 Is an agent with tools better than one good prompt? **Not yet shown.** They tie, three times.
@@ -60,6 +63,7 @@ fault script ──► demo shop ──► case folder ──► MCP server ─�
 | `evidence_server/` | The MCP server. Works with any MCP client, not only this agent |
 | `investigator/` | The agent, the baseline it has to beat, the report format and the citation check |
 | `evals/` | Runs the cases and scores the reports |
+| `demo/` | The demo page, and the script that fills it from a finished eval |
 | `.claude/skills/investigate/` | A Claude Code skill to run a case and review its report |
 | `cases/`, `answers/` | Saved evidence, and the right answers kept apart from it |
 
