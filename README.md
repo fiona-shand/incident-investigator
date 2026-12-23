@@ -6,8 +6,8 @@ I break the shop on purpose, save what an engineer would have seen (logs, metric
 deploys), then ask the agent for the cause. It can only look: it has five read-only tools and
 no way to change anything. Code then checks that every piece of evidence it cites is real.
 
-> **Status: step 1 of 5.** One case works from start to finish. There is no accuracy score yet.
-> The 30-case eval comes next, and its results will go here, including the misses.
+> **Status: the eval is built but hasn't been run yet, so there is no accuracy score.** Ten tuning
+> cases, a scorer and a baseline are ready. Results will go here, including the misses.
 
 ## Try it
 
@@ -17,10 +17,11 @@ You need Python 3.11+, Docker, and an [Anthropic API key](https://console.anthro
 make setup
 make test                      # free, no key needed
 cp .env.example .env           # then add your key
-make investigate CASE=case-01  # uses your key; stops at about $0.50
+make investigate CASE=case-01  # one case; stops at about $0.50
+make eval                      # all ten, agent and baseline; stops at about $5
 ```
 
-The case is already saved in this repo, so Docker is only needed to run the shop (`make up`)
+The cases are already saved in this repo, so Docker is only needed to run the shop (`make up`)
 or record a case again (`make record`).
 
 ## How it works
@@ -29,26 +30,37 @@ or record a case again (`make record`).
 fault script ──► demo shop ──► case folder ──► MCP server ──► agent ──► report
      │        web, payments,   logs, metrics,   5 read-only   Claude       │
      │        stock, Postgres  alerts, deploys  tools         Agent SDK    ▼
-     └───────────────► answer key (the agent never sees it) ─────► scorer (step 2)
+     └───────────────► answer key (the agent never sees it) ───────────► scorer
 ```
 
 | Folder | What it does |
 | --- | --- |
-| `shop/` | The demo shop: three FastAPI services and Postgres |
+| `shop/` | The demo shop: three FastAPI services, Postgres and a pretend outside card provider |
 | `lab/` | Sends traffic, breaks the shop and saves the evidence |
 | `evidence_server/` | The MCP server. Works with any MCP client, not only this agent |
-| `investigator/` | The agent, its report format and the citation check |
+| `investigator/` | The agent, the baseline it has to beat, the report format and the citation check |
+| `evals/` | Runs the cases and scores the reports |
 | `cases/`, `answers/` | Saved evidence, and the right answers kept apart from it |
 
-## The first case
+## The cases
 
-Payments 1.5.0 renames a field that web still sends, so every payment is rejected. The case is
-built to mislead:
+The failures are real: the recorder starts the services, sends customer traffic, and makes one thing
+go wrong. In most cases the obvious suspect is innocent.
 
-- **Web raises the only alert.** Payments, the real cause, never reports a failure of its own.
-  It answers "invalid request", which counts as a rejection.
-- **A harmless stock deploy goes out first**, and its restart causes a short, real burst of errors.
-- **The deploy note doesn't give it away.** It says "Align money fields with the shared style guide".
+| Case | What the agent sees first | What makes it hard |
+| --- | --- | --- |
+| 1 | Web checkout fails | The guilty service reports no failures of its own |
+| 2 | Everything slows as traffic grows | The real cause shipped half a minute earlier and looked harmless |
+| 3 | Pages are slow | Two deploys land five seconds apart |
+| 4 | Payments are refused | No deploy anywhere near it |
+| 5 | Payments time out | The slow part is outside our systems |
+| 6 | A service keeps restarting | It never logs why |
+| 7 | One service is overloaded | Customer traffic is flat |
+| 8 | Receipts can't be saved | The error isn't the root cause |
+| 9 | A traffic alert fires | Nothing is wrong |
+| 10 | Checkout fails | The logs that would explain it are missing |
+
+The full answers are in `lab/faults.py` and `answers/`.
 
 ## Design decisions
 
@@ -60,6 +72,9 @@ built to mislead:
   This catches invented evidence. It doesn't prove the reasoning is right, which is what evals are for.
 - **Causes come from a fixed list**, so scoring needs no AI judge. The list also gives the agent a
   hint, which is a fair criticism of the score.
+- **The baseline gets a fair chance.** It has the same model, rules and report format, and sees every
+  metric plus up to 200 log lines, errors first. If the agent can't beat that, the tools aren't earning
+  their cost.
 - **"Not enough evidence" is a valid answer.** A confident wrong cause is worse than an honest gap.
 
 ## Guardrails
@@ -77,12 +92,14 @@ Every run saves its tool calls, results, time and cost in `runs/`.
 `make test` includes a full run against a scripted stand-in for Claude. That proves the parts fit
 together. It says nothing about how well the agent reasons.
 
+## Known limits
+
+- The shop is small and each case has one fault. Real incidents are messier.
+- Some faults are simulated: the "disk" is a size limit in code, the memory limit is enforced by the
+  service itself, and the card provider is a stand-in.
+- The cases here were recorded with local processes. The Docker setup is checked for valid
+  configuration but hasn't had a full recording run yet.
+
 ## What's next
 
-1. ~~One case, start to finish~~
-2. Ten tuning cases, a scorer, and a baseline with no tools
-3. Fix the most common failure and rerun
-4. Final score on 20 held-back cases
-5. Where it fails, a demo recording and a Claude skill
-
-Built with Claude's help.
+See [docs/plan.md](docs/plan.md). Built with Claude's help.
