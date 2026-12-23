@@ -5,7 +5,6 @@ from datetime import datetime
 from pathlib import Path
 
 LEVELS = ("info", "warning", "error")
-METRICS = ("request_count", "failure_rate", "rejection_rate", "p95_ms")
 
 
 class BadRequest(ValueError):
@@ -72,7 +71,8 @@ class CaseStore:
         return page(self.deploys, 50, 50)
 
     def get_service_map(self) -> dict:
-        return {"services": self.services}
+        return {"services": {name: {**about, "metrics": list(self.metrics.get(name, {}))}
+                             for name, about in self.services.items()}}
 
     def search_logs(self, service=None, level=None, contains=None, request_id=None,
                     start=None, end=None, limit=30) -> dict:
@@ -90,10 +90,10 @@ class CaseStore:
 
     def get_metrics(self, service: str, metric: str, start=None, end=None) -> dict:
         self._check_service(service)
-        if metric not in METRICS:
-            raise BadRequest(f"unknown metric '{metric}'. Use one of: {', '.join(METRICS)}")
         if service not in self.metrics:
             raise BadRequest(f"no metrics were recorded for '{service}'")
+        if metric not in self.metrics[service]:
+            raise BadRequest(f"'{service}' has no metric '{metric}'. Use one of: {', '.join(self.metrics[service])}")
         in_window = self._window(start, end)
         points = [{"ref": f"metric:{service}:{metric}:{number}", **point}
                   for number, point in enumerate(self.metrics[service][metric], 1)]

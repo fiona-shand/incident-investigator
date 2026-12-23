@@ -43,7 +43,7 @@ def build_server(store: CaseStore) -> MCPServer:
 
     @server.tool(annotations=READ_ONLY)
     def get_service_map() -> dict[str, Any]:
-        """Show each service, what it does and which services it calls."""
+        """Show each service, what it does, which services it calls and which metrics it has."""
         return answer(store.get_service_map)
 
     @server.tool(annotations=READ_ONLY)
@@ -62,8 +62,9 @@ def build_server(store: CaseStore) -> MCPServer:
                     end: str | None = None) -> dict[str, Any]:
         """Get one metric for one service in 5-second steps.
 
-        metric is request_count, failure_rate (5xx responses), rejection_rate (4xx responses)
-        or p95_ms. Rates run from 0 to 1."""
+        Every service has request_count, failure_rate (5xx responses), rejection_rate (4xx
+        responses) and p95_ms. Rates run from 0 to 1. Some services have more, such as memory or
+        disk: get_service_map lists them."""
         return answer(store.get_metrics, service, metric, start, end)
 
     return server

@@ -38,8 +38,11 @@ class RuledOut(Strict):
 
 class Report(Strict):
     status: Literal["cause_found", "no_fault", "not_enough_evidence"]
-    category: Category = Field(description="Use 'none' unless status is cause_found")
-    service: str | None = Field(description="Service where the cause is, or null")
+    category: Category = Field(description=(
+        "The kind of root cause. Name what went wrong, not what triggered it: if a deploy led to a full "
+        "disk, use disk_full. Use bad_deploy only when no other choice fits. Use 'none' unless status "
+        "is cause_found"))
+    service: str | None = Field(description="Service where the cause is, or null if status is not cause_found")
     cause: str = Field(description="What happened and why, in one to three sentences")
     confidence: Literal["low", "medium", "high"]
     evidence: list[Evidence]

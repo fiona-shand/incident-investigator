@@ -13,12 +13,12 @@ CASE = ROOT / "cases" / "case-01"
 
 @pytest.fixture
 def run(monkeypatch, tmp_path):
-    def go(**options):
+    def go(baseline=False, **options):
         with FakeClaude(**options) as fake:
             monkeypatch.setenv("ANTHROPIC_BASE_URL", fake.url)
             monkeypatch.setenv("ANTHROPIC_API_KEY", "fake-key-for-tests")
             monkeypatch.setenv("CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC", "1")
-            return asyncio.run(investigate(CASE, tmp_path)), fake
+            return asyncio.run(investigate(CASE, tmp_path, baseline)), fake
     return go
 
 
@@ -39,6 +39,12 @@ def test_the_model_is_offered_only_the_evidence_tools(run):
     assert set(result.available_tools) == {*TOOLS, REPORT_TOOL}
     # The SDK also sends a placeholder entry, which is not in the list of tools a run may use.
     assert fake.offered_tools - {"DeferredToolPlaceholder"} == {*TOOLS, REPORT_TOOL}
+
+
+def test_the_baseline_gets_the_evidence_but_no_tools(run):
+    result, fake = run(baseline=True)
+    assert result.problems == [] and result.tool_calls == 0
+    assert fake.offered_tools - {"DeferredToolPlaceholder"} == {REPORT_TOOL}
 
 
 def test_an_invented_citation_is_caught(run):

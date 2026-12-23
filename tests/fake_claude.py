@@ -70,6 +70,8 @@ class FakeClaude:
         if REPORT_TOOL not in tools:
             return [{"type": "text", "text": "ok"}]
         turn = sum(message["role"] == "assistant" for message in body["messages"])
+        if not any(name.startswith("mcp__evidence__") for name in tools):
+            turn += 2  # the baseline has no tools, so it goes straight to the report
 
         def use(name, number, **arguments):
             return {"type": "tool_use", "id": f"toolu_{turn}_{number}", "name": name, "input": arguments}
@@ -79,10 +81,10 @@ class FakeClaude:
         if turn == 1:
             return [use("mcp__evidence__search_logs", 1, service="payments", level="warning", limit=3)]
         if turn == 2:
-            log_ref = re.search(r"log:payments:\d+", json.dumps(body["messages"]))[0]
+            log_ref = re.search(r"log:\w+:\d+|deploy:1", json.dumps(body["messages"]))[0]
             return [use(REPORT_TOOL, 1, status="cause_found", category="bad_deploy", service="payments",
                         cause="Scripted test answer.", confidence="high", ruled_out=[], next_step="None.",
-                        evidence=[{"ref": "deploy:2", "shows": "a deploy"},
+                        evidence=[{"ref": "deploy:1", "shows": "a deploy"},
                                   {"ref": self.invented_ref or log_ref, "shows": "a rejected charge"}])]
         return [{"type": "text", "text": "Done."}]
 

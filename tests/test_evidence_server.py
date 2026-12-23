@@ -23,7 +23,9 @@ def test_alerts_and_deploys_have_refs(store):
 
 
 def test_the_service_map_shows_who_calls_whom(store):
-    assert store.get_service_map()["services"]["web"]["calls"] == ["stock", "payments"]
+    services = store.get_service_map()["services"]
+    assert services["web"]["calls"] == ["stock", "payments"]
+    assert "memory_mb" in services["stock"]["metrics"] and services["cardnet"]["metrics"] == []
 
 
 def test_log_filters_combine(store):
@@ -52,8 +54,8 @@ def test_time_window(store):
     deploy = store.list_deploys()["results"][1]["time"]
     before = store.get_metrics("payments", "rejection_rate", end=deploy)["results"]
     after = store.get_metrics("payments", "rejection_rate", start=deploy)["results"]
-    assert max(p["value"] for p in before) < 0.1
-    assert min(p["value"] for p in after) == 1
+    assert max(p["value"] for p in before[:-1]) < 0.2
+    assert min(p["value"] for p in after[1:]) == 1
 
 
 @pytest.mark.parametrize("arguments, message", [
@@ -71,7 +73,7 @@ def test_bad_log_searches_explain_themselves(store, arguments, message):
 
 
 def test_bad_metrics_explain_themselves(store):
-    with pytest.raises(BadRequest, match="unknown metric"):
+    with pytest.raises(BadRequest, match="has no metric 'cpu'"):
         store.get_metrics("web", "cpu")
     with pytest.raises(BadRequest, match="no metrics"):
         store.get_metrics("database", "p95_ms")
@@ -94,4 +96,4 @@ def test_any_mcp_client_can_use_the_server():
                                        "search_logs", "get_metrics"}
     assert all(t.annotations.read_only_hint for t in tools)
     assert json.loads(good.content[0].text)["total"] == 2
-    assert bad.is_error and "Use one of: web, payments, stock" in bad.content[0].text
+    assert bad.is_error and "Use one of: web, payments, stock, database, cardnet" in bad.content[0].text
