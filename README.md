@@ -3,11 +3,13 @@
 An AI agent that works out why a small online shop broke, and shows its evidence.
 
 I break the shop on purpose, save what an engineer would have seen (logs, metrics, alerts and
-deploys), then ask the agent for the cause. It can only look: it has five read-only tools and
+deploys), then ask the agent for the cause. It can only look: it has six read-only tools and
 no way to change anything. Code then checks that every piece of evidence it cites is real.
 
-> **Status: the eval is built but hasn't been run yet, so there is no accuracy score.** Ten tuning
-> cases, a scorer and a baseline are ready. Results will go here, including the misses.
+> **First score: a tie.** On ten small cases the agent got 10 of 10, and so did one plain prompt with no
+> tools, in half the time ([results](evals/results/first-score.md)). So those cases can't show whether an
+> agent is worth having. Twelve much bigger cases come next, with
+> [the rules written down first](docs/eval-decisions.md).
 
 ## Try it
 
@@ -18,7 +20,7 @@ make setup
 make test                      # free, no key needed
 cp .env.example .env           # then add your key
 make investigate CASE=case-01  # one case; stops at about $0.50
-make eval                      # all ten, agent and baseline; stops at about $5
+make eval                      # twelve hard cases, agent and baseline; stops at about $3
 ```
 
 The cases are already saved in this repo, so Docker is only needed to run the shop (`make up`)
@@ -28,7 +30,7 @@ or record a case again (`make record`).
 
 ```
 fault script ──► demo shop ──► case folder ──► MCP server ──► agent ──► report
-     │        web, payments,   logs, metrics,   5 read-only   Claude       │
+     │        web, payments,   logs, metrics,   6 read-only   Claude       │
      │        stock, Postgres  alerts, deploys  tools         Agent SDK    ▼
      └───────────────► answer key (the agent never sees it) ───────────► scorer
 ```
@@ -43,7 +45,7 @@ fault script ──► demo shop ──► case folder ──► MCP server ─�
 | `.claude/skills/investigate/` | A Claude Code skill to run a case and review its report |
 | `cases/`, `answers/` | Saved evidence, and the right answers kept apart from it |
 
-## The cases
+## The small cases
 
 The failures are real: the recorder starts the services, sends customer traffic, and makes one thing
 go wrong. In most cases the obvious suspect is innocent.
@@ -63,6 +65,13 @@ go wrong. In most cases the obvious suspect is innocent.
 
 The full answers are in `lab/faults.py` and `answers/`.
 
+## The hard cases
+
+Twelve services, two hours, about 32,000 log lines and at least a dozen harmless deploys per case. Some
+errors are always there and mean nothing. One case has two faults, one has planted instructions in its
+logs, one is healthy and one is missing the logs that matter. These are simulated in code from a fixed
+seed, so they are generated when needed: see `lab/hard.py` and `lab/simulate.py`.
+
 ## Design decisions
 
 - **Saved evidence, not a live system.** Every run sees exactly the same incident, so scores can
@@ -73,16 +82,16 @@ The full answers are in `lab/faults.py` and `answers/`.
   This catches invented evidence. It doesn't prove the reasoning is right, which is what evals are for.
 - **Causes come from a fixed list**, so scoring needs no AI judge. The list also gives the agent a
   hint, which is a fair criticism of the score.
-- **The baseline gets a fair chance.** It has the same model, rules and report format, and sees every
-  metric plus up to 200 log lines, errors first. If the agent can't beat that, the tools aren't earning
-  their cost.
+- **The baseline gets a fair chance.** It has the same model, rules and report format, and the best
+  single prompt I could write: on big cases, every kind of error counted over time, with examples. If the
+  agent can't beat that, the tools aren't earning their cost.
 - **"Not enough evidence" is a valid answer.** A confident wrong cause is worse than an honest gap.
 
 ## Guardrails
 
 | Risk | What stops it | Test |
 | --- | --- | --- |
-| The agent changes something | Built-in tools are off; only five read-only tools are offered | `test_the_model_is_offered_only_the_evidence_tools` |
+| The agent changes something | Built-in tools are off; only six read-only tools are offered | `test_the_model_is_offered_only_the_evidence_tools` |
 | It invents evidence | Every citation is checked against the case and the run | `test_an_invented_citation_is_caught` |
 | It runs too long | Turn limit | `test_the_turn_limit_stops_a_run` |
 | It costs too much | Spending limit, which the SDK estimates and can slightly pass | `test_the_spending_limit_stops_a_run` |
@@ -95,7 +104,7 @@ together. It says nothing about how well the agent reasons.
 
 ## Known limits
 
-- The shop is small and each case has one fault. Real incidents are messier.
+- The small cases have one fault each, and the hard ones are simulated. Real incidents are messier.
 - Some faults are simulated: the "disk" is a size limit in code, the memory limit is enforced by the
   service itself, and the card provider is a stand-in.
 - The cases here were recorded with local processes. The Docker setup is checked for valid
