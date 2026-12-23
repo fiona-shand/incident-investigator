@@ -6,6 +6,8 @@ I break the shop on purpose, save what an engineer would have seen (logs, metric
 deploys), then ask the agent for the cause. It can only look: it has six read-only tools and
 no way to change anything. Code then checks that every piece of evidence it cites is real.
 
+[![The demo: a map of the shop with three failing services lit up](docs/demo.png)](https://fiona-shand.github.io/incident-investigator/)
+
 **[Try the demo](https://fiona-shand.github.io/incident-investigator/):** watch a failure spread across a 3D map of
 the shop, then follow the agent as it looks for the cause. Or see
 [how it was tested](https://fiona-shand.github.io/incident-investigator/results.html). The demo replays saved
