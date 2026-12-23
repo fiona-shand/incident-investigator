@@ -46,7 +46,7 @@ def large_case(store: CaseStore) -> dict[str, list[str]]:
             step = 10
             kept = [max(enumerate(points[i:i + step], i + 1), key=lambda item: item[1]["value"] or 0)
                     for i in range(0, len(points), step)]
-            metrics.append(json.dumps([f"metric:{service}:{name}:{number} {point['time'][11:16]} {point['value']}"
+            metrics.append(json.dumps([[f"metric:{service}:{name}:{number}", point["time"][11:16], point["value"]]
                                        for number, point in kept]))
     problems = [group for level in ("error", "warning") for group in store.count_logs(level=level)["results"]]
     examples = []
@@ -55,7 +55,7 @@ def large_case(store: CaseStore) -> dict[str, list[str]]:
                  and line["level"] == group["level"] and line["message"] == group["message"]]
         examples += [json.dumps(line) for line in evenly(alike, EXAMPLES)]
     return {
-        "Metrics: the highest value in every 10 minutes, as ref, time, value": metrics,
+        "Metrics: the highest value in every 10 minutes, as [ref, time, value]": metrics,
         "Every kind of warning and error, counted over 12 equal parts of the period":
             [json.dumps(group) for group in problems],
         "Examples of those lines": list(dict.fromkeys(examples)),

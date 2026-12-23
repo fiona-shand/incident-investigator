@@ -37,17 +37,20 @@ class RuledOut(Strict):
 
 
 class Report(Strict):
+    """Lists come first and long text last: light models can garble whatever follows a long text field.
+    It also means the evidence is written down before the verdict."""
+
+    evidence: list[Evidence]
+    ruled_out: list[RuledOut]
     status: Literal["cause_found", "no_fault", "not_enough_evidence"]
     category: Category = Field(description=(
         "The kind of root cause. Name what went wrong, not what triggered it: if a deploy led to a full "
         "disk, use disk_full. Use bad_deploy only when no other choice fits. Use 'none' unless status "
         "is cause_found"))
     service: str | None = Field(description="Service where the cause is, or null if status is not cause_found")
-    cause: str = Field(description="What happened and why, in one to three sentences")
     confidence: Literal["low", "medium", "high"]
-    evidence: list[Evidence]
-    ruled_out: list[RuledOut]
-    next_step: str = Field(description="The one thing a person should do or check next")
+    next_step: str = Field(description="The one thing a person should do or check next, in one short sentence")
+    cause: str = Field(description="What happened and why, in one to three sentences")
 
 
 def citation_problems(report: Report, existing: set[str], seen: set[str]) -> list[str]:

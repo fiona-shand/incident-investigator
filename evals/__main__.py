@@ -71,29 +71,39 @@ def commit() -> str:
     return (git("rev-parse", "--short", "HEAD") or "none") + changed
 
 
-async def run(cases: list[str], modes: list[str], repeats: int, max_usd: float, out: Path) -> tuple[list[Score], str]:
+async def run(cases: list[str], modes: list[str], repeats: int, max_usd: float, out: Path,
+              at_once: int) -> tuple[list[Score], str]:
     """Returns the scores, and why it stopped early if it did."""
-    scores, spent = [], 0.0
-    for case in cases:
-        answer, folder = answer_to(case), find_case(case)
-        for mode in modes:
-            for attempt in range(1, repeats + 1):
-                if spent >= max_usd:
-                    return scores, "it reached the spending limit"
-                try:
-                    result = await investigate(folder, out / "runs" / f"{case}-{mode}-{attempt}",
-                                               baseline=mode == "baseline")
-                except (InvestigationError, ClaudeSDKError) as error:
-                    return scores, f"Claude could not be reached: {error}"
-                record = {**asdict(result), "report": result.report.model_dump(mode="json") if result.report else None}
-                scored = score(case, mode, record, answer)
-                scores.append(scored)
-                spent += scored.cost_usd
-                print(f"{case} {mode:<8} {'right' if scored.correct else 'WRONG: ' + scored.why}"
-                      f"  (${scored.cost_usd:.3f}, {scored.seconds:.0f}s, ${spent:.2f} so far)", flush=True)
-                if result.report is None:
-                    print(f"  {'; '.join(result.problems)}", flush=True)
-    return scores, ""
+    jobs = [(case, find_case(case), mode, attempt)
+            for case in cases for mode in modes for attempt in range(1, repeats + 1)]
+    waiting = iter(jobs)
+    done: dict[tuple, Score] = {}
+    stopped = ""
+
+    async def worker() -> None:
+        nonlocal stopped
+        for case, folder, mode, attempt in waiting:  # workers share one list, so each job runs once
+            if stopped:
+                return
+            if sum(s.cost_usd for s in done.values()) >= max_usd:
+                stopped = "it reached the spending limit"
+                return
+            try:
+                result = await investigate(folder, out / "runs" / f"{case}-{mode}-{attempt}",
+                                           baseline=mode == "baseline")
+            except (InvestigationError, ClaudeSDKError) as error:
+                stopped = f"Claude could not be reached: {error}"
+                return
+            record = {**asdict(result), "report": result.report.model_dump(mode="json") if result.report else None}
+            scored = done[case, mode, attempt] = score(case, mode, record, answer_to(case))
+            print(f"{case} {mode:<8} {'right' if scored.correct else 'WRONG: ' + scored.why}  "
+                  f"(${scored.cost_usd:.3f}, {scored.seconds:.0f}s, {len(done)} of {len(jobs)} done)", flush=True)
+            if result.problems:
+                print(f"  {'; '.join(result.problems)}", flush=True)
+
+    await asyncio.gather(*(worker() for _ in range(at_once)))
+    order = [(case, mode, attempt) for case, _, mode, attempt in jobs]
+    return [done[key] for key in order if key in done], stopped
 
 
 def main() -> None:
@@ -103,6 +113,7 @@ def main() -> None:
     parser.add_argument("--mode", choices=["agent", "baseline", "both"], default="both")
     parser.add_argument("--repeats", type=int, default=1)
     parser.add_argument("--max-usd", type=float, default=5, help="stop starting new runs after this much")
+    parser.add_argument("--at-once", type=int, default=4, help="runs to do at the same time")
     parser.add_argument("--model", help="use this model for the agent and the baseline")
     parser.add_argument("--save", metavar="NAME", help="keep the table in evals/results/NAME.md, to commit")
     args = parser.parse_args()
@@ -124,7 +135,7 @@ def main() -> None:
              "set": "chosen cases" if args.cases else f"{args.set} cases",
              "model": os.environ.get("INVESTIGATOR_MODEL", "claude-sonnet-5-6")}
     print(f"{len(cases) * len(modes) * args.repeats} runs, stopping at about ${args.max_usd:.2f}")
-    scores, about["stopped"] = asyncio.run(run(cases, modes, args.repeats, args.max_usd, out))
+    scores, about["stopped"] = asyncio.run(run(cases, modes, args.repeats, args.max_usd, out, args.at_once))
     if not scores:
         sys.exit(f"No scores: {about['stopped']}")
 

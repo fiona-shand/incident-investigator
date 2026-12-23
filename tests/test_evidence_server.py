@@ -60,8 +60,8 @@ def test_long_metrics_are_shortened_but_keep_their_peak():
     shown = hard.get_metrics("web", "failure_rate")
     peak = max(point["value"] for point in hard.metrics["web"]["failure_rate"])
     assert len(shown["points"]) <= 24 and "highest of every" in shown["note"]
-    assert max(float(point.split()[2]) for point in shown["points"]) == peak
-    assert {point.split()[0] for point in shown["points"]} <= hard.refs()
+    assert max(value for _, _, value in shown["points"]) == peak
+    assert {ref for ref, _, _ in shown["points"]} <= hard.refs()
 
 
 def test_no_matches_is_an_empty_result(store):
@@ -73,7 +73,7 @@ def test_time_window(store):
     deploy = store.list_deploys()["results"][1]["time"]
     def values(**window):
         points = store.get_metrics("payments", "rejection_rate", **window)["points"]
-        return [float(point.split()[2]) for point in points]
+        return [value for _, _, value in points]
     assert max(values(end=deploy)[:-1]) < 0.2
     assert min(values(start=deploy)[1:]) == 1
 

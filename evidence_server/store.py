@@ -104,8 +104,8 @@ class CaseStore:
         # Long ranges are shortened by keeping the highest point in each step, so a spike still shows.
         step = max(1, math.ceil(len(points) / MOST_POINTS))
         kept = [max(points[i:i + step], key=lambda point: point[2] or 0) for i in range(0, len(points), step)]
-        result = {"service": service, "metric": metric, "format": "ref time value",
-                  "points": [f"{ref} {time[:19]} {value}" for ref, time, value in kept]}
+        result = {"service": service, "metric": metric, "columns": ["ref", "time", "value"],
+                  "points": [[ref, time[:19], value] for ref, time, value in kept]}
         if step > 1:
             result["note"] = f"The highest of every {step} points. Give start and end to see every point."
         return result

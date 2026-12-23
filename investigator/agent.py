@@ -22,7 +22,7 @@ SERVER = "evidence"
 TOOLS = [f"mcp__{SERVER}__{name}" for name in
          ("list_alerts", "list_deploys", "get_service_map", "count_logs", "search_logs",
           "get_metrics")]
-REF = re.compile(r'"((?:log|metric|deploy|alert):[\w-]+(?::[\w-]+)*)(?=[" ])')
+REF = re.compile(r'"((?:log|metric|deploy|alert):[\w-]+(?::[\w-]+)*)(?=")')
 
 GOAL = """Find the root cause, not the loudest symptom. The service that raised an alert is often only
 passing on a failure from a service it calls."""
