@@ -98,7 +98,10 @@ errors are always there and mean nothing. One case has two faults, one has plant
 logs, one is healthy and one is missing the logs that matter. These are simulated in code from a fixed
 seed, so they are generated when needed: see `lab/hard.py` and `lab/simulate.py`.
 
-## Design decisions
+## How I built this
+
+The rules for reading the hard test were written before it ran, and the results that went against the agent
+are published too. Built with Claude's help. The main choices, and why:
 
 - **Saved evidence, not a live system.** Every run sees exactly the same incident, so scores can
   be compared. The cost is that the agent can't run new checks.
@@ -138,4 +141,4 @@ together. It says nothing about how well the agent reasons.
 
 ## What's next
 
-See [docs/plan.md](docs/plan.md). Built with Claude's help.
+See [docs/plan.md](docs/plan.md).
