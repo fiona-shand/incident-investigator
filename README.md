@@ -8,18 +8,21 @@ no way to change anything. Code then checks that every piece of evidence it cite
 
 ## Results so far
 
-Is an agent with tools better than one good prompt? **Not yet shown.** They tie, twice.
+Is an agent with tools better than one good prompt? **Not yet shown.** They tie, three times.
 
 | | Agent with tools | One prompt, no tools |
 | --- | --- | --- |
 | Ten small cases, once each, `claude-sonnet-5-6` ([table](evals/results/first-score.md)) | 10 of 10 | 10 of 10 |
 | Twelve hard cases, three times each, `claude-haiku-5-5` ([table](evals/results/hard-run-2.md)) | **34 of 36** | **33 of 36** |
-| Cost and time per hard run | $0.005, 20 s | $0.006, 14 s |
+| The same twelve, with the error summary taken away from both ([table](evals/results/hard-run-3-no-counts.md)) | 32 of 36 | 33 of 36 |
+| Cost and time per run, second row | $0.005, 20 s | $0.006, 14 s |
 
 The rules were [written down before the hard run](docs/eval-decisions.md), and they say what a tie means:
-use the plain prompt, because it is simpler and faster. The prompt does well because code first counts
-every kind of error over time. My guess is that this summary
-matters more than who reads it, which is the next thing to test.
+use the plain prompt, because it is simpler and faster.
+
+I guessed they tied because code counts every kind of error for them first. I wrote that down, took the
+count away from both, and was wrong: the scores barely moved. The one hint of a difference is the healthy
+case, where the agent went from 3 of 3 to 0 of 3. Without counts it wouldn't say "nothing is wrong".
 
 The first hard run scored 27 and 30. Reading the failures showed two faults in the test harness, not in
 the answers, so both sides were fixed and rerun. [That run is kept too](evals/results/hard-run-1.md).

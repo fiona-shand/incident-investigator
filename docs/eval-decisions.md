@@ -71,3 +71,21 @@ warnings and errors spread over the two hours instead. Same cases, model, rules 
 - **Agent ahead by five or more runs of 36:** tools matter when nobody has prepared the evidence.
 - **Both drop about the same:** the summary matters more than who reads it.
 - **Neither drops:** the summary wasn't the reason, and the cases may still be too easy.
+
+### What happened: the prediction was wrong
+
+[Run 3](../evals/results/hard-run-3-no-counts.md), $0.50 in total.
+
+| | With the summary | Without it |
+| --- | --- | --- |
+| Agent | 34 of 36 | 32 of 36 |
+| Baseline | 33 of 36 | 33 of 36 |
+
+Neither dropped by more than luck could explain, so the summary isn't why they tie. The likelier reading
+is the third one above: metrics, deploys and a sample of errors are enough to solve these cases.
+
+- **One pattern worth testing:** on the healthy case the agent went from 3 of 3 to 0 of 3, answering "not
+  enough evidence" each time. Counting may matter most for showing that nothing is wrong. That is one
+  case, noticed afterwards, so it is an idea and not a finding.
+- **Next:** more cases from someone else, not more variations on these. Running the same twelve again would
+  only make it easier to fool ourselves.
