@@ -72,7 +72,7 @@ def commit() -> str:
 
 
 async def run(cases: list[str], modes: list[str], repeats: int, max_usd: float, out: Path,
-              at_once: int) -> tuple[list[Score], str]:
+              at_once: int, counts: bool = True) -> tuple[list[Score], str]:
     """Returns the scores, and why it stopped early if it did."""
     jobs = [(case, find_case(case), mode, attempt)
             for case in cases for mode in modes for attempt in range(1, repeats + 1)]
@@ -90,7 +90,7 @@ async def run(cases: list[str], modes: list[str], repeats: int, max_usd: float, 
                 return
             try:
                 result = await investigate(folder, out / "runs" / f"{case}-{mode}-{attempt}",
-                                           baseline=mode == "baseline")
+                                           baseline=mode == "baseline", counts=counts)
             except (InvestigationError, ClaudeSDKError) as error:
                 stopped = f"Claude could not be reached: {error}"
                 return
@@ -113,6 +113,7 @@ def main() -> None:
     parser.add_argument("--mode", choices=["agent", "baseline", "both"], default="both")
     parser.add_argument("--repeats", type=int, default=1)
     parser.add_argument("--max-usd", type=float, default=5, help="stop starting new runs after this much")
+    parser.add_argument("--no-counts", action="store_true", help="take the error summary away from both sides")
     parser.add_argument("--at-once", type=int, default=4, help="runs to do at the same time")
     parser.add_argument("--model", help="use this model for the agent and the baseline")
     parser.add_argument("--save", metavar="NAME", help="keep the table in evals/results/NAME.md, to commit")
@@ -132,10 +133,12 @@ def main() -> None:
     modes = ["agent", "baseline"] if args.mode == "both" else [args.mode]
     out = ROOT / "runs" / f"eval-{datetime.now():%Y%m%d-%H%M%S}"
     about = {"date": f"{datetime.now():%Y-%m-%d}", "commit": commit(),
-             "set": "chosen cases" if args.cases else f"{args.set} cases",
+             "set": ("chosen cases" if args.cases else f"{args.set} cases")
+                    + (", no error counts" if args.no_counts else ""),
              "model": os.environ.get("INVESTIGATOR_MODEL", "claude-sonnet-5-6")}
     print(f"{len(cases) * len(modes) * args.repeats} runs, stopping at about ${args.max_usd:.2f}")
-    scores, about["stopped"] = asyncio.run(run(cases, modes, args.repeats, args.max_usd, out, args.at_once))
+    scores, about["stopped"] = asyncio.run(
+        run(cases, modes, args.repeats, args.max_usd, out, args.at_once, counts=not args.no_counts))
     if not scores:
         sys.exit(f"No scores: {about['stopped']}")
 

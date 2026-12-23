@@ -27,6 +27,9 @@ REF = re.compile(r'"((?:log|metric|deploy|alert):[\w-]+(?::[\w-]+)*)(?=")')
 GOAL = """Find the root cause, not the loudest symptom. The service that raised an alert is often only
 passing on a failure from a service it calls."""
 
+COUNT_FIRST = "Count the warnings and errors to see which are new."
+LOOK_FIRST = "Look at the warnings and errors to see which are new."
+
 RULES = """Rules:
 - Cite only refs you were shown, copied exactly.
 - If the evidence does not settle it, answer not_enough_evidence. A wrong cause is worse than
@@ -40,7 +43,7 @@ SYSTEM_PROMPT = f"""You investigate incidents in a small online shop, using read
 
 How to work:
 - Start with the alerts, the service map and the deploys.
-- Count the warnings and errors to see which are new. Some are always there and mean nothing.
+- {COUNT_FIRST} Some are always there and mean nothing.
 - Follow a few failing requests across services by request ID.
 - Compare before and after. A deploy close in time is a lead, not proof: find evidence of how it
   caused the failure.
@@ -72,17 +75,22 @@ class Investigation:
     available_tools: list[str] = field(default_factory=list)
 
 
-def build_options(case: Path, workdir: str, baseline: bool = False) -> ClaudeAgentOptions:
-    """The baseline gets the same model, rules, report and limits, but no tools."""
-    server = {"command": sys.executable, "args": ["-m", "evidence_server", str(case.resolve())],
+def build_options(case: Path, workdir: str, baseline: bool = False, counts: bool = True) -> ClaudeAgentOptions:
+    """The baseline gets the same model, rules, report and limits, but no tools.
+
+    counts=False takes away the error summary, to test how much of the work it does."""
+    tools = [tool for tool in TOOLS if counts or not tool.endswith("count_logs")]
+    system_prompt = SYSTEM_PROMPT if counts else SYSTEM_PROMPT.replace(COUNT_FIRST, LOOK_FIRST)
+    server = {"command": sys.executable, "args": ["-m", "evidence_server", str(case.resolve()),
+                                                *([] if counts else ["--no-counts"])],
               "env": {"PYTHONPATH": str(ROOT)}}
     return ClaudeAgentOptions(
         model=os.environ.get("INVESTIGATOR_MODEL", "claude-sonnet-5-6"),
-        system_prompt=BASELINE_PROMPT if baseline else SYSTEM_PROMPT,
+        system_prompt=BASELINE_PROMPT if baseline else system_prompt,
         # Three separate locks: no built-in tools, only our server, and deny anything not listed.
         tools=[],
         strict_mcp_config=True,
-        allowed_tools=[] if baseline else TOOLS,
+        allowed_tools=[] if baseline else tools,
         permission_mode="dontAsk",
         setting_sources=[],  # ignore the user's own Claude settings, so runs are repeatable
         mcp_servers={} if baseline else {SERVER: server},
@@ -99,7 +107,7 @@ def text_of(content) -> str:
     return "\n".join(part.get("text", "") for part in content or [] if isinstance(part, dict))
 
 
-async def investigate(case: Path, run_dir: Path, baseline: bool = False) -> Investigation:
+async def investigate(case: Path, run_dir: Path, baseline: bool = False, counts: bool = True) -> Investigation:
     store = CaseStore(case)
     run_dir.mkdir(parents=True, exist_ok=True)
     result = Investigation()
@@ -114,11 +122,11 @@ async def investigate(case: Path, run_dir: Path, baseline: bool = False) -> Inve
         prompt = f"Look into this report: \"{store.info.get('reported', 'Something may be wrong with the shop.')}\""
         prompt += " What happened, if anything?"
         if baseline:
-            prompt += "\n\n" + everything_at_once(store)
+            prompt += "\n\n" + everything_at_once(store, counts)
         seen = set(REF.findall(prompt))
         record("prompt", text=prompt)
         try:
-            async for message in query(prompt=prompt, options=build_options(case, workdir, baseline)):
+            async for message in query(prompt=prompt, options=build_options(case, workdir, baseline, counts)):
                 if isinstance(message, SystemMessage) and message.subtype == "init":
                     result.available_tools = message.data.get("tools", [])
                     result.model = message.data.get("model", "")

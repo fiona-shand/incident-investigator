@@ -57,3 +57,17 @@ the plain prompt is the better choice.
 - **What we can't say:** that either is better. One run apart out of 36 is noise.
 
 Not tuned after this: changing the prompt to fix hard-03 would only teach the agent this case.
+
+## Run 3: why do they tie? (written before running it)
+
+**Question:** is the error summary doing the work? It is code that groups similar log lines and counts
+them over time. The agent has it as a tool, and the baseline has it pasted in.
+
+**Test:** take it away from both. The agent loses `count_logs` but can still search. The baseline gets 150
+warnings and errors spread over the two hours instead. Same cases, model, rules and three runs each.
+
+**Prediction:** both get worse, and the baseline gets worse by more, because the agent can go and look.
+
+- **Agent ahead by five or more runs of 36:** tools matter when nobody has prepared the evidence.
+- **Both drop about the same:** the summary matters more than who reads it.
+- **Neither drops:** the summary wasn't the reason, and the cases may still be too easy.

@@ -13,12 +13,12 @@ CASE = ROOT / "cases" / "case-01"
 
 @pytest.fixture
 def run(monkeypatch, tmp_path):
-    def go(baseline=False, **options):
+    def go(baseline=False, counts=True, **options):
         with FakeClaude(**options) as fake:
             monkeypatch.setenv("ANTHROPIC_BASE_URL", fake.url)
             monkeypatch.setenv("ANTHROPIC_API_KEY", "fake-key-for-tests")
             monkeypatch.setenv("CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC", "1")
-            return asyncio.run(investigate(CASE, tmp_path, baseline)), fake
+            return asyncio.run(investigate(CASE, tmp_path, baseline, counts)), fake
     return go
 
 
@@ -64,3 +64,9 @@ def test_the_spending_limit_stops_a_run(run, monkeypatch):
     result, _ = run(input_tokens=1_000_000)
     assert result.outcome == "error_max_budget_usd"
     assert result.report is None and result.problems
+
+
+def test_the_error_summary_can_be_taken_away(run):
+    _, fake = run(counts=False)
+    assert "mcp__evidence__count_logs" not in fake.offered_tools
+    assert "mcp__evidence__search_logs" in fake.offered_tools

@@ -15,13 +15,13 @@ SMALL_CASE = 10_000  # log lines
 EXAMPLES = 2
 
 
-def everything_at_once(store: CaseStore) -> str:
+def everything_at_once(store: CaseStore, counts: bool = True) -> str:
     small = len(store.logs) <= SMALL_CASE
     parts = {
         "Services": [json.dumps(store.services)],
         "Alerts": [json.dumps(alert) for alert in store.alerts],
         "Deploys": [json.dumps(deploy) for deploy in store.deploys],
-        **(small_case(store) if small else large_case(store)),
+        **(small_case(store) if small else large_case(store, counts)),
     }
     return "\n\n".join(f"## {title}\n" + ("\n".join(lines) or "none") for title, lines in parts.items())
 
@@ -39,7 +39,7 @@ def small_case(store: CaseStore) -> dict[str, list[str]]:
     }
 
 
-def large_case(store: CaseStore) -> dict[str, list[str]]:
+def large_case(store: CaseStore, counts: bool) -> dict[str, list[str]]:
     metrics = []
     for service, series in store.metrics.items():
         for name, points in series.items():
@@ -48,6 +48,10 @@ def large_case(store: CaseStore) -> dict[str, list[str]]:
                     for i in range(0, len(points), step)]
             metrics.append(json.dumps([[f"metric:{service}:{name}:{number}", point["time"][11:16], point["value"]]
                                        for number, point in kept]))
+    title = "Metrics: the highest value in every 10 minutes, as [ref, time, value]"
+    if not counts:  # what you'd paste without a summary: errors and warnings spread over the period
+        lines = evenly([line for line in store.logs if line["level"] != "info"], PROBLEM_LINES)
+        return {title: metrics, f"{len(lines)} of the warnings and errors": [json.dumps(line) for line in lines]}
     problems = [group for level in ("error", "warning") for group in store.count_logs(level=level)["results"]]
     examples = []
     for group in problems:
@@ -55,7 +59,7 @@ def large_case(store: CaseStore) -> dict[str, list[str]]:
                  and line["level"] == group["level"] and line["message"] == group["message"]]
         examples += [json.dumps(line) for line in evenly(alike, EXAMPLES)]
     return {
-        "Metrics: the highest value in every 10 minutes, as [ref, time, value]": metrics,
+        title: metrics,
         "Every kind of warning and error, counted over 12 equal parts of the period":
             [json.dumps(group) for group in problems],
         "Examples of those lines": list(dict.fromkeys(examples)),

@@ -79,3 +79,10 @@ def test_a_case_always_comes_out_the_same(tmp_path):
     generate("same", small, tmp_path / "b")
     for path in (tmp_path / "a").rglob("*.json*"):
         assert path.read_text() == (tmp_path / "b" / path.relative_to(tmp_path / "a")).read_text()
+
+
+def test_without_counts_the_baseline_still_gets_errors_but_no_summary(case):
+    _, store = case
+    prompt = everything_at_once(store, counts=False)
+    assert "over_time" not in prompt and '"level": "error"' in prompt
+    assert set(REF.findall(prompt)) <= store.refs()

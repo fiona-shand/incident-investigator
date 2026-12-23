@@ -14,6 +14,10 @@ on:
         type: choice
         options: [claude-haiku-5-5, claude-sonnet-5-6]
         default: claude-haiku-5-5
+      error_counts:
+        description: Give both sides the summary of errors over time
+        type: boolean
+        default: true
       repeats:
         description: Times to run each case
         type: choice
@@ -49,6 +53,7 @@ jobs:
           MAX_USD: ${{ inputs.max_usd }}
           MODEL: ${{ inputs.model }}
           REPEATS: ${{ inputs.repeats }}
+          ERROR_COUNTS: ${{ inputs.error_counts }}
         run: |
           case "$CASES" in
             "one small case") set -- --cases case-01 ;;
@@ -56,6 +61,7 @@ jobs:
             "one hard case") set -- --cases hard-01 ;;
             "twelve hard cases") set -- --set hard ;;
           esac
+          if [ "$ERROR_COUNTS" = "false" ]; then set -- "$@" --no-counts; fi
           .venv/bin/python -m evals "$@" --model "$MODEL" --repeats "$REPEATS" --max-usd "$MAX_USD"
       - name: Show the results table
         if: always()
