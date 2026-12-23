@@ -1,0 +1,132 @@
+"""Run the eval and write a results table.
+
+    python -m evals                          # ten tuning cases, agent and baseline, once each
+    python -m evals --set heldout --repeats 3 --save final
+    python -m evals --cases case-03 --mode agent
+"""
+
+import argparse
+import asyncio
+import json
+import os
+import subprocess
+import sys
+from dataclasses import asdict
+from datetime import datetime
+from pathlib import Path
+
+from claude_agent_sdk import ClaudeSDKError
+
+from evals.score import Score, score, summary
+from investigator.__main__ import load_env
+from investigator.agent import ROOT, InvestigationError, investigate
+from lab.faults import CASES as TUNING
+
+LABELS = {"agent": "Agent with tools", "baseline": "Baseline: one prompt, no tools"}
+
+
+def table(rows: list[list], header: list[str]) -> str:
+    lines = [header, ["---"] * len(header), *rows]
+    return "\n".join("| " + " | ".join(str(cell) for cell in line) + " |" for line in lines)
+
+
+def write_report(scores: list[Score], about: dict) -> str:
+    modes = [mode for mode in LABELS if any(s.mode == mode for s in scores)]
+    overall, results = [], {mode: summary([s for s in scores if s.mode == mode]) for mode in modes}
+    for mode, r in results.items():
+        overall.append([LABELS[mode], f"**{r['correct']} of {r['runs']}** ({r['accuracy']:.0%})",
+                        f"{r['range_low']:.0%} to {r['range_high']:.0%}", f"{r['always_right']} of {r['cases']}",
+                        r["overconfident"], r["runs_with_bad_citations"], f"${r['mean_cost_usd']:.3f}",
+                        f"{r['mean_seconds']:.0f} s"])
+    per_case = []
+    for case in sorted({s.case for s in scores}):
+        row = [case]
+        for mode in modes:
+            runs = [s for s in scores if s.case == case and s.mode == mode]
+            misses = sorted({s.why for s in runs if s.why})
+            row.append(f"{sum(s.correct for s in runs)} of {len(runs)}" + (f": {'; '.join(misses)}" if misses else ""))
+        per_case.append(row)
+    return "\n\n".join([
+        "# Eval results",
+        f"{about['date']} · {about['set']} · model `{about['model']}` · commit `{about['commit']}` · "
+        f"total cost ${sum(s.cost_usd for s in scores):.2f} (SDK estimate)"
+        + ("" if about["finished"] else "\n\n**Stopped early** at the spending limit, so this is a partial result."),
+        table(overall, ["", "Correct", "Likely range", "Cases always right", "Wrong but highly confident",
+                        "Runs with bad citations", "Cost per run", "Time per run"]),
+        "The likely range is a 95% interval. With this few cases, small differences can be luck.",
+        "## By case", table(per_case, ["Case", *[LABELS[mode] for mode in modes]])]) + "\n"
+
+
+def commit() -> str:
+    def git(*args):
+        return subprocess.run(["git", *args], cwd=ROOT, capture_output=True, text=True).stdout.strip()
+    changed = " with local changes" if git("status", "--porcelain") else ""
+    return (git("rev-parse", "--short", "HEAD") or "none") + changed
+
+
+async def run(cases: list[str], modes: list[str], repeats: int, max_usd: float, out: Path) -> tuple[list[Score], bool]:
+    scores, spent = [], 0.0
+    for case in cases:
+        answer = json.loads((ROOT / "answers" / f"{case}.json").read_text())
+        for mode in modes:
+            for attempt in range(1, repeats + 1):
+                if spent >= max_usd:
+                    return scores, False
+                result = await investigate(ROOT / "cases" / case, out / "runs" / f"{case}-{mode}-{attempt}",
+                                           baseline=mode == "baseline")
+                record = {**asdict(result), "report": result.report.model_dump(mode="json") if result.report else None}
+                scored = score(case, mode, record, answer)
+                scores.append(scored)
+                spent += scored.cost_usd
+                print(f"{case} {mode:<8} {'right' if scored.correct else 'WRONG: ' + scored.why}"
+                      f"  (${scored.cost_usd:.3f}, {scored.seconds:.0f}s, ${spent:.2f} so far)", flush=True)
+                if result.report is None:
+                    print(f"  {'; '.join(result.problems)}", flush=True)
+    return scores, True
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument("--set", choices=["tuning", "heldout"], default="tuning")
+    parser.add_argument("--cases", nargs="+", help="run only these cases")
+    parser.add_argument("--mode", choices=["agent", "baseline", "both"], default="both")
+    parser.add_argument("--repeats", type=int, default=1)
+    parser.add_argument("--max-usd", type=float, default=5, help="stop starting new runs after this much")
+    parser.add_argument("--save", metavar="NAME", help="keep the table in evals/results/NAME.md, to commit")
+    args = parser.parse_args()
+    load_env(ROOT / ".env")
+    if not os.environ.get("ANTHROPIC_API_KEY"):
+        sys.exit("ANTHROPIC_API_KEY is not set. Copy .env.example to .env and add your key.")
+
+    saved = sorted(path.name for path in (ROOT / "cases").glob("case-*"))
+    cases = args.cases or [case for case in saved if (case in TUNING) == (args.set == "tuning")]
+    if missing := [case for case in cases if case not in saved]:
+        sys.exit(f"not recorded yet: {', '.join(missing)}")
+    if not cases:
+        sys.exit("There are no held-back cases yet. See docs/writing-cases.md.")
+    modes = ["agent", "baseline"] if args.mode == "both" else [args.mode]
+    out = ROOT / "runs" / f"eval-{datetime.now():%Y%m%d-%H%M%S}"
+    about = {"date": f"{datetime.now():%Y-%m-%d}", "commit": commit(),
+             "set": "chosen cases" if args.cases else f"{args.set} cases",
+             "model": os.environ.get("INVESTIGATOR_MODEL", "claude-sonnet-5-6")}
+    print(f"{len(cases) * len(modes) * args.repeats} runs, stopping at about ${args.max_usd:.2f}")
+    try:
+        scores, about["finished"] = asyncio.run(run(cases, modes, args.repeats, args.max_usd, out))
+    except (InvestigationError, ClaudeSDKError) as error:
+        sys.exit(f"Eval stopped: {error}")
+    if not scores:
+        sys.exit("Nothing ran: the spending limit is zero.")
+
+    report = write_report(scores, about)
+    (out / "results.md").write_text(report)
+    (out / "results.json").write_text(json.dumps({**about, "scores": [asdict(s) for s in scores]}, indent=2) + "\n")
+    if args.save:
+        kept = ROOT / "evals" / "results"
+        kept.mkdir(exist_ok=True)
+        for name in ("results.md", "results.json"):
+            (kept / f"{args.save}{Path(name).suffix}").write_text((out / name).read_text())
+    print(f"\n{report}\nEvery run is in {out}")
+
+
+if __name__ == "__main__":
+    main()
