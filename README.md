@@ -6,10 +6,24 @@ I break the shop on purpose, save what an engineer would have seen (logs, metric
 deploys), then ask the agent for the cause. It can only look: it has six read-only tools and
 no way to change anything. Code then checks that every piece of evidence it cites is real.
 
-> **First score: a tie.** On ten small cases the agent got 10 of 10, and so did one plain prompt with no
-> tools, in half the time ([results](evals/results/first-score.md)). So those cases can't show whether an
-> agent is worth having. Twelve much bigger cases come next, with
-> [the rules written down first](docs/eval-decisions.md).
+## Results so far
+
+Is an agent with tools better than one good prompt? **Not yet shown.** They tie, twice.
+
+| | Agent with tools | One prompt, no tools |
+| --- | --- | --- |
+| Ten small cases, once each, `claude-sonnet-5-6` ([table](evals/results/first-score.md)) | 10 of 10 | 10 of 10 |
+| Twelve hard cases, three times each, `claude-haiku-5-5` ([table](evals/results/hard-run-2.md)) | **34 of 36** | **33 of 36** |
+| Cost and time per hard run | $0.005, 20 s | $0.006, 14 s |
+
+The rules were [written down before the hard run](docs/eval-decisions.md), and they say what a tie means:
+use the plain prompt, because it is simpler and faster. The prompt does well because code first counts
+every kind of error over time. That summary seems to matter more than who reads it.
+
+The first hard run scored 27 and 30. Reading the failures showed two faults in the test harness, not in
+the answers, so both sides were fixed and rerun. [That run is kept too](evals/results/hard-run-1.md).
+
+These are tuning cases, written by the same people who built the agent. The held-back cases will count.
 
 ## Try it
 

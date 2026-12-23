@@ -6,7 +6,7 @@
 | --- | --- | --- |
 | 1. One case end to end | The agent investigates case 1 through the MCP server and returns a checked report | Built and tested with a scripted model |
 | 2. Measure | Ten tuning cases, a scorer and a baseline; first score saved in `evals/results/` | Done: a tie at 10 of 10, so the cases were too easy |
-| 3. Harder cases | Twelve big cases where one prompt can't hold everything; rules written before the run | Built; see [eval-decisions.md](eval-decisions.md) |
+| 3. Harder cases | Twelve big cases where one prompt can't hold everything; rules written before the run | Done: a tie, 34 to 33 of 36; see [eval-decisions.md](eval-decisions.md) |
 | 4. Final score | The agent is frozen, then run three times on each of 20 held-back cases | Needs the 20 cases |
 | 5. Publish | README leads with results and a demo; "Where it fails" covers three real misses | Last; the Claude skill is written |
 

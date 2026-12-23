@@ -65,7 +65,7 @@ jobs:
         run: |
           for trace in runs/eval-*/runs/*/trace.jsonl; do
             echo "== $trace"
-            cut -c1-1500 "$trace" || true
+            cut -c1-4000 "$trace" || true
           done
       - name: Keep every run, so misses can be read
         if: always()

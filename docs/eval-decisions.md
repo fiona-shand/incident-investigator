@@ -43,3 +43,17 @@ faults in the harness hurt both sides, so it isn't a fair reading of either. No 
 
 Runs also go four at a time now, which makes the eval faster. The remaining misses in run 1 were real
 ones, such as calling a missing index a bad deploy. Nothing was tuned for those.
+
+## Run 2: a tie
+
+[Run 2](../evals/results/hard-run-2.md): agent 34 of 36, baseline 33 of 36, for $0.39 in total. No bad
+citations and no missing reports on either side. By the rules above, that is a tie, so on this evidence
+the plain prompt is the better choice.
+
+- **The agent's two misses were both hard-03.** It called a dropped index a bad deploy. In the one that
+  could be read in full, it had the right service and the right deploy, but not the kind of fault.
+- **The baseline's three misses were spread out:** hard-01, hard-07 and hard-10, once each. One was wrong
+  with high confidence.
+- **What we can't say:** that either is better. One run apart out of 36 is noise.
+
+Not tuned after this: changing the prompt to fix hard-03 would only teach the agent this case.
