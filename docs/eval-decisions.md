@@ -33,4 +33,13 @@ such fix is listed below.
 
 ## Changes after the first hard run
 
-None yet.
+[Run 1](../evals/results/hard-run-1.md): agent 27 of 36, baseline 30 of 36, on `claude-haiku-5-5`. Two
+faults in the harness hurt both sides, so it isn't a fair reading of either. No case was changed.
+
+| Problem | Effect | Fix, for both sides |
+| --- | --- | --- |
+| The report had a long text field in the middle. The model often garbled the field after it | 7 of the 15 misses were "no report", and the ones checked held a right answer | Lists first, long text last |
+| Metric refs were printed in the same string as their time and value, so the model copied all three | 27 runs were marked for bad citations that were really a real ref with extra text | Ref, time and value are now separate |
+
+Runs also go four at a time now, which makes the eval faster. The remaining misses in run 1 were real
+ones, such as calling a missing index a bad deploy. Nothing was tuned for those.
