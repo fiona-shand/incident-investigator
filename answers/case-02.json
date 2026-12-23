@@ -1,0 +1,8 @@
+{
+  "status": "cause_found",
+  "category": "config_limit",
+  "services": [
+    "stock"
+  ],
+  "explanation": "Stock 2.3.1 cut its database connections to one. That coped until traffic grew, then requests queued for a connection and timed out."
+}

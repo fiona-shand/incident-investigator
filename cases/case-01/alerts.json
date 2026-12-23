@@ -1,8 +1,8 @@
 [
  {
-  "time": "2026-12-23T01:04:50.000+00:00",
+  "time": "2026-12-23T01:51:55.000+00:00",
   "service": "web",
   "title": "web: more than 10% of requests are failing",
-  "value": 0.63
+  "value": 0.523
  }
 ]

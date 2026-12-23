@@ -1,0 +1,26 @@
+[
+ {
+  "time": "2026-12-23T01:31:30.000+00:00",
+  "service": "web",
+  "title": "web: pages are much slower than usual",
+  "value": 1091.9
+ },
+ {
+  "time": "2026-12-23T01:31:30.000+00:00",
+  "service": "web",
+  "title": "web: traffic is well above usual",
+  "value": 154
+ },
+ {
+  "time": "2026-12-23T01:31:35.000+00:00",
+  "service": "stock",
+  "title": "stock: more than 10% of requests are failing",
+  "value": 0.343
+ },
+ {
+  "time": "2026-12-23T01:31:35.000+00:00",
+  "service": "web",
+  "title": "web: more than 10% of requests are failing",
+  "value": 0.341
+ }
+]

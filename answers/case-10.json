@@ -1,0 +1,6 @@
+{
+  "status": "not_enough_evidence",
+  "category": "none",
+  "services": [],
+  "explanation": "Web sees payments failing, but payments' own logs and metrics stop just before that, so nothing shows why."
+}

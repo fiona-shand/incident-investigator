@@ -1,0 +1,9 @@
+{
+  "status": "cause_found",
+  "category": "missing_index",
+  "services": [
+    "stock",
+    "database"
+  ],
+  "explanation": "Stock 2.4.0 removed the index behind order history, so every lookup scans the whole table."
+}

@@ -1,0 +1,9 @@
+[
+ {
+  "time": "2026-12-23T01:53:04.040+00:00",
+  "service": "stock",
+  "from_version": "2.3.0",
+  "to_version": "2.3.1",
+  "summary": "Update base image and dependencies"
+ }
+]

@@ -1,11 +1,11 @@
-"""Start one service: python -m shop web|payments|stock"""
+"""Start one service: python -m shop web|payments|stock|cardnet"""
 
 import os
 import sys
 
 import uvicorn
 
-PORTS = {"web": 8000, "payments": 8001, "stock": 8002}
+PORTS = {"web": 8000, "payments": 8001, "stock": 8002, "cardnet": 8003}
 
 if __name__ == "__main__":
     if len(sys.argv) != 2 or sys.argv[1] not in PORTS:

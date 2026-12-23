@@ -1,0 +1,541 @@
+{"time": "2026-12-23T01:39:14.977+00:00", "service": "payments", "level": "info", "request_id": "eb2a16930bf6", "message": "charge accepted", "amount": 2200, "cardnet_ms": 45}
+{"time": "2026-12-23T01:39:14.977+00:00", "service": "payments", "level": "info", "request_id": "eb2a16930bf6", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 46.5}
+{"time": "2026-12-23T01:39:15.008+00:00", "service": "payments", "level": "info", "request_id": "d9691c85c4ab", "message": "charge accepted", "amount": 900, "cardnet_ms": 37}
+{"time": "2026-12-23T01:39:15.008+00:00", "service": "payments", "level": "info", "request_id": "d9691c85c4ab", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 38.0}
+{"time": "2026-12-23T01:39:15.131+00:00", "service": "payments", "level": "info", "request_id": "d984af7df81f", "message": "charge accepted", "amount": 4200, "cardnet_ms": 30}
+{"time": "2026-12-23T01:39:15.131+00:00", "service": "payments", "level": "info", "request_id": "d984af7df81f", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 30.9}
+{"time": "2026-12-23T01:39:15.316+00:00", "service": "payments", "level": "info", "request_id": "da8ca11b6dd6", "message": "charge accepted", "amount": 1800, "cardnet_ms": 48}
+{"time": "2026-12-23T01:39:15.316+00:00", "service": "payments", "level": "info", "request_id": "da8ca11b6dd6", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 48.5}
+{"time": "2026-12-23T01:39:15.496+00:00", "service": "payments", "level": "info", "request_id": "02e7951410fc", "message": "charge accepted", "amount": 1400, "cardnet_ms": 30}
+{"time": "2026-12-23T01:39:15.496+00:00", "service": "payments", "level": "info", "request_id": "02e7951410fc", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 31.3}
+{"time": "2026-12-23T01:39:15.548+00:00", "service": "payments", "level": "info", "request_id": "1a40b91249dc", "message": "charge accepted", "amount": 1800, "cardnet_ms": 38}
+{"time": "2026-12-23T01:39:15.548+00:00", "service": "payments", "level": "info", "request_id": "1a40b91249dc", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 39.5}
+{"time": "2026-12-23T01:39:16.000+00:00", "service": "payments", "level": "info", "request_id": "4d72994b6c69", "message": "charge accepted", "amount": 900, "cardnet_ms": 42}
+{"time": "2026-12-23T01:39:16.000+00:00", "service": "payments", "level": "info", "request_id": "4d72994b6c69", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 43.2}
+{"time": "2026-12-23T01:39:16.292+00:00", "service": "payments", "level": "info", "request_id": "0533d71ae152", "message": "charge accepted", "amount": 1400, "cardnet_ms": 44}
+{"time": "2026-12-23T01:39:16.292+00:00", "service": "payments", "level": "info", "request_id": "0533d71ae152", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 44.5}
+{"time": "2026-12-23T01:39:16.428+00:00", "service": "payments", "level": "info", "request_id": "852dadc9fd79", "message": "charge accepted", "amount": 3600, "cardnet_ms": 61}
+{"time": "2026-12-23T01:39:16.428+00:00", "service": "payments", "level": "info", "request_id": "852dadc9fd79", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 61.5}
+{"time": "2026-12-23T01:39:16.586+00:00", "service": "payments", "level": "info", "request_id": "89e1c154d67f", "message": "charge accepted", "amount": 2200, "cardnet_ms": 60}
+{"time": "2026-12-23T01:39:16.586+00:00", "service": "payments", "level": "info", "request_id": "89e1c154d67f", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 61.1}
+{"time": "2026-12-23T01:39:16.872+00:00", "service": "payments", "level": "info", "request_id": "8754966c58c3", "message": "charge accepted", "amount": 1400, "cardnet_ms": 38}
+{"time": "2026-12-23T01:39:16.872+00:00", "service": "payments", "level": "info", "request_id": "8754966c58c3", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 41.2}
+{"time": "2026-12-23T01:39:16.944+00:00", "service": "payments", "level": "info", "request_id": "8a65e93211e1", "message": "charge accepted", "amount": 2200, "cardnet_ms": 44}
+{"time": "2026-12-23T01:39:16.944+00:00", "service": "payments", "level": "info", "request_id": "8a65e93211e1", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 44.7}
+{"time": "2026-12-23T01:39:17.079+00:00", "service": "payments", "level": "info", "request_id": "b4da046f7d71", "message": "charge accepted", "amount": 1400, "cardnet_ms": 51}
+{"time": "2026-12-23T01:39:17.080+00:00", "service": "payments", "level": "info", "request_id": "b4da046f7d71", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 51.8}
+{"time": "2026-12-23T01:39:17.125+00:00", "service": "payments", "level": "info", "request_id": "b8285c838171", "message": "charge accepted", "amount": 900, "cardnet_ms": 34}
+{"time": "2026-12-23T01:39:17.126+00:00", "service": "payments", "level": "info", "request_id": "b8285c838171", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 35.4}
+{"time": "2026-12-23T01:39:17.176+00:00", "service": "payments", "level": "info", "request_id": "816083616927", "message": "charge accepted", "amount": 1800, "cardnet_ms": 25}
+{"time": "2026-12-23T01:39:17.176+00:00", "service": "payments", "level": "info", "request_id": "816083616927", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 25.5}
+{"time": "2026-12-23T01:39:17.221+00:00", "service": "payments", "level": "info", "request_id": "3ef7a3f49018", "message": "charge accepted", "amount": 900, "cardnet_ms": 31}
+{"time": "2026-12-23T01:39:17.222+00:00", "service": "payments", "level": "info", "request_id": "3ef7a3f49018", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 32.3}
+{"time": "2026-12-23T01:39:17.257+00:00", "service": "payments", "level": "info", "request_id": "661259cd3996", "message": "charge accepted", "amount": 2200, "cardnet_ms": 37}
+{"time": "2026-12-23T01:39:17.257+00:00", "service": "payments", "level": "info", "request_id": "661259cd3996", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 38.0}
+{"time": "2026-12-23T01:39:17.527+00:00", "service": "payments", "level": "info", "request_id": "aa3851002f4d", "message": "charge accepted", "amount": 2200, "cardnet_ms": 59}
+{"time": "2026-12-23T01:39:17.528+00:00", "service": "payments", "level": "info", "request_id": "aa3851002f4d", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 59.9}
+{"time": "2026-12-23T01:39:17.829+00:00", "service": "payments", "level": "info", "request_id": "8659d5beb8e1", "message": "charge accepted", "amount": 1400, "cardnet_ms": 45}
+{"time": "2026-12-23T01:39:17.829+00:00", "service": "payments", "level": "info", "request_id": "8659d5beb8e1", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 45.7}
+{"time": "2026-12-23T01:39:17.904+00:00", "service": "payments", "level": "info", "request_id": "e3fba5c97f40", "message": "charge accepted", "amount": 4200, "cardnet_ms": 56}
+{"time": "2026-12-23T01:39:17.905+00:00", "service": "payments", "level": "info", "request_id": "e3fba5c97f40", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 57.4}
+{"time": "2026-12-23T01:39:17.956+00:00", "service": "payments", "level": "info", "request_id": "02faa4d5a295", "message": "charge accepted", "amount": 4200, "cardnet_ms": 44}
+{"time": "2026-12-23T01:39:17.956+00:00", "service": "payments", "level": "info", "request_id": "02faa4d5a295", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 45.0}
+{"time": "2026-12-23T01:39:17.974+00:00", "service": "payments", "level": "info", "request_id": "659349fb7006", "message": "charge accepted", "amount": 1800, "cardnet_ms": 52}
+{"time": "2026-12-23T01:39:17.974+00:00", "service": "payments", "level": "info", "request_id": "659349fb7006", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 52.9}
+{"time": "2026-12-23T01:39:18.036+00:00", "service": "payments", "level": "info", "request_id": "c664bc08d55a", "message": "charge accepted", "amount": 900, "cardnet_ms": 61}
+{"time": "2026-12-23T01:39:18.036+00:00", "service": "payments", "level": "info", "request_id": "c664bc08d55a", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 61.4}
+{"time": "2026-12-23T01:39:18.184+00:00", "service": "payments", "level": "info", "request_id": "9e0ebcd4479c", "message": "charge accepted", "amount": 1800, "cardnet_ms": 36}
+{"time": "2026-12-23T01:39:18.184+00:00", "service": "payments", "level": "info", "request_id": "9e0ebcd4479c", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 36.8}
+{"time": "2026-12-23T01:39:18.352+00:00", "service": "payments", "level": "info", "request_id": "4f4e7bf3cc74", "message": "charge accepted", "amount": 1800, "cardnet_ms": 50}
+{"time": "2026-12-23T01:39:18.352+00:00", "service": "payments", "level": "info", "request_id": "4f4e7bf3cc74", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 50.8}
+{"time": "2026-12-23T01:39:18.420+00:00", "service": "payments", "level": "info", "request_id": "d574bedb1770", "message": "charge accepted", "amount": 3600, "cardnet_ms": 55}
+{"time": "2026-12-23T01:39:18.420+00:00", "service": "payments", "level": "info", "request_id": "d574bedb1770", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 55.8}
+{"time": "2026-12-23T01:39:18.424+00:00", "service": "payments", "level": "info", "request_id": "d436532bb98c", "message": "charge accepted", "amount": 2200, "cardnet_ms": 62}
+{"time": "2026-12-23T01:39:18.424+00:00", "service": "payments", "level": "info", "request_id": "d436532bb98c", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 62.6}
+{"time": "2026-12-23T01:39:18.464+00:00", "service": "payments", "level": "info", "request_id": "c67e87db44fb", "message": "charge accepted", "amount": 2200, "cardnet_ms": 36}
+{"time": "2026-12-23T01:39:18.464+00:00", "service": "payments", "level": "info", "request_id": "c67e87db44fb", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 36.9}
+{"time": "2026-12-23T01:39:18.475+00:00", "service": "payments", "level": "info", "request_id": "12ecbe06072c", "message": "charge accepted", "amount": 6600, "cardnet_ms": 44}
+{"time": "2026-12-23T01:39:18.475+00:00", "service": "payments", "level": "info", "request_id": "12ecbe06072c", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 44.9}
+{"time": "2026-12-23T01:39:18.548+00:00", "service": "payments", "level": "info", "request_id": "bccd4a1fa40d", "message": "charge accepted", "amount": 4400, "cardnet_ms": 58}
+{"time": "2026-12-23T01:39:18.548+00:00", "service": "payments", "level": "info", "request_id": "bccd4a1fa40d", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 59.0}
+{"time": "2026-12-23T01:39:18.631+00:00", "service": "payments", "level": "info", "request_id": "56b69830b3ce", "message": "charge accepted", "amount": 1800, "cardnet_ms": 37}
+{"time": "2026-12-23T01:39:18.631+00:00", "service": "payments", "level": "info", "request_id": "56b69830b3ce", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 38.1}
+{"time": "2026-12-23T01:39:18.782+00:00", "service": "payments", "level": "info", "request_id": "c3774ed06e6a", "message": "charge accepted", "amount": 4200, "cardnet_ms": 31}
+{"time": "2026-12-23T01:39:18.782+00:00", "service": "payments", "level": "info", "request_id": "c3774ed06e6a", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 32.5}
+{"time": "2026-12-23T01:39:18.859+00:00", "service": "payments", "level": "info", "request_id": "0bbc653531b1", "message": "charge accepted", "amount": 2700, "cardnet_ms": 45}
+{"time": "2026-12-23T01:39:18.860+00:00", "service": "payments", "level": "info", "request_id": "0bbc653531b1", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 47.5}
+{"time": "2026-12-23T01:39:18.932+00:00", "service": "payments", "level": "info", "request_id": "395a9ea3e19b", "message": "charge accepted", "amount": 2800, "cardnet_ms": 53}
+{"time": "2026-12-23T01:39:18.932+00:00", "service": "payments", "level": "info", "request_id": "395a9ea3e19b", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 54.4}
+{"time": "2026-12-23T01:39:18.999+00:00", "service": "payments", "level": "info", "request_id": "93c3ab6232f6", "message": "charge accepted", "amount": 1400, "cardnet_ms": 57}
+{"time": "2026-12-23T01:39:18.999+00:00", "service": "payments", "level": "info", "request_id": "93c3ab6232f6", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 58.6}
+{"time": "2026-12-23T01:39:19.145+00:00", "service": "payments", "level": "info", "request_id": "d353b54cfda8", "message": "charge accepted", "amount": 1800, "cardnet_ms": 26}
+{"time": "2026-12-23T01:39:19.145+00:00", "service": "payments", "level": "info", "request_id": "d353b54cfda8", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 26.6}
+{"time": "2026-12-23T01:39:19.193+00:00", "service": "payments", "level": "info", "request_id": "f3cfd8e2ba21", "message": "charge accepted", "amount": 1800, "cardnet_ms": 42}
+{"time": "2026-12-23T01:39:19.193+00:00", "service": "payments", "level": "info", "request_id": "f3cfd8e2ba21", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 42.3}
+{"time": "2026-12-23T01:39:19.388+00:00", "service": "payments", "level": "info", "request_id": "dc09d0d7c73d", "message": "charge accepted", "amount": 4400, "cardnet_ms": 30}
+{"time": "2026-12-23T01:39:19.388+00:00", "service": "payments", "level": "info", "request_id": "dc09d0d7c73d", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 31.0}
+{"time": "2026-12-23T01:39:19.521+00:00", "service": "payments", "level": "info", "request_id": "2005ec48e239", "message": "charge accepted", "amount": 1400, "cardnet_ms": 48}
+{"time": "2026-12-23T01:39:19.521+00:00", "service": "payments", "level": "info", "request_id": "2005ec48e239", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 49.4}
+{"time": "2026-12-23T01:39:19.723+00:00", "service": "payments", "level": "info", "request_id": "12ad4bc7ba43", "message": "charge accepted", "amount": 2200, "cardnet_ms": 49}
+{"time": "2026-12-23T01:39:19.723+00:00", "service": "payments", "level": "info", "request_id": "12ad4bc7ba43", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 50.0}
+{"time": "2026-12-23T01:39:19.755+00:00", "service": "payments", "level": "info", "request_id": "bb38b2db24d3", "message": "charge accepted", "amount": 2200, "cardnet_ms": 51}
+{"time": "2026-12-23T01:39:19.755+00:00", "service": "payments", "level": "info", "request_id": "bb38b2db24d3", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 51.6}
+{"time": "2026-12-23T01:39:19.784+00:00", "service": "payments", "level": "info", "request_id": "76047e579281", "message": "charge accepted", "amount": 1400, "cardnet_ms": 46}
+{"time": "2026-12-23T01:39:19.785+00:00", "service": "payments", "level": "info", "request_id": "76047e579281", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 47.1}
+{"time": "2026-12-23T01:39:19.901+00:00", "service": "payments", "level": "info", "request_id": "c63f8e81453b", "message": "charge accepted", "amount": 2800, "cardnet_ms": 53}
+{"time": "2026-12-23T01:39:19.901+00:00", "service": "payments", "level": "info", "request_id": "c63f8e81453b", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 53.9}
+{"time": "2026-12-23T01:39:19.989+00:00", "service": "payments", "level": "info", "request_id": "7e10dd1afe7c", "message": "charge accepted", "amount": 1400, "cardnet_ms": 54}
+{"time": "2026-12-23T01:39:19.989+00:00", "service": "payments", "level": "info", "request_id": "7e10dd1afe7c", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 54.8}
+{"time": "2026-12-23T01:39:20.092+00:00", "service": "payments", "level": "info", "request_id": "ee3a2a08dec6", "message": "charge accepted", "amount": 4400, "cardnet_ms": 43}
+{"time": "2026-12-23T01:39:20.092+00:00", "service": "payments", "level": "info", "request_id": "ee3a2a08dec6", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 44.5}
+{"time": "2026-12-23T01:39:20.107+00:00", "service": "payments", "level": "info", "request_id": "5cd5a82fffea", "message": "charge accepted", "amount": 900, "cardnet_ms": 26}
+{"time": "2026-12-23T01:39:20.108+00:00", "service": "payments", "level": "info", "request_id": "5cd5a82fffea", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 26.6}
+{"time": "2026-12-23T01:39:20.160+00:00", "service": "payments", "level": "info", "request_id": "c7a5694a57e2", "message": "charge accepted", "amount": 5400, "cardnet_ms": 47}
+{"time": "2026-12-23T01:39:20.160+00:00", "service": "payments", "level": "info", "request_id": "c7a5694a57e2", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 47.7}
+{"time": "2026-12-23T01:39:20.277+00:00", "service": "payments", "level": "info", "request_id": "3df348387e76", "message": "charge accepted", "amount": 900, "cardnet_ms": 59}
+{"time": "2026-12-23T01:39:20.278+00:00", "service": "payments", "level": "info", "request_id": "3df348387e76", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 60.0}
+{"time": "2026-12-23T01:39:20.354+00:00", "service": "payments", "level": "info", "request_id": "bf273c226767", "message": "charge accepted", "amount": 3600, "cardnet_ms": 47}
+{"time": "2026-12-23T01:39:20.354+00:00", "service": "payments", "level": "info", "request_id": "bf273c226767", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 48.2}
+{"time": "2026-12-23T01:39:20.467+00:00", "service": "payments", "level": "info", "request_id": "957076b6f9f9", "message": "charge accepted", "amount": 2700, "cardnet_ms": 53}
+{"time": "2026-12-23T01:39:20.467+00:00", "service": "payments", "level": "info", "request_id": "957076b6f9f9", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 53.6}
+{"time": "2026-12-23T01:39:20.511+00:00", "service": "payments", "level": "info", "request_id": "a36ad53ecf31", "message": "charge accepted", "amount": 2200, "cardnet_ms": 54}
+{"time": "2026-12-23T01:39:20.511+00:00", "service": "payments", "level": "info", "request_id": "a36ad53ecf31", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 55.1}
+{"time": "2026-12-23T01:39:20.657+00:00", "service": "payments", "level": "info", "request_id": "a72f4cc9098c", "message": "charge accepted", "amount": 1800, "cardnet_ms": 52}
+{"time": "2026-12-23T01:39:20.657+00:00", "service": "payments", "level": "info", "request_id": "a72f4cc9098c", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 52.7}
+{"time": "2026-12-23T01:39:20.680+00:00", "service": "payments", "level": "info", "request_id": "a09cac5f0bf5", "message": "charge accepted", "amount": 5400, "cardnet_ms": 39}
+{"time": "2026-12-23T01:39:20.680+00:00", "service": "payments", "level": "info", "request_id": "a09cac5f0bf5", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 39.4}
+{"time": "2026-12-23T01:39:20.727+00:00", "service": "payments", "level": "info", "request_id": "c400ba50e5af", "message": "charge accepted", "amount": 5400, "cardnet_ms": 58}
+{"time": "2026-12-23T01:39:20.727+00:00", "service": "payments", "level": "info", "request_id": "c400ba50e5af", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 58.9}
+{"time": "2026-12-23T01:39:20.985+00:00", "service": "payments", "level": "info", "request_id": "5a6ccaa657e1", "message": "charge accepted", "amount": 3600, "cardnet_ms": 51}
+{"time": "2026-12-23T01:39:20.985+00:00", "service": "payments", "level": "info", "request_id": "5a6ccaa657e1", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 51.7}
+{"time": "2026-12-23T01:39:21.060+00:00", "service": "payments", "level": "info", "request_id": "81b8687a7136", "message": "charge accepted", "amount": 1400, "cardnet_ms": 27}
+{"time": "2026-12-23T01:39:21.060+00:00", "service": "payments", "level": "info", "request_id": "81b8687a7136", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 27.7}
+{"time": "2026-12-23T01:39:21.126+00:00", "service": "payments", "level": "info", "request_id": "a38553a21c28", "message": "charge accepted", "amount": 900, "cardnet_ms": 32}
+{"time": "2026-12-23T01:39:21.126+00:00", "service": "payments", "level": "info", "request_id": "a38553a21c28", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 32.6}
+{"time": "2026-12-23T01:39:21.143+00:00", "service": "payments", "level": "info", "request_id": "ec5b483aa02a", "message": "charge accepted", "amount": 1400, "cardnet_ms": 26}
+{"time": "2026-12-23T01:39:21.143+00:00", "service": "payments", "level": "info", "request_id": "ec5b483aa02a", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 27.3}
+{"time": "2026-12-23T01:39:21.323+00:00", "service": "payments", "level": "info", "request_id": "7d14b75deba9", "message": "charge accepted", "amount": 900, "cardnet_ms": 51}
+{"time": "2026-12-23T01:39:21.323+00:00", "service": "payments", "level": "info", "request_id": "7d14b75deba9", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 52.3}
+{"time": "2026-12-23T01:39:21.371+00:00", "service": "payments", "level": "info", "request_id": "63a1fedeca11", "message": "charge accepted", "amount": 900, "cardnet_ms": 33}
+{"time": "2026-12-23T01:39:21.371+00:00", "service": "payments", "level": "info", "request_id": "63a1fedeca11", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 33.7}
+{"time": "2026-12-23T01:39:21.558+00:00", "service": "payments", "level": "info", "request_id": "6283590e47e8", "message": "charge accepted", "amount": 900, "cardnet_ms": 56}
+{"time": "2026-12-23T01:39:21.558+00:00", "service": "payments", "level": "info", "request_id": "6283590e47e8", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 56.7}
+{"time": "2026-12-23T01:39:21.583+00:00", "service": "payments", "level": "info", "request_id": "97c97369f668", "message": "charge accepted", "amount": 2800, "cardnet_ms": 61}
+{"time": "2026-12-23T01:39:21.583+00:00", "service": "payments", "level": "info", "request_id": "97c97369f668", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 62.0}
+{"time": "2026-12-23T01:39:21.999+00:00", "service": "payments", "level": "info", "request_id": "7f8d393fc389", "message": "charge accepted", "amount": 1800, "cardnet_ms": 53}
+{"time": "2026-12-23T01:39:22.000+00:00", "service": "payments", "level": "info", "request_id": "7f8d393fc389", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 54.1}
+{"time": "2026-12-23T01:39:22.272+00:00", "service": "payments", "level": "info", "request_id": "085f815766d1", "message": "charge accepted", "amount": 1800, "cardnet_ms": 36}
+{"time": "2026-12-23T01:39:22.273+00:00", "service": "payments", "level": "info", "request_id": "085f815766d1", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 36.8}
+{"time": "2026-12-23T01:39:22.476+00:00", "service": "payments", "level": "info", "request_id": "bc100671502c", "message": "charge accepted", "amount": 900, "cardnet_ms": 27}
+{"time": "2026-12-23T01:39:22.476+00:00", "service": "payments", "level": "info", "request_id": "bc100671502c", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 27.8}
+{"time": "2026-12-23T01:39:22.626+00:00", "service": "payments", "level": "info", "request_id": "5bf58e8f04ab", "message": "charge accepted", "amount": 900, "cardnet_ms": 50}
+{"time": "2026-12-23T01:39:22.627+00:00", "service": "payments", "level": "info", "request_id": "5bf58e8f04ab", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 50.7}
+{"time": "2026-12-23T01:39:22.711+00:00", "service": "payments", "level": "info", "request_id": "c8bb83c99148", "message": "charge accepted", "amount": 4200, "cardnet_ms": 59}
+{"time": "2026-12-23T01:39:22.712+00:00", "service": "payments", "level": "info", "request_id": "c8bb83c99148", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 59.7}
+{"time": "2026-12-23T01:39:23.046+00:00", "service": "payments", "level": "info", "request_id": "01c0709efd00", "message": "charge accepted", "amount": 900, "cardnet_ms": 34}
+{"time": "2026-12-23T01:39:23.046+00:00", "service": "payments", "level": "info", "request_id": "01c0709efd00", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 35.4}
+{"time": "2026-12-23T01:39:23.343+00:00", "service": "payments", "level": "info", "request_id": "a66635aa5e83", "message": "card declined", "cardnet_ms": 50}
+{"time": "2026-12-23T01:39:23.343+00:00", "service": "payments", "level": "info", "request_id": "a66635aa5e83", "message": "request finished", "method": "POST", "path": "/charge", "status": 402, "duration_ms": 51.3}
+{"time": "2026-12-23T01:39:23.420+00:00", "service": "payments", "level": "info", "request_id": "fe7424f4b9fc", "message": "card declined", "cardnet_ms": 40}
+{"time": "2026-12-23T01:39:23.421+00:00", "service": "payments", "level": "info", "request_id": "fe7424f4b9fc", "message": "request finished", "method": "POST", "path": "/charge", "status": 402, "duration_ms": 40.2}
+{"time": "2026-12-23T01:39:23.772+00:00", "service": "payments", "level": "info", "request_id": "54800dbba716", "message": "charge accepted", "amount": 2800, "cardnet_ms": 26}
+{"time": "2026-12-23T01:39:23.773+00:00", "service": "payments", "level": "info", "request_id": "54800dbba716", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 26.6}
+{"time": "2026-12-23T01:39:23.923+00:00", "service": "payments", "level": "info", "request_id": "d95e52129a6c", "message": "charge accepted", "amount": 1800, "cardnet_ms": 75}
+{"time": "2026-12-23T01:39:23.923+00:00", "service": "payments", "level": "info", "request_id": "d95e52129a6c", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 76.4}
+{"time": "2026-12-23T01:39:24.023+00:00", "service": "payments", "level": "info", "request_id": "2cd7b6a83be0", "message": "charge accepted", "amount": 1800, "cardnet_ms": 52}
+{"time": "2026-12-23T01:39:24.023+00:00", "service": "payments", "level": "info", "request_id": "2cd7b6a83be0", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 53.5}
+{"time": "2026-12-23T01:39:24.085+00:00", "service": "payments", "level": "info", "request_id": "74154f2bdf7f", "message": "charge accepted", "amount": 1800, "cardnet_ms": 52}
+{"time": "2026-12-23T01:39:24.086+00:00", "service": "payments", "level": "info", "request_id": "74154f2bdf7f", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 53.0}
+{"time": "2026-12-23T01:39:24.368+00:00", "service": "payments", "level": "info", "request_id": "b65f497ae038", "message": "charge accepted", "amount": 900, "cardnet_ms": 36}
+{"time": "2026-12-23T01:39:24.368+00:00", "service": "payments", "level": "info", "request_id": "b65f497ae038", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 37.3}
+{"time": "2026-12-23T01:39:24.388+00:00", "service": "payments", "level": "info", "request_id": "c28108999d1e", "message": "charge accepted", "amount": 4200, "cardnet_ms": 29}
+{"time": "2026-12-23T01:39:24.388+00:00", "service": "payments", "level": "info", "request_id": "c28108999d1e", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 29.7}
+{"time": "2026-12-23T01:39:24.832+00:00", "service": "payments", "level": "info", "request_id": "3480bbaab5e7", "message": "charge accepted", "amount": 1800, "cardnet_ms": 59}
+{"time": "2026-12-23T01:39:24.832+00:00", "service": "payments", "level": "info", "request_id": "3480bbaab5e7", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 60.3}
+{"time": "2026-12-23T01:39:24.839+00:00", "service": "payments", "level": "info", "request_id": "a4a5eac70277", "message": "charge accepted", "amount": 2200, "cardnet_ms": 49}
+{"time": "2026-12-23T01:39:24.839+00:00", "service": "payments", "level": "info", "request_id": "a4a5eac70277", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 49.5}
+{"time": "2026-12-23T01:39:25.172+00:00", "service": "payments", "level": "info", "request_id": "dce95e3b377c", "message": "charge accepted", "amount": 1800, "cardnet_ms": 46}
+{"time": "2026-12-23T01:39:25.173+00:00", "service": "payments", "level": "info", "request_id": "dce95e3b377c", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 46.9}
+{"time": "2026-12-23T01:39:25.240+00:00", "service": "payments", "level": "info", "request_id": "5a4b09209e58", "message": "charge accepted", "amount": 900, "cardnet_ms": 50}
+{"time": "2026-12-23T01:39:25.240+00:00", "service": "payments", "level": "info", "request_id": "5a4b09209e58", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 51.0}
+{"time": "2026-12-23T01:39:25.443+00:00", "service": "payments", "level": "info", "request_id": "09422886c83c", "message": "charge accepted", "amount": 4200, "cardnet_ms": 59}
+{"time": "2026-12-23T01:39:25.443+00:00", "service": "payments", "level": "info", "request_id": "09422886c83c", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 60.2}
+{"time": "2026-12-23T01:39:26.147+00:00", "service": "payments", "level": "info", "request_id": "c4e780c54014", "message": "charge accepted", "amount": 1800, "cardnet_ms": 63}
+{"time": "2026-12-23T01:39:26.147+00:00", "service": "payments", "level": "info", "request_id": "16a937c8bc44", "message": "charge accepted", "amount": 1400, "cardnet_ms": 35}
+{"time": "2026-12-23T01:39:26.147+00:00", "service": "payments", "level": "info", "request_id": "c4e780c54014", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 64.4}
+{"time": "2026-12-23T01:39:26.148+00:00", "service": "payments", "level": "info", "request_id": "16a937c8bc44", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 36.3}
+{"time": "2026-12-23T01:39:26.257+00:00", "service": "payments", "level": "info", "request_id": "63697c45f639", "message": "charge accepted", "amount": 4400, "cardnet_ms": 33}
+{"time": "2026-12-23T01:39:26.257+00:00", "service": "payments", "level": "info", "request_id": "63697c45f639", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 33.8}
+{"time": "2026-12-23T01:39:26.328+00:00", "service": "payments", "level": "info", "request_id": "328ca19bbf3f", "message": "charge accepted", "amount": 2700, "cardnet_ms": 39}
+{"time": "2026-12-23T01:39:26.328+00:00", "service": "payments", "level": "info", "request_id": "328ca19bbf3f", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 39.9}
+{"time": "2026-12-23T01:39:26.412+00:00", "service": "payments", "level": "info", "request_id": "4b8452cf96b5", "message": "charge accepted", "amount": 4400, "cardnet_ms": 47}
+{"time": "2026-12-23T01:39:26.412+00:00", "service": "payments", "level": "info", "request_id": "4b8452cf96b5", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 47.7}
+{"time": "2026-12-23T01:39:26.609+00:00", "service": "payments", "level": "info", "request_id": "b65d4b684c29", "message": "charge accepted", "amount": 900, "cardnet_ms": 52}
+{"time": "2026-12-23T01:39:26.610+00:00", "service": "payments", "level": "info", "request_id": "b65d4b684c29", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 53.1}
+{"time": "2026-12-23T01:39:26.852+00:00", "service": "payments", "level": "info", "request_id": "572768b663ce", "message": "charge accepted", "amount": 2800, "cardnet_ms": 57}
+{"time": "2026-12-23T01:39:26.852+00:00", "service": "payments", "level": "info", "request_id": "572768b663ce", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 58.6}
+{"time": "2026-12-23T01:39:26.939+00:00", "service": "payments", "level": "info", "request_id": "45f30f1a04e5", "message": "charge accepted", "amount": 900, "cardnet_ms": 53}
+{"time": "2026-12-23T01:39:26.939+00:00", "service": "payments", "level": "info", "request_id": "45f30f1a04e5", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 53.5}
+{"time": "2026-12-23T01:39:27.192+00:00", "service": "payments", "level": "info", "request_id": "fe6163a7b2d0", "message": "charge accepted", "amount": 1400, "cardnet_ms": 37}
+{"time": "2026-12-23T01:39:27.192+00:00", "service": "payments", "level": "info", "request_id": "fe6163a7b2d0", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 37.5}
+{"time": "2026-12-23T01:39:27.282+00:00", "service": "payments", "level": "info", "request_id": "bc75029a2fe5", "message": "charge accepted", "amount": 4200, "cardnet_ms": 25}
+{"time": "2026-12-23T01:39:27.283+00:00", "service": "payments", "level": "info", "request_id": "bc75029a2fe5", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 26.6}
+{"time": "2026-12-23T01:39:27.535+00:00", "service": "payments", "level": "info", "request_id": "b996b2f8d676", "message": "charge accepted", "amount": 4200, "cardnet_ms": 25}
+{"time": "2026-12-23T01:39:27.535+00:00", "service": "payments", "level": "info", "request_id": "b996b2f8d676", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 26.0}
+{"time": "2026-12-23T01:39:27.611+00:00", "service": "payments", "level": "info", "request_id": "804233029974", "message": "charge accepted", "amount": 1800, "cardnet_ms": 34}
+{"time": "2026-12-23T01:39:27.612+00:00", "service": "payments", "level": "info", "request_id": "804233029974", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 35.1}
+{"time": "2026-12-23T01:39:27.662+00:00", "service": "payments", "level": "info", "request_id": "4fa246bd0e92", "message": "charge accepted", "amount": 1800, "cardnet_ms": 33}
+{"time": "2026-12-23T01:39:27.662+00:00", "service": "payments", "level": "info", "request_id": "4fa246bd0e92", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 34.5}
+{"time": "2026-12-23T01:39:27.772+00:00", "service": "payments", "level": "info", "request_id": "39b93e978266", "message": "charge accepted", "amount": 1800, "cardnet_ms": 63}
+{"time": "2026-12-23T01:39:27.773+00:00", "service": "payments", "level": "info", "request_id": "39b93e978266", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 64.7}
+{"time": "2026-12-23T01:39:28.037+00:00", "service": "payments", "level": "info", "request_id": "63597ba56f14", "message": "charge accepted", "amount": 6600, "cardnet_ms": 33}
+{"time": "2026-12-23T01:39:28.037+00:00", "service": "payments", "level": "info", "request_id": "63597ba56f14", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 34.3}
+{"time": "2026-12-23T01:39:28.044+00:00", "service": "payments", "level": "info", "request_id": "e27bede756a1", "message": "charge accepted", "amount": 2200, "cardnet_ms": 45}
+{"time": "2026-12-23T01:39:28.044+00:00", "service": "payments", "level": "info", "request_id": "e27bede756a1", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 45.6}
+{"time": "2026-12-23T01:39:28.153+00:00", "service": "payments", "level": "info", "request_id": "99d4a5857a0d", "message": "card declined", "cardnet_ms": 59}
+{"time": "2026-12-23T01:39:28.153+00:00", "service": "payments", "level": "info", "request_id": "99d4a5857a0d", "message": "request finished", "method": "POST", "path": "/charge", "status": 402, "duration_ms": 59.6}
+{"time": "2026-12-23T01:39:28.159+00:00", "service": "payments", "level": "info", "request_id": "6af76307cb9f", "message": "charge accepted", "amount": 2200, "cardnet_ms": 62}
+{"time": "2026-12-23T01:39:28.160+00:00", "service": "payments", "level": "info", "request_id": "6af76307cb9f", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 62.4}
+{"time": "2026-12-23T01:39:28.470+00:00", "service": "payments", "level": "info", "request_id": "5002b58acbfb", "message": "charge accepted", "amount": 1400, "cardnet_ms": 44}
+{"time": "2026-12-23T01:39:28.471+00:00", "service": "payments", "level": "info", "request_id": "5002b58acbfb", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 45.3}
+{"time": "2026-12-23T01:39:28.516+00:00", "service": "payments", "level": "info", "request_id": "dfab5769c99d", "message": "charge accepted", "amount": 4200, "cardnet_ms": 27}
+{"time": "2026-12-23T01:39:28.516+00:00", "service": "payments", "level": "info", "request_id": "dfab5769c99d", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 28.1}
+{"time": "2026-12-23T01:39:28.556+00:00", "service": "payments", "level": "info", "request_id": "be1dcad9aa12", "message": "charge accepted", "amount": 2200, "cardnet_ms": 48}
+{"time": "2026-12-23T01:39:28.556+00:00", "service": "payments", "level": "info", "request_id": "be1dcad9aa12", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 49.4}
+{"time": "2026-12-23T01:39:28.629+00:00", "service": "payments", "level": "info", "request_id": "4159d864d7a6", "message": "charge accepted", "amount": 4400, "cardnet_ms": 58}
+{"time": "2026-12-23T01:39:28.629+00:00", "service": "payments", "level": "info", "request_id": "4159d864d7a6", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 58.5}
+{"time": "2026-12-23T01:39:28.707+00:00", "service": "payments", "level": "info", "request_id": "b820e1f00711", "message": "charge accepted", "amount": 1800, "cardnet_ms": 42}
+{"time": "2026-12-23T01:39:28.708+00:00", "service": "payments", "level": "info", "request_id": "b820e1f00711", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 42.7}
+{"time": "2026-12-23T01:39:28.777+00:00", "service": "payments", "level": "info", "request_id": "a0ad4958c984", "message": "charge accepted", "amount": 4200, "cardnet_ms": 56}
+{"time": "2026-12-23T01:39:28.778+00:00", "service": "payments", "level": "info", "request_id": "a0ad4958c984", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 57.1}
+{"time": "2026-12-23T01:39:28.786+00:00", "service": "payments", "level": "info", "request_id": "fbee863714bf", "message": "charge accepted", "amount": 1400, "cardnet_ms": 32}
+{"time": "2026-12-23T01:39:28.786+00:00", "service": "payments", "level": "info", "request_id": "fbee863714bf", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 33.3}
+{"time": "2026-12-23T01:39:28.836+00:00", "service": "payments", "level": "info", "request_id": "7d8e9840729f", "message": "charge accepted", "amount": 900, "cardnet_ms": 51}
+{"time": "2026-12-23T01:39:28.836+00:00", "service": "payments", "level": "info", "request_id": "7d8e9840729f", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 52.5}
+{"time": "2026-12-23T01:39:29.593+00:00", "service": "payments", "level": "info", "request_id": null, "message": "service started", "version": "1.4.2"}
+{"time": "2026-12-23T01:39:29.726+00:00", "service": "payments", "level": "info", "request_id": "5136ebf3ef8f", "message": "charge accepted", "amount": 2200, "cardnet_ms": 59}
+{"time": "2026-12-23T01:39:29.727+00:00", "service": "payments", "level": "info", "request_id": "b51abdab6b8d", "message": "charge accepted", "amount": 5400, "cardnet_ms": 66}
+{"time": "2026-12-23T01:39:29.727+00:00", "service": "payments", "level": "info", "request_id": "5136ebf3ef8f", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 60.6}
+{"time": "2026-12-23T01:39:29.727+00:00", "service": "payments", "level": "info", "request_id": "b51abdab6b8d", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 68.0}
+{"time": "2026-12-23T01:39:29.822+00:00", "service": "payments", "level": "info", "request_id": "faf541d25d75", "message": "charge accepted", "amount": 4200, "cardnet_ms": 55}
+{"time": "2026-12-23T01:39:29.822+00:00", "service": "payments", "level": "info", "request_id": "faf541d25d75", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 55.9}
+{"time": "2026-12-23T01:39:29.903+00:00", "service": "payments", "level": "info", "request_id": "cca34f0e8406", "message": "charge accepted", "amount": 1800, "cardnet_ms": 44}
+{"time": "2026-12-23T01:39:29.904+00:00", "service": "payments", "level": "info", "request_id": "cca34f0e8406", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 45.4}
+{"time": "2026-12-23T01:39:29.950+00:00", "service": "payments", "level": "info", "request_id": "17dd49d8f8eb", "message": "charge accepted", "amount": 4400, "cardnet_ms": 26}
+{"time": "2026-12-23T01:39:29.950+00:00", "service": "payments", "level": "info", "request_id": "17dd49d8f8eb", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 26.6}
+{"time": "2026-12-23T01:39:30.012+00:00", "service": "payments", "level": "info", "request_id": "aff826c8f6d1", "message": "charge accepted", "amount": 4400, "cardnet_ms": 56}
+{"time": "2026-12-23T01:39:30.012+00:00", "service": "payments", "level": "info", "request_id": "aff826c8f6d1", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 57.0}
+{"time": "2026-12-23T01:39:30.599+00:00", "service": "payments", "level": "info", "request_id": "b47abf7a6677", "message": "charge accepted", "amount": 2700, "cardnet_ms": 29}
+{"time": "2026-12-23T01:39:30.600+00:00", "service": "payments", "level": "info", "request_id": "b47abf7a6677", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 30.0}
+{"time": "2026-12-23T01:39:30.607+00:00", "service": "payments", "level": "info", "request_id": "16dffe74ce2f", "message": "charge accepted", "amount": 1800, "cardnet_ms": 57}
+{"time": "2026-12-23T01:39:30.607+00:00", "service": "payments", "level": "info", "request_id": "16dffe74ce2f", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 57.6}
+{"time": "2026-12-23T01:39:30.664+00:00", "service": "payments", "level": "info", "request_id": "d4f1a95270d6", "message": "charge accepted", "amount": 1800, "cardnet_ms": 28}
+{"time": "2026-12-23T01:39:30.664+00:00", "service": "payments", "level": "info", "request_id": "d4f1a95270d6", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 28.8}
+{"time": "2026-12-23T01:39:30.739+00:00", "service": "payments", "level": "info", "request_id": "aaa244440c50", "message": "charge accepted", "amount": 1800, "cardnet_ms": 62}
+{"time": "2026-12-23T01:39:30.740+00:00", "service": "payments", "level": "info", "request_id": "aaa244440c50", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 62.9}
+{"time": "2026-12-23T01:39:30.745+00:00", "service": "payments", "level": "info", "request_id": "4d0ae8574e9f", "message": "charge accepted", "amount": 2700, "cardnet_ms": 46}
+{"time": "2026-12-23T01:39:30.746+00:00", "service": "payments", "level": "info", "request_id": "4d0ae8574e9f", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 46.9}
+{"time": "2026-12-23T01:39:30.822+00:00", "service": "payments", "level": "info", "request_id": "e675976d3ea2", "message": "charge accepted", "amount": 3600, "cardnet_ms": 64}
+{"time": "2026-12-23T01:39:30.823+00:00", "service": "payments", "level": "info", "request_id": "e675976d3ea2", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 65.3}
+{"time": "2026-12-23T01:39:30.840+00:00", "service": "payments", "level": "info", "request_id": "97ce72aa594e", "message": "charge accepted", "amount": 4400, "cardnet_ms": 63}
+{"time": "2026-12-23T01:39:30.840+00:00", "service": "payments", "level": "info", "request_id": "97ce72aa594e", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 63.6}
+{"time": "2026-12-23T01:39:30.855+00:00", "service": "payments", "level": "info", "request_id": "cc7670a1ebb7", "message": "charge accepted", "amount": 1400, "cardnet_ms": 32}
+{"time": "2026-12-23T01:39:30.855+00:00", "service": "payments", "level": "info", "request_id": "cc7670a1ebb7", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 34.0}
+{"time": "2026-12-23T01:39:31.119+00:00", "service": "payments", "level": "info", "request_id": "a74c53b1863a", "message": "charge accepted", "amount": 1400, "cardnet_ms": 37}
+{"time": "2026-12-23T01:39:31.119+00:00", "service": "payments", "level": "info", "request_id": "a74c53b1863a", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 37.9}
+{"time": "2026-12-23T01:39:31.176+00:00", "service": "payments", "level": "info", "request_id": "52a4923daa46", "message": "charge accepted", "amount": 2200, "cardnet_ms": 29}
+{"time": "2026-12-23T01:39:31.176+00:00", "service": "payments", "level": "info", "request_id": "52a4923daa46", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 29.9}
+{"time": "2026-12-23T01:39:31.479+00:00", "service": "payments", "level": "info", "request_id": "98ef7f310682", "message": "charge accepted", "amount": 4400, "cardnet_ms": 49}
+{"time": "2026-12-23T01:39:31.480+00:00", "service": "payments", "level": "info", "request_id": "98ef7f310682", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 50.1}
+{"time": "2026-12-23T01:39:31.552+00:00", "service": "payments", "level": "info", "request_id": "55daca6e4c5d", "message": "charge accepted", "amount": 1800, "cardnet_ms": 57}
+{"time": "2026-12-23T01:39:31.552+00:00", "service": "payments", "level": "info", "request_id": "55daca6e4c5d", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 57.7}
+{"time": "2026-12-23T01:39:31.699+00:00", "service": "payments", "level": "info", "request_id": "9b207750bfc3", "message": "charge accepted", "amount": 1400, "cardnet_ms": 28}
+{"time": "2026-12-23T01:39:31.699+00:00", "service": "payments", "level": "info", "request_id": "9b207750bfc3", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 28.8}
+{"time": "2026-12-23T01:39:31.821+00:00", "service": "payments", "level": "info", "request_id": "1eb32943310d", "message": "charge accepted", "amount": 900, "cardnet_ms": 64}
+{"time": "2026-12-23T01:39:31.821+00:00", "service": "payments", "level": "info", "request_id": "1eb32943310d", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 65.5}
+{"time": "2026-12-23T01:39:31.923+00:00", "service": "payments", "level": "info", "request_id": "15a9293ab2e7", "message": "charge accepted", "amount": 5400, "cardnet_ms": 27}
+{"time": "2026-12-23T01:39:31.923+00:00", "service": "payments", "level": "info", "request_id": "15a9293ab2e7", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 27.8}
+{"time": "2026-12-23T01:39:31.985+00:00", "service": "payments", "level": "info", "request_id": "2acbff867138", "message": "charge accepted", "amount": 6500, "cardnet_ms": 25}
+{"time": "2026-12-23T01:39:31.985+00:00", "service": "payments", "level": "info", "request_id": "2acbff867138", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 26.3}
+{"time": "2026-12-23T01:39:32.007+00:00", "service": "payments", "level": "info", "request_id": "d16c0ff8652f", "message": "charge accepted", "amount": 3600, "cardnet_ms": 36}
+{"time": "2026-12-23T01:39:32.007+00:00", "service": "payments", "level": "info", "request_id": "d16c0ff8652f", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 36.6}
+{"time": "2026-12-23T01:39:32.187+00:00", "service": "payments", "level": "info", "request_id": "0c12c09c2984", "message": "charge accepted", "amount": 900, "cardnet_ms": 58}
+{"time": "2026-12-23T01:39:32.187+00:00", "service": "payments", "level": "info", "request_id": "0c12c09c2984", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 59.1}
+{"time": "2026-12-23T01:39:32.189+00:00", "service": "payments", "level": "info", "request_id": "18e97244ba06", "message": "charge accepted", "amount": 900, "cardnet_ms": 46}
+{"time": "2026-12-23T01:39:32.189+00:00", "service": "payments", "level": "info", "request_id": "18e97244ba06", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 46.4}
+{"time": "2026-12-23T01:39:32.512+00:00", "service": "payments", "level": "info", "request_id": "16abfe62874d", "message": "charge accepted", "amount": 4400, "cardnet_ms": 29}
+{"time": "2026-12-23T01:39:32.513+00:00", "service": "payments", "level": "info", "request_id": "16abfe62874d", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 30.4}
+{"time": "2026-12-23T01:39:32.589+00:00", "service": "payments", "level": "info", "request_id": "103ea068e312", "message": "charge accepted", "amount": 1800, "cardnet_ms": 41}
+{"time": "2026-12-23T01:39:32.589+00:00", "service": "payments", "level": "info", "request_id": "103ea068e312", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 41.3}
+{"time": "2026-12-23T01:39:32.630+00:00", "service": "payments", "level": "info", "request_id": "7ecae2baeb25", "message": "charge accepted", "amount": 4200, "cardnet_ms": 61}
+{"time": "2026-12-23T01:39:32.630+00:00", "service": "payments", "level": "info", "request_id": "7ecae2baeb25", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 62.7}
+{"time": "2026-12-23T01:39:32.699+00:00", "service": "payments", "level": "info", "request_id": "520476f219d1", "message": "charge accepted", "amount": 900, "cardnet_ms": 40}
+{"time": "2026-12-23T01:39:32.699+00:00", "service": "payments", "level": "info", "request_id": "520476f219d1", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 40.7}
+{"time": "2026-12-23T01:39:32.961+00:00", "service": "payments", "level": "info", "request_id": "0b20aa5b9369", "message": "charge accepted", "amount": 900, "cardnet_ms": 53}
+{"time": "2026-12-23T01:39:32.961+00:00", "service": "payments", "level": "info", "request_id": "0b20aa5b9369", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 54.4}
+{"time": "2026-12-23T01:39:33.010+00:00", "service": "payments", "level": "info", "request_id": "2eeb21e6f356", "message": "charge accepted", "amount": 900, "cardnet_ms": 38}
+{"time": "2026-12-23T01:39:33.011+00:00", "service": "payments", "level": "info", "request_id": "2eeb21e6f356", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 38.9}
+{"time": "2026-12-23T01:39:33.080+00:00", "service": "payments", "level": "info", "request_id": "e94f8ae7d583", "message": "charge accepted", "amount": 1400, "cardnet_ms": 31}
+{"time": "2026-12-23T01:39:33.080+00:00", "service": "payments", "level": "info", "request_id": "e94f8ae7d583", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 32.0}
+{"time": "2026-12-23T01:39:33.179+00:00", "service": "payments", "level": "info", "request_id": "62e1859d0512", "message": "charge accepted", "amount": 900, "cardnet_ms": 47}
+{"time": "2026-12-23T01:39:33.179+00:00", "service": "payments", "level": "info", "request_id": "62e1859d0512", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 48.3}
+{"time": "2026-12-23T01:39:33.204+00:00", "service": "payments", "level": "info", "request_id": "e579b5482c69", "message": "charge accepted", "amount": 2200, "cardnet_ms": 57}
+{"time": "2026-12-23T01:39:33.204+00:00", "service": "payments", "level": "info", "request_id": "e579b5482c69", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 57.8}
+{"time": "2026-12-23T01:39:33.648+00:00", "service": "payments", "level": "info", "request_id": "845f740a4495", "message": "charge accepted", "amount": 6600, "cardnet_ms": 57}
+{"time": "2026-12-23T01:39:33.648+00:00", "service": "payments", "level": "info", "request_id": "845f740a4495", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 57.7}
+{"time": "2026-12-23T01:39:33.716+00:00", "service": "payments", "level": "info", "request_id": "24a70f82ff90", "message": "charge accepted", "amount": 1400, "cardnet_ms": 62}
+{"time": "2026-12-23T01:39:33.716+00:00", "service": "payments", "level": "info", "request_id": "24a70f82ff90", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 63.3}
+{"time": "2026-12-23T01:39:33.731+00:00", "service": "payments", "level": "info", "request_id": "3e6a00e34d56", "message": "charge accepted", "amount": 4400, "cardnet_ms": 45}
+{"time": "2026-12-23T01:39:33.731+00:00", "service": "payments", "level": "info", "request_id": "3e6a00e34d56", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 46.2}
+{"time": "2026-12-23T01:39:33.796+00:00", "service": "payments", "level": "info", "request_id": "1b9fe63d0db0", "message": "charge accepted", "amount": 5400, "cardnet_ms": 55}
+{"time": "2026-12-23T01:39:33.796+00:00", "service": "payments", "level": "info", "request_id": "1b9fe63d0db0", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 55.9}
+{"time": "2026-12-23T01:39:33.839+00:00", "service": "payments", "level": "info", "request_id": "a613edc20105", "message": "charge accepted", "amount": 900, "cardnet_ms": 26}
+{"time": "2026-12-23T01:39:33.840+00:00", "service": "payments", "level": "info", "request_id": "a613edc20105", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 27.0}
+{"time": "2026-12-23T01:39:33.931+00:00", "service": "payments", "level": "info", "request_id": "d190715a1e98", "message": "charge accepted", "amount": 2800, "cardnet_ms": 42}
+{"time": "2026-12-23T01:39:33.931+00:00", "service": "payments", "level": "info", "request_id": "d190715a1e98", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 42.5}
+{"time": "2026-12-23T01:39:34.163+00:00", "service": "payments", "level": "info", "request_id": "83c501271ae8", "message": "charge accepted", "amount": 2200, "cardnet_ms": 53}
+{"time": "2026-12-23T01:39:34.163+00:00", "service": "payments", "level": "info", "request_id": "83c501271ae8", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 53.5}
+{"time": "2026-12-23T01:39:34.282+00:00", "service": "payments", "level": "info", "request_id": "08b6cc3c0823", "message": "charge accepted", "amount": 1400, "cardnet_ms": 33}
+{"time": "2026-12-23T01:39:34.282+00:00", "service": "payments", "level": "info", "request_id": "08b6cc3c0823", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 34.3}
+{"time": "2026-12-23T01:39:34.292+00:00", "service": "payments", "level": "info", "request_id": "3765cf5b7b13", "message": "charge accepted", "amount": 5400, "cardnet_ms": 33}
+{"time": "2026-12-23T01:39:34.293+00:00", "service": "payments", "level": "info", "request_id": "3765cf5b7b13", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 34.1}
+{"time": "2026-12-23T01:39:34.516+00:00", "service": "payments", "level": "info", "request_id": "d57894979045", "message": "charge accepted", "amount": 2200, "cardnet_ms": 58}
+{"time": "2026-12-23T01:39:34.516+00:00", "service": "payments", "level": "info", "request_id": "d57894979045", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 58.9}
+{"time": "2026-12-23T01:39:34.536+00:00", "service": "payments", "level": "info", "request_id": "7303e4bc595d", "message": "charge accepted", "amount": 1400, "cardnet_ms": 41}
+{"time": "2026-12-23T01:39:34.537+00:00", "service": "payments", "level": "info", "request_id": "7303e4bc595d", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 42.5}
+{"time": "2026-12-23T01:39:34.986+00:00", "service": "payments", "level": "info", "request_id": "579183e4d5b1", "message": "charge accepted", "amount": 900, "cardnet_ms": 57}
+{"time": "2026-12-23T01:39:34.986+00:00", "service": "payments", "level": "info", "request_id": "579183e4d5b1", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 57.5}
+{"time": "2026-12-23T01:39:35.077+00:00", "service": "payments", "level": "info", "request_id": "6fdc20913b9f", "message": "charge accepted", "amount": 900, "cardnet_ms": 64}
+{"time": "2026-12-23T01:39:35.077+00:00", "service": "payments", "level": "info", "request_id": "6fdc20913b9f", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 64.5}
+{"time": "2026-12-23T01:39:35.275+00:00", "service": "payments", "level": "info", "request_id": "d91cea55a932", "message": "charge accepted", "amount": 1800, "cardnet_ms": 50}
+{"time": "2026-12-23T01:39:35.275+00:00", "service": "payments", "level": "info", "request_id": "d91cea55a932", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 50.8}
+{"time": "2026-12-23T01:39:35.641+00:00", "service": "payments", "level": "info", "request_id": "872c65d26e09", "message": "charge accepted", "amount": 900, "cardnet_ms": 39}
+{"time": "2026-12-23T01:39:35.641+00:00", "service": "payments", "level": "info", "request_id": "872c65d26e09", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 39.7}
+{"time": "2026-12-23T01:39:35.706+00:00", "service": "payments", "level": "info", "request_id": "2c34d78bc4e6", "message": "charge accepted", "amount": 900, "cardnet_ms": 40}
+{"time": "2026-12-23T01:39:35.707+00:00", "service": "payments", "level": "info", "request_id": "2c34d78bc4e6", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 40.5}
+{"time": "2026-12-23T01:39:35.817+00:00", "service": "payments", "level": "info", "request_id": "c334676f5ecf", "message": "charge accepted", "amount": 1400, "cardnet_ms": 56}
+{"time": "2026-12-23T01:39:35.817+00:00", "service": "payments", "level": "info", "request_id": "c334676f5ecf", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 57.2}
+{"time": "2026-12-23T01:39:35.880+00:00", "service": "payments", "level": "info", "request_id": "22ece9771618", "message": "charge accepted", "amount": 900, "cardnet_ms": 56}
+{"time": "2026-12-23T01:39:35.880+00:00", "service": "payments", "level": "info", "request_id": "22ece9771618", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 57.3}
+{"time": "2026-12-23T01:39:35.915+00:00", "service": "payments", "level": "info", "request_id": "90e0838c9ccd", "message": "charge accepted", "amount": 1800, "cardnet_ms": 55}
+{"time": "2026-12-23T01:39:35.915+00:00", "service": "payments", "level": "info", "request_id": "90e0838c9ccd", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 56.5}
+{"time": "2026-12-23T01:39:35.948+00:00", "service": "payments", "level": "info", "request_id": "8eb2127c3036", "message": "charge accepted", "amount": 2200, "cardnet_ms": 61}
+{"time": "2026-12-23T01:39:35.948+00:00", "service": "payments", "level": "info", "request_id": "8eb2127c3036", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 61.7}
+{"time": "2026-12-23T01:39:36.016+00:00", "service": "payments", "level": "info", "request_id": "322b72ad9ab6", "message": "charge accepted", "amount": 900, "cardnet_ms": 32}
+{"time": "2026-12-23T01:39:36.016+00:00", "service": "payments", "level": "info", "request_id": "322b72ad9ab6", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 33.1}
+{"time": "2026-12-23T01:39:36.056+00:00", "service": "payments", "level": "info", "request_id": "7115f4b7091b", "message": "charge accepted", "amount": 6600, "cardnet_ms": 43}
+{"time": "2026-12-23T01:39:36.056+00:00", "service": "payments", "level": "info", "request_id": "7115f4b7091b", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 43.6}
+{"time": "2026-12-23T01:39:36.106+00:00", "service": "payments", "level": "info", "request_id": "da5d89550cb6", "message": "charge accepted", "amount": 900, "cardnet_ms": 59}
+{"time": "2026-12-23T01:39:36.107+00:00", "service": "payments", "level": "info", "request_id": "da5d89550cb6", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 60.0}
+{"time": "2026-12-23T01:39:36.136+00:00", "service": "payments", "level": "info", "request_id": "143632bddb4b", "message": "charge accepted", "amount": 4400, "cardnet_ms": 57}
+{"time": "2026-12-23T01:39:36.136+00:00", "service": "payments", "level": "info", "request_id": "143632bddb4b", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 58.3}
+{"time": "2026-12-23T01:39:36.174+00:00", "service": "payments", "level": "info", "request_id": "0230c2c120f5", "message": "charge accepted", "amount": 2700, "cardnet_ms": 34}
+{"time": "2026-12-23T01:39:36.175+00:00", "service": "payments", "level": "info", "request_id": "0230c2c120f5", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 35.3}
+{"time": "2026-12-23T01:39:36.277+00:00", "service": "payments", "level": "info", "request_id": "9e405c569ce8", "message": "charge accepted", "amount": 1400, "cardnet_ms": 31}
+{"time": "2026-12-23T01:39:36.278+00:00", "service": "payments", "level": "info", "request_id": "9e405c569ce8", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 31.9}
+{"time": "2026-12-23T01:39:36.323+00:00", "service": "payments", "level": "info", "request_id": "bae42b6fd1d9", "message": "charge accepted", "amount": 1800, "cardnet_ms": 25}
+{"time": "2026-12-23T01:39:36.323+00:00", "service": "payments", "level": "info", "request_id": "bae42b6fd1d9", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 26.3}
+{"time": "2026-12-23T01:39:36.956+00:00", "service": "payments", "level": "info", "request_id": "0da5fd405c73", "message": "charge accepted", "amount": 1400, "cardnet_ms": 32}
+{"time": "2026-12-23T01:39:36.956+00:00", "service": "payments", "level": "info", "request_id": "0da5fd405c73", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 33.5}
+{"time": "2026-12-23T01:39:36.963+00:00", "service": "payments", "level": "info", "request_id": "b84f45f11b1c", "message": "charge accepted", "amount": 2200, "cardnet_ms": 40}
+{"time": "2026-12-23T01:39:36.963+00:00", "service": "payments", "level": "info", "request_id": "b84f45f11b1c", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 41.0}
+{"time": "2026-12-23T01:39:37.209+00:00", "service": "payments", "level": "info", "request_id": "67c73b161696", "message": "charge accepted", "amount": 900, "cardnet_ms": 57}
+{"time": "2026-12-23T01:39:37.210+00:00", "service": "payments", "level": "info", "request_id": "67c73b161696", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 58.2}
+{"time": "2026-12-23T01:39:37.274+00:00", "service": "payments", "level": "info", "request_id": "17aa052a25fd", "message": "charge accepted", "amount": 1800, "cardnet_ms": 26}
+{"time": "2026-12-23T01:39:37.274+00:00", "service": "payments", "level": "info", "request_id": "17aa052a25fd", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 27.0}
+{"time": "2026-12-23T01:39:37.316+00:00", "service": "payments", "level": "info", "request_id": "c2406d343358", "message": "charge accepted", "amount": 1800, "cardnet_ms": 35}
+{"time": "2026-12-23T01:39:37.317+00:00", "service": "payments", "level": "info", "request_id": "c2406d343358", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 35.5}
+{"time": "2026-12-23T01:39:37.571+00:00", "service": "payments", "level": "info", "request_id": "b9e4a1481f98", "message": "charge accepted", "amount": 1400, "cardnet_ms": 38}
+{"time": "2026-12-23T01:39:37.571+00:00", "service": "payments", "level": "info", "request_id": "b9e4a1481f98", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 38.5}
+{"time": "2026-12-23T01:39:37.574+00:00", "service": "payments", "level": "info", "request_id": "a589f2543c9a", "message": "charge accepted", "amount": 900, "cardnet_ms": 45}
+{"time": "2026-12-23T01:39:37.574+00:00", "service": "payments", "level": "info", "request_id": "a589f2543c9a", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 46.1}
+{"time": "2026-12-23T01:39:37.683+00:00", "service": "payments", "level": "info", "request_id": "ed2fa097f6fd", "message": "charge accepted", "amount": 900, "cardnet_ms": 28}
+{"time": "2026-12-23T01:39:37.683+00:00", "service": "payments", "level": "info", "request_id": "ed2fa097f6fd", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 28.6}
+{"time": "2026-12-23T01:39:37.772+00:00", "service": "payments", "level": "info", "request_id": "cde84e9c3203", "message": "charge accepted", "amount": 6600, "cardnet_ms": 26}
+{"time": "2026-12-23T01:39:37.772+00:00", "service": "payments", "level": "info", "request_id": "cde84e9c3203", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 27.4}
+{"time": "2026-12-23T01:39:37.851+00:00", "service": "payments", "level": "info", "request_id": "984c31929601", "message": "charge accepted", "amount": 1400, "cardnet_ms": 34}
+{"time": "2026-12-23T01:39:37.852+00:00", "service": "payments", "level": "info", "request_id": "984c31929601", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 35.2}
+{"time": "2026-12-23T01:39:38.221+00:00", "service": "payments", "level": "info", "request_id": "6e0bb2f0fbab", "message": "charge accepted", "amount": 1800, "cardnet_ms": 52}
+{"time": "2026-12-23T01:39:38.222+00:00", "service": "payments", "level": "info", "request_id": "6e0bb2f0fbab", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 52.8}
+{"time": "2026-12-23T01:39:38.309+00:00", "service": "payments", "level": "info", "request_id": "327916804494", "message": "charge accepted", "amount": 2700, "cardnet_ms": 60}
+{"time": "2026-12-23T01:39:38.309+00:00", "service": "payments", "level": "info", "request_id": "327916804494", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 60.6}
+{"time": "2026-12-23T01:39:38.368+00:00", "service": "payments", "level": "info", "request_id": "64be78aa62f2", "message": "charge accepted", "amount": 1800, "cardnet_ms": 54}
+{"time": "2026-12-23T01:39:38.368+00:00", "service": "payments", "level": "info", "request_id": "64be78aa62f2", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 54.6}
+{"time": "2026-12-23T01:39:38.621+00:00", "service": "payments", "level": "info", "request_id": "b124537497cf", "message": "charge accepted", "amount": 2800, "cardnet_ms": 49}
+{"time": "2026-12-23T01:39:38.621+00:00", "service": "payments", "level": "info", "request_id": "b124537497cf", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 49.6}
+{"time": "2026-12-23T01:39:39.106+00:00", "service": "payments", "level": "info", "request_id": "be54c21edcdb", "message": "charge accepted", "amount": 1400, "cardnet_ms": 48}
+{"time": "2026-12-23T01:39:39.107+00:00", "service": "payments", "level": "info", "request_id": "be54c21edcdb", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 48.8}
+{"time": "2026-12-23T01:39:39.176+00:00", "service": "payments", "level": "info", "request_id": "84244ac005d0", "message": "charge accepted", "amount": 2200, "cardnet_ms": 57}
+{"time": "2026-12-23T01:39:39.176+00:00", "service": "payments", "level": "info", "request_id": "84244ac005d0", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 58.1}
+{"time": "2026-12-23T01:39:39.184+00:00", "service": "payments", "level": "info", "request_id": "57746dab8fa1", "message": "charge accepted", "amount": 4400, "cardnet_ms": 61}
+{"time": "2026-12-23T01:39:39.184+00:00", "service": "payments", "level": "info", "request_id": "57746dab8fa1", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 61.9}
+{"time": "2026-12-23T01:39:39.267+00:00", "service": "payments", "level": "info", "request_id": "b6a3fb363d2f", "message": "charge accepted", "amount": 1800, "cardnet_ms": 33}
+{"time": "2026-12-23T01:39:39.267+00:00", "service": "payments", "level": "info", "request_id": "b6a3fb363d2f", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 33.9}
+{"time": "2026-12-23T01:39:39.278+00:00", "service": "payments", "level": "info", "request_id": "c63a28e8a4cb", "message": "card declined", "cardnet_ms": 44}
+{"time": "2026-12-23T01:39:39.278+00:00", "service": "payments", "level": "info", "request_id": "c63a28e8a4cb", "message": "request finished", "method": "POST", "path": "/charge", "status": 402, "duration_ms": 45.2}
+{"time": "2026-12-23T01:39:39.353+00:00", "service": "payments", "level": "info", "request_id": "4a899c15a007", "message": "charge accepted", "amount": 3600, "cardnet_ms": 55}
+{"time": "2026-12-23T01:39:39.353+00:00", "service": "payments", "level": "info", "request_id": "4a899c15a007", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 56.3}
+{"time": "2026-12-23T01:39:39.356+00:00", "service": "payments", "level": "info", "request_id": "bd2c8a5fa915", "message": "charge accepted", "amount": 4400, "cardnet_ms": 57}
+{"time": "2026-12-23T01:39:39.356+00:00", "service": "payments", "level": "info", "request_id": "bd2c8a5fa915", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 58.6}
+{"time": "2026-12-23T01:39:39.427+00:00", "service": "payments", "level": "info", "request_id": "0495eac43ff6", "message": "charge accepted", "amount": 900, "cardnet_ms": 63}
+{"time": "2026-12-23T01:39:39.428+00:00", "service": "payments", "level": "info", "request_id": "0495eac43ff6", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 64.2}
+{"time": "2026-12-23T01:39:39.563+00:00", "service": "payments", "level": "info", "request_id": "2bec8c454ee1", "message": "charge accepted", "amount": 900, "cardnet_ms": 54}
+{"time": "2026-12-23T01:39:39.563+00:00", "service": "payments", "level": "info", "request_id": "2bec8c454ee1", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 54.8}
+{"time": "2026-12-23T01:39:39.605+00:00", "service": "payments", "level": "info", "request_id": "698e156fc8df", "message": "charge accepted", "amount": 5400, "cardnet_ms": 34}
+{"time": "2026-12-23T01:39:39.606+00:00", "service": "payments", "level": "info", "request_id": "698e156fc8df", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 34.5}
+{"time": "2026-12-23T01:39:39.675+00:00", "service": "payments", "level": "info", "request_id": "6f2397788ec8", "message": "charge accepted", "amount": 5400, "cardnet_ms": 44}
+{"time": "2026-12-23T01:39:39.675+00:00", "service": "payments", "level": "info", "request_id": "6f2397788ec8", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 44.7}
+{"time": "2026-12-23T01:39:39.722+00:00", "service": "payments", "level": "info", "request_id": "3e172058e69d", "message": "charge accepted", "amount": 2800, "cardnet_ms": 38}
+{"time": "2026-12-23T01:39:39.722+00:00", "service": "payments", "level": "info", "request_id": "3e172058e69d", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 38.5}
+{"time": "2026-12-23T01:39:39.788+00:00", "service": "payments", "level": "info", "request_id": "a8a2b478bcb6", "message": "charge accepted", "amount": 1800, "cardnet_ms": 43}
+{"time": "2026-12-23T01:39:39.788+00:00", "service": "payments", "level": "info", "request_id": "a8a2b478bcb6", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 43.9}
+{"time": "2026-12-23T01:39:39.864+00:00", "service": "payments", "level": "info", "request_id": "e0959e28ecc8", "message": "charge accepted", "amount": 2200, "cardnet_ms": 57}
+{"time": "2026-12-23T01:39:39.865+00:00", "service": "payments", "level": "info", "request_id": "e0959e28ecc8", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 58.1}
+{"time": "2026-12-23T01:39:39.949+00:00", "service": "payments", "level": "info", "request_id": "2c38ca152811", "message": "charge accepted", "amount": 2200, "cardnet_ms": 33}
+{"time": "2026-12-23T01:39:39.949+00:00", "service": "payments", "level": "info", "request_id": "2c38ca152811", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 33.7}
+{"time": "2026-12-23T01:39:39.965+00:00", "service": "payments", "level": "info", "request_id": "b09f5cc7ac4e", "message": "charge accepted", "amount": 4400, "cardnet_ms": 54}
+{"time": "2026-12-23T01:39:39.965+00:00", "service": "payments", "level": "info", "request_id": "b09f5cc7ac4e", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 54.5}
+{"time": "2026-12-23T01:39:40.052+00:00", "service": "payments", "level": "info", "request_id": "dd0e0b69572b", "message": "charge accepted", "amount": 900, "cardnet_ms": 54}
+{"time": "2026-12-23T01:39:40.052+00:00", "service": "payments", "level": "info", "request_id": "dd0e0b69572b", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 54.8}
+{"time": "2026-12-23T01:39:40.111+00:00", "service": "payments", "level": "info", "request_id": "7f75ae23a29b", "message": "charge accepted", "amount": 4400, "cardnet_ms": 48}
+{"time": "2026-12-23T01:39:40.112+00:00", "service": "payments", "level": "info", "request_id": "7f75ae23a29b", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 48.5}
+{"time": "2026-12-23T01:39:40.153+00:00", "service": "payments", "level": "info", "request_id": "e04d1def0ce7", "message": "charge accepted", "amount": 5400, "cardnet_ms": 27}
+{"time": "2026-12-23T01:39:40.153+00:00", "service": "payments", "level": "info", "request_id": "e04d1def0ce7", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 27.6}
+{"time": "2026-12-23T01:39:40.743+00:00", "service": "payments", "level": "info", "request_id": "2d3cac52c9ce", "message": "charge accepted", "amount": 2700, "cardnet_ms": 54}
+{"time": "2026-12-23T01:39:40.743+00:00", "service": "payments", "level": "info", "request_id": "2d3cac52c9ce", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 55.0}
+{"time": "2026-12-23T01:39:40.850+00:00", "service": "payments", "level": "info", "request_id": "6d2080374234", "message": "charge accepted", "amount": 900, "cardnet_ms": 46}
+{"time": "2026-12-23T01:39:40.850+00:00", "service": "payments", "level": "info", "request_id": "6d2080374234", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 47.0}
+{"time": "2026-12-23T01:39:41.056+00:00", "service": "payments", "level": "info", "request_id": "5df6b04e7ddb", "message": "charge accepted", "amount": 900, "cardnet_ms": 40}
+{"time": "2026-12-23T01:39:41.056+00:00", "service": "payments", "level": "info", "request_id": "5df6b04e7ddb", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 41.1}
+{"time": "2026-12-23T01:39:41.115+00:00", "service": "payments", "level": "info", "request_id": "0ababece5437", "message": "charge accepted", "amount": 900, "cardnet_ms": 46}
+{"time": "2026-12-23T01:39:41.115+00:00", "service": "payments", "level": "info", "request_id": "0ababece5437", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 46.5}
+{"time": "2026-12-23T01:39:41.175+00:00", "service": "payments", "level": "info", "request_id": "b42d2dc32fd6", "message": "charge accepted", "amount": 2200, "cardnet_ms": 41}
+{"time": "2026-12-23T01:39:41.175+00:00", "service": "payments", "level": "info", "request_id": "b42d2dc32fd6", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 42.0}
+{"time": "2026-12-23T01:39:41.232+00:00", "service": "payments", "level": "info", "request_id": "599c4d13944b", "message": "charge accepted", "amount": 5400, "cardnet_ms": 45}
+{"time": "2026-12-23T01:39:41.232+00:00", "service": "payments", "level": "info", "request_id": "599c4d13944b", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 46.1}
+{"time": "2026-12-23T01:39:41.464+00:00", "service": "payments", "level": "info", "request_id": "fe323838b53a", "message": "charge accepted", "amount": 1400, "cardnet_ms": 29}
+{"time": "2026-12-23T01:39:41.464+00:00", "service": "payments", "level": "info", "request_id": "fe323838b53a", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 29.6}
+{"time": "2026-12-23T01:39:41.926+00:00", "service": "payments", "level": "info", "request_id": "b4a1e04e4ebb", "message": "charge accepted", "amount": 4400, "cardnet_ms": 58}
+{"time": "2026-12-23T01:39:41.927+00:00", "service": "payments", "level": "info", "request_id": "b4a1e04e4ebb", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 59.1}
+{"time": "2026-12-23T01:39:41.936+00:00", "service": "payments", "level": "info", "request_id": "83ea7d9e02cc", "message": "charge accepted", "amount": 1800, "cardnet_ms": 50}
+{"time": "2026-12-23T01:39:41.936+00:00", "service": "payments", "level": "info", "request_id": "83ea7d9e02cc", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 51.1}
+{"time": "2026-12-23T01:39:41.978+00:00", "service": "payments", "level": "info", "request_id": "c0c99cf6e759", "message": "charge accepted", "amount": 900, "cardnet_ms": 46}
+{"time": "2026-12-23T01:39:41.979+00:00", "service": "payments", "level": "info", "request_id": "c0c99cf6e759", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 46.8}
+{"time": "2026-12-23T01:39:42.027+00:00", "service": "payments", "level": "info", "request_id": "25fc5b28315c", "message": "charge accepted", "amount": 1800, "cardnet_ms": 31}
+{"time": "2026-12-23T01:39:42.028+00:00", "service": "payments", "level": "info", "request_id": "25fc5b28315c", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 32.1}
+{"time": "2026-12-23T01:39:42.158+00:00", "service": "payments", "level": "info", "request_id": "b3f0233d746c", "message": "charge accepted", "amount": 1400, "cardnet_ms": 41}
+{"time": "2026-12-23T01:39:42.158+00:00", "service": "payments", "level": "info", "request_id": "b3f0233d746c", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 41.9}
+{"time": "2026-12-23T01:39:42.582+00:00", "service": "payments", "level": "info", "request_id": "a0eda9ed4afa", "message": "charge accepted", "amount": 1400, "cardnet_ms": 37}
+{"time": "2026-12-23T01:39:42.582+00:00", "service": "payments", "level": "info", "request_id": "a0eda9ed4afa", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 37.6}
+{"time": "2026-12-23T01:39:42.671+00:00", "service": "payments", "level": "info", "request_id": "907bd13fee0c", "message": "charge accepted", "amount": 900, "cardnet_ms": 62}
+{"time": "2026-12-23T01:39:42.671+00:00", "service": "payments", "level": "info", "request_id": "907bd13fee0c", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 62.7}
+{"time": "2026-12-23T01:39:42.720+00:00", "service": "payments", "level": "info", "request_id": "49e16ddd9ee4", "message": "charge accepted", "amount": 1400, "cardnet_ms": 46}
+{"time": "2026-12-23T01:39:42.720+00:00", "service": "payments", "level": "info", "request_id": "49e16ddd9ee4", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 48.1}
+{"time": "2026-12-23T01:39:42.881+00:00", "service": "payments", "level": "info", "request_id": "2929c10b0cdd", "message": "charge accepted", "amount": 900, "cardnet_ms": 60}
+{"time": "2026-12-23T01:39:42.881+00:00", "service": "payments", "level": "info", "request_id": "2929c10b0cdd", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 60.6}
+{"time": "2026-12-23T01:39:43.050+00:00", "service": "payments", "level": "info", "request_id": "817d8a495bf4", "message": "charge accepted", "amount": 1400, "cardnet_ms": 45}
+{"time": "2026-12-23T01:39:43.050+00:00", "service": "payments", "level": "info", "request_id": "817d8a495bf4", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 46.1}
+{"time": "2026-12-23T01:39:43.162+00:00", "service": "payments", "level": "info", "request_id": "bb5d2fa0a11d", "message": "charge accepted", "amount": 900, "cardnet_ms": 29}
+{"time": "2026-12-23T01:39:43.162+00:00", "service": "payments", "level": "info", "request_id": "bb5d2fa0a11d", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 30.1}
+{"time": "2026-12-23T01:39:43.262+00:00", "service": "payments", "level": "info", "request_id": "d36679db871d", "message": "charge accepted", "amount": 2200, "cardnet_ms": 37}
+{"time": "2026-12-23T01:39:43.263+00:00", "service": "payments", "level": "info", "request_id": "d36679db871d", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 37.4}
+{"time": "2026-12-23T01:39:43.327+00:00", "service": "payments", "level": "info", "request_id": "55b6176ff636", "message": "charge accepted", "amount": 2200, "cardnet_ms": 45}
+{"time": "2026-12-23T01:39:43.327+00:00", "service": "payments", "level": "info", "request_id": "55b6176ff636", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 46.0}
+{"time": "2026-12-23T01:39:43.350+00:00", "service": "payments", "level": "info", "request_id": "c764d568e92c", "message": "charge accepted", "amount": 2200, "cardnet_ms": 61}
+{"time": "2026-12-23T01:39:43.350+00:00", "service": "payments", "level": "info", "request_id": "c764d568e92c", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 61.6}
+{"time": "2026-12-23T01:39:43.574+00:00", "service": "payments", "level": "info", "request_id": "c33074df459a", "message": "charge accepted", "amount": 900, "cardnet_ms": 26}
+{"time": "2026-12-23T01:39:43.575+00:00", "service": "payments", "level": "info", "request_id": "c33074df459a", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 27.1}
+{"time": "2026-12-23T01:39:43.765+00:00", "service": "payments", "level": "info", "request_id": "37574e689d17", "message": "charge accepted", "amount": 1400, "cardnet_ms": 60}
+{"time": "2026-12-23T01:39:43.766+00:00", "service": "payments", "level": "info", "request_id": "37574e689d17", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 60.7}
+{"time": "2026-12-23T01:39:43.817+00:00", "service": "payments", "level": "info", "request_id": "04f70fea4726", "message": "charge accepted", "amount": 1400, "cardnet_ms": 59}
+{"time": "2026-12-23T01:39:43.818+00:00", "service": "payments", "level": "info", "request_id": "04f70fea4726", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 60.0}
+{"time": "2026-12-23T01:39:44.282+00:00", "service": "payments", "level": "info", "request_id": "13e846044379", "message": "charge accepted", "amount": 4400, "cardnet_ms": 42}
+{"time": "2026-12-23T01:39:44.283+00:00", "service": "payments", "level": "info", "request_id": "13e846044379", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 43.0}
+{"time": "2026-12-23T01:39:44.426+00:00", "service": "payments", "level": "info", "request_id": "62fb64f234ae", "message": "charge accepted", "amount": 900, "cardnet_ms": 34}
+{"time": "2026-12-23T01:39:44.426+00:00", "service": "payments", "level": "info", "request_id": "62fb64f234ae", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 34.5}
+{"time": "2026-12-23T01:39:44.767+00:00", "service": "payments", "level": "info", "request_id": "606425dce0f8", "message": "charge accepted", "amount": 1400, "cardnet_ms": 50}
+{"time": "2026-12-23T01:39:44.767+00:00", "service": "payments", "level": "info", "request_id": "606425dce0f8", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 50.7}
+{"time": "2026-12-23T01:39:44.936+00:00", "service": "payments", "level": "info", "request_id": "8662efe7a467", "message": "charge accepted", "amount": 900, "cardnet_ms": 44}
+{"time": "2026-12-23T01:39:44.936+00:00", "service": "payments", "level": "info", "request_id": "8662efe7a467", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 45.2}
+{"time": "2026-12-23T01:39:44.938+00:00", "service": "payments", "level": "info", "request_id": "ba26b235e815", "message": "charge accepted", "amount": 2200, "cardnet_ms": 43}
+{"time": "2026-12-23T01:39:44.938+00:00", "service": "payments", "level": "info", "request_id": "ba26b235e815", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 43.7}
+{"time": "2026-12-23T01:39:45.008+00:00", "service": "payments", "level": "info", "request_id": "112fbe4d9599", "message": "charge accepted", "amount": 2200, "cardnet_ms": 54}
+{"time": "2026-12-23T01:39:45.008+00:00", "service": "payments", "level": "info", "request_id": "112fbe4d9599", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 54.6}
+{"time": "2026-12-23T01:39:45.070+00:00", "service": "payments", "level": "info", "request_id": "a6283391d375", "message": "charge accepted", "amount": 4200, "cardnet_ms": 43}
+{"time": "2026-12-23T01:39:45.070+00:00", "service": "payments", "level": "info", "request_id": "a6283391d375", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 44.0}
+{"time": "2026-12-23T01:39:45.120+00:00", "service": "payments", "level": "info", "request_id": "7b60ba42ec7d", "message": "charge accepted", "amount": 2800, "cardnet_ms": 61}
+{"time": "2026-12-23T01:39:45.121+00:00", "service": "payments", "level": "info", "request_id": "7b60ba42ec7d", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 62.1}
+{"time": "2026-12-23T01:39:45.170+00:00", "service": "payments", "level": "info", "request_id": "61f86a669ba2", "message": "charge accepted", "amount": 1400, "cardnet_ms": 51}
+{"time": "2026-12-23T01:39:45.170+00:00", "service": "payments", "level": "info", "request_id": "61f86a669ba2", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 51.9}
+{"time": "2026-12-23T01:39:45.337+00:00", "service": "payments", "level": "info", "request_id": "04d0480fd522", "message": "charge accepted", "amount": 5400, "cardnet_ms": 62}
+{"time": "2026-12-23T01:39:45.337+00:00", "service": "payments", "level": "info", "request_id": "04d0480fd522", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 62.8}
+{"time": "2026-12-23T01:39:45.385+00:00", "service": "payments", "level": "info", "request_id": "a8ccbdd33bb1", "message": "charge accepted", "amount": 1800, "cardnet_ms": 63}
+{"time": "2026-12-23T01:39:45.385+00:00", "service": "payments", "level": "info", "request_id": "a8ccbdd33bb1", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 65.1}
+{"time": "2026-12-23T01:39:45.645+00:00", "service": "payments", "level": "info", "request_id": "1207e979ffdd", "message": "charge accepted", "amount": 1800, "cardnet_ms": 46}
+{"time": "2026-12-23T01:39:45.646+00:00", "service": "payments", "level": "info", "request_id": "1207e979ffdd", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 47.1}
+{"time": "2026-12-23T01:39:45.910+00:00", "service": "payments", "level": "info", "request_id": "bfcba05d4a71", "message": "charge accepted", "amount": 2200, "cardnet_ms": 62}
+{"time": "2026-12-23T01:39:45.910+00:00", "service": "payments", "level": "info", "request_id": "bfcba05d4a71", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 62.8}
+{"time": "2026-12-23T01:39:45.968+00:00", "service": "payments", "level": "info", "request_id": "ee50dd25731e", "message": "charge accepted", "amount": 1800, "cardnet_ms": 52}
+{"time": "2026-12-23T01:39:45.968+00:00", "service": "payments", "level": "info", "request_id": "ee50dd25731e", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 53.8}
+{"time": "2026-12-23T01:39:45.978+00:00", "service": "payments", "level": "info", "request_id": "42df68abf5a3", "message": "charge accepted", "amount": 2700, "cardnet_ms": 58}
+{"time": "2026-12-23T01:39:45.979+00:00", "service": "payments", "level": "info", "request_id": "42df68abf5a3", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 59.1}
+{"time": "2026-12-23T01:39:46.040+00:00", "service": "payments", "level": "info", "request_id": "84f0e7408738", "message": "charge accepted", "amount": 2200, "cardnet_ms": 56}
+{"time": "2026-12-23T01:39:46.041+00:00", "service": "payments", "level": "info", "request_id": "84f0e7408738", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 57.2}
+{"time": "2026-12-23T01:39:46.086+00:00", "service": "payments", "level": "info", "request_id": "012f905d21c0", "message": "charge accepted", "amount": 1800, "cardnet_ms": 38}
+{"time": "2026-12-23T01:39:46.086+00:00", "service": "payments", "level": "info", "request_id": "012f905d21c0", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 39.0}
+{"time": "2026-12-23T01:39:46.091+00:00", "service": "payments", "level": "info", "request_id": "2df8e1ad64ae", "message": "charge accepted", "amount": 2200, "cardnet_ms": 52}
+{"time": "2026-12-23T01:39:46.091+00:00", "service": "payments", "level": "info", "request_id": "2df8e1ad64ae", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 52.8}
+{"time": "2026-12-23T01:39:46.141+00:00", "service": "payments", "level": "info", "request_id": "7d20b39e19f1", "message": "charge accepted", "amount": 2700, "cardnet_ms": 30}
+{"time": "2026-12-23T01:39:46.141+00:00", "service": "payments", "level": "info", "request_id": "7d20b39e19f1", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 31.0}
+{"time": "2026-12-23T01:39:46.845+00:00", "service": "payments", "level": "info", "request_id": "a7a08edb88a2", "message": "charge accepted", "amount": 900, "cardnet_ms": 25}
+{"time": "2026-12-23T01:39:46.845+00:00", "service": "payments", "level": "info", "request_id": "a7a08edb88a2", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 25.5}
+{"time": "2026-12-23T01:39:47.189+00:00", "service": "payments", "level": "info", "request_id": "399660f91b09", "message": "charge accepted", "amount": 1400, "cardnet_ms": 45}
+{"time": "2026-12-23T01:39:47.190+00:00", "service": "payments", "level": "info", "request_id": "399660f91b09", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 45.9}
+{"time": "2026-12-23T01:39:47.592+00:00", "service": "payments", "level": "info", "request_id": "72edaa990465", "message": "card declined", "cardnet_ms": 61}
+{"time": "2026-12-23T01:39:47.592+00:00", "service": "payments", "level": "info", "request_id": "72edaa990465", "message": "request finished", "method": "POST", "path": "/charge", "status": 402, "duration_ms": 62.1}
+{"time": "2026-12-23T01:39:47.656+00:00", "service": "payments", "level": "info", "request_id": "4a0b802c895e", "message": "charge accepted", "amount": 2700, "cardnet_ms": 34}
+{"time": "2026-12-23T01:39:47.657+00:00", "service": "payments", "level": "info", "request_id": "4a0b802c895e", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 34.9}
+{"time": "2026-12-23T01:39:47.975+00:00", "service": "payments", "level": "info", "request_id": "d2bb103d8e14", "message": "charge accepted", "amount": 1400, "cardnet_ms": 52}
+{"time": "2026-12-23T01:39:47.975+00:00", "service": "payments", "level": "info", "request_id": "d2bb103d8e14", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 53.0}
+{"time": "2026-12-23T01:39:48.010+00:00", "service": "payments", "level": "info", "request_id": "9c063779c92d", "message": "card declined", "cardnet_ms": 55}
+{"time": "2026-12-23T01:39:48.010+00:00", "service": "payments", "level": "info", "request_id": "9c063779c92d", "message": "request finished", "method": "POST", "path": "/charge", "status": 402, "duration_ms": 55.9}
+{"time": "2026-12-23T01:39:48.074+00:00", "service": "payments", "level": "info", "request_id": "03cc31103255", "message": "charge accepted", "amount": 900, "cardnet_ms": 29}
+{"time": "2026-12-23T01:39:48.074+00:00", "service": "payments", "level": "info", "request_id": "03cc31103255", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 30.4}
+{"time": "2026-12-23T01:39:48.167+00:00", "service": "payments", "level": "info", "request_id": "dd9be58e8170", "message": "charge accepted", "amount": 1400, "cardnet_ms": 40}
+{"time": "2026-12-23T01:39:48.167+00:00", "service": "payments", "level": "info", "request_id": "dd9be58e8170", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 41.4}
+{"time": "2026-12-23T01:39:48.277+00:00", "service": "payments", "level": "info", "request_id": "9f452b912ee0", "message": "charge accepted", "amount": 1800, "cardnet_ms": 41}
+{"time": "2026-12-23T01:39:48.278+00:00", "service": "payments", "level": "info", "request_id": "9f452b912ee0", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 42.1}
+{"time": "2026-12-23T01:39:48.423+00:00", "service": "payments", "level": "info", "request_id": "983d976dbf8d", "message": "charge accepted", "amount": 1400, "cardnet_ms": 48}
+{"time": "2026-12-23T01:39:48.423+00:00", "service": "payments", "level": "info", "request_id": "983d976dbf8d", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 48.7}
+{"time": "2026-12-23T01:39:48.482+00:00", "service": "payments", "level": "info", "request_id": "95de9adbbd77", "message": "charge accepted", "amount": 6600, "cardnet_ms": 62}
+{"time": "2026-12-23T01:39:48.482+00:00", "service": "payments", "level": "info", "request_id": "95de9adbbd77", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 63.3}
+{"time": "2026-12-23T01:39:48.492+00:00", "service": "payments", "level": "info", "request_id": "d1cb710b37d4", "message": "charge accepted", "amount": 4400, "cardnet_ms": 38}
+{"time": "2026-12-23T01:39:48.492+00:00", "service": "payments", "level": "info", "request_id": "d1cb710b37d4", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 38.4}
+{"time": "2026-12-23T01:39:48.528+00:00", "service": "payments", "level": "info", "request_id": "b687ad55322f", "message": "charge accepted", "amount": 900, "cardnet_ms": 41}
+{"time": "2026-12-23T01:39:48.528+00:00", "service": "payments", "level": "info", "request_id": "b687ad55322f", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 41.8}
+{"time": "2026-12-23T01:39:49.066+00:00", "service": "payments", "level": "info", "request_id": "70add4088db6", "message": "charge accepted", "amount": 1400, "cardnet_ms": 57}
+{"time": "2026-12-23T01:39:49.066+00:00", "service": "payments", "level": "info", "request_id": "70add4088db6", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 57.6}
+{"time": "2026-12-23T01:39:49.142+00:00", "service": "payments", "level": "info", "request_id": "01ff5f789209", "message": "charge accepted", "amount": 3600, "cardnet_ms": 27}
+{"time": "2026-12-23T01:39:49.142+00:00", "service": "payments", "level": "info", "request_id": "01ff5f789209", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 27.9}
+{"time": "2026-12-23T01:39:49.202+00:00", "service": "payments", "level": "info", "request_id": "8b19ed937136", "message": "charge accepted", "amount": 4200, "cardnet_ms": 25}
+{"time": "2026-12-23T01:39:49.202+00:00", "service": "payments", "level": "info", "request_id": "8b19ed937136", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 25.9}
+{"time": "2026-12-23T01:39:49.213+00:00", "service": "payments", "level": "info", "request_id": "f1336de1238b", "message": "charge accepted", "amount": 1400, "cardnet_ms": 49}
+{"time": "2026-12-23T01:39:49.213+00:00", "service": "payments", "level": "info", "request_id": "f1336de1238b", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 49.8}
+{"time": "2026-12-23T01:39:49.303+00:00", "service": "payments", "level": "info", "request_id": "79ab6e220bd2", "message": "card declined", "cardnet_ms": 37}
+{"time": "2026-12-23T01:39:49.304+00:00", "service": "payments", "level": "info", "request_id": "79ab6e220bd2", "message": "request finished", "method": "POST", "path": "/charge", "status": 402, "duration_ms": 37.7}
+{"time": "2026-12-23T01:39:49.328+00:00", "service": "payments", "level": "info", "request_id": "9cc27bd3045e", "message": "charge accepted", "amount": 900, "cardnet_ms": 33}
+{"time": "2026-12-23T01:39:49.328+00:00", "service": "payments", "level": "info", "request_id": "9cc27bd3045e", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 34.1}
+{"time": "2026-12-23T01:39:49.390+00:00", "service": "payments", "level": "info", "request_id": "0280a2d58824", "message": "charge accepted", "amount": 4200, "cardnet_ms": 56}
+{"time": "2026-12-23T01:39:49.390+00:00", "service": "payments", "level": "info", "request_id": "0280a2d58824", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 57.2}
+{"time": "2026-12-23T01:39:49.523+00:00", "service": "payments", "level": "info", "request_id": "c0cd3c8c88b5", "message": "charge accepted", "amount": 1400, "cardnet_ms": 62}
+{"time": "2026-12-23T01:39:49.523+00:00", "service": "payments", "level": "info", "request_id": "c0cd3c8c88b5", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 62.8}
+{"time": "2026-12-23T01:39:49.527+00:00", "service": "payments", "level": "info", "request_id": "438351660470", "message": "charge accepted", "amount": 2200, "cardnet_ms": 32}
+{"time": "2026-12-23T01:39:49.527+00:00", "service": "payments", "level": "info", "request_id": "438351660470", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 32.6}
+{"time": "2026-12-23T01:39:49.593+00:00", "service": "payments", "level": "info", "request_id": "2aa69fbb2a47", "message": "charge accepted", "amount": 1400, "cardnet_ms": 23}
+{"time": "2026-12-23T01:39:49.594+00:00", "service": "payments", "level": "info", "request_id": "2aa69fbb2a47", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 24.1}
+{"time": "2026-12-23T01:39:49.670+00:00", "service": "payments", "level": "info", "request_id": "dc7e1d865f7c", "message": "charge accepted", "amount": 900, "cardnet_ms": 36}
+{"time": "2026-12-23T01:39:49.670+00:00", "service": "payments", "level": "info", "request_id": "dc7e1d865f7c", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 37.2}
+{"time": "2026-12-23T01:39:49.741+00:00", "service": "payments", "level": "info", "request_id": "3a68fa2c15b1", "message": "charge accepted", "amount": 1400, "cardnet_ms": 30}
+{"time": "2026-12-23T01:39:49.741+00:00", "service": "payments", "level": "info", "request_id": "3a68fa2c15b1", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 31.1}
+{"time": "2026-12-23T01:39:49.812+00:00", "service": "payments", "level": "info", "request_id": "e79f18e81ed0", "message": "charge accepted", "amount": 1800, "cardnet_ms": 38}
+{"time": "2026-12-23T01:39:49.812+00:00", "service": "payments", "level": "info", "request_id": "e79f18e81ed0", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 38.8}

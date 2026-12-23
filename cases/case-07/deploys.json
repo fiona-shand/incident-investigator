@@ -1,0 +1,16 @@
+[
+ {
+  "time": "2026-12-23T01:39:28.942+00:00",
+  "service": "payments",
+  "from_version": "1.4.1",
+  "to_version": "1.4.2",
+  "summary": "Update dependencies"
+ },
+ {
+  "time": "2026-12-23T01:39:49.941+00:00",
+  "service": "web",
+  "from_version": "3.1.0",
+  "to_version": "3.2.0",
+  "summary": "Fail fast on slow stock calls so pages feel quicker"
+ }
+]

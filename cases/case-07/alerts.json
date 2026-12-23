@@ -1,0 +1,20 @@
+[
+ {
+  "time": "2026-12-23T01:40:00.000+00:00",
+  "service": "stock",
+  "title": "stock: more than 10% of requests are failing",
+  "value": 0.782
+ },
+ {
+  "time": "2026-12-23T01:40:00.000+00:00",
+  "service": "web",
+  "title": "web: more than 10% of requests are failing",
+  "value": 1.0
+ },
+ {
+  "time": "2026-12-23T01:40:00.000+00:00",
+  "service": "web",
+  "title": "web: pages are much slower than usual",
+  "value": 848.4
+ }
+]

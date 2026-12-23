@@ -1,0 +1,709 @@
+{"time": "2026-12-23T01:49:35.636+00:00", "service": "payments", "level": "info", "request_id": "a1391df4f0c2", "message": "charge accepted", "amount": 1800, "cardnet_ms": 53}
+{"time": "2026-12-23T01:49:35.636+00:00", "service": "payments", "level": "info", "request_id": "a1391df4f0c2", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 53.4}
+{"time": "2026-12-23T01:49:35.706+00:00", "service": "payments", "level": "info", "request_id": "c4d1d4366d86", "message": "charge accepted", "amount": 900, "cardnet_ms": 26}
+{"time": "2026-12-23T01:49:35.706+00:00", "service": "payments", "level": "info", "request_id": "c4d1d4366d86", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 27.3}
+{"time": "2026-12-23T01:49:35.925+00:00", "service": "payments", "level": "info", "request_id": "765f9cf9b095", "message": "charge accepted", "amount": 1400, "cardnet_ms": 50}
+{"time": "2026-12-23T01:49:35.925+00:00", "service": "payments", "level": "info", "request_id": "765f9cf9b095", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 51.0}
+{"time": "2026-12-23T01:49:36.738+00:00", "service": "payments", "level": "info", "request_id": "f0ad4675896d", "message": "charge accepted", "amount": 900, "cardnet_ms": 30}
+{"time": "2026-12-23T01:49:36.739+00:00", "service": "payments", "level": "info", "request_id": "f0ad4675896d", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 31.3}
+{"time": "2026-12-23T01:49:37.697+00:00", "service": "payments", "level": "info", "request_id": "50f41d194b44", "message": "charge accepted", "amount": 900, "cardnet_ms": 41}
+{"time": "2026-12-23T01:49:37.697+00:00", "service": "payments", "level": "info", "request_id": "50f41d194b44", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 41.5}
+{"time": "2026-12-23T01:49:37.918+00:00", "service": "payments", "level": "info", "request_id": "366ce378d2f2", "message": "charge accepted", "amount": 3600, "cardnet_ms": 59}
+{"time": "2026-12-23T01:49:37.919+00:00", "service": "payments", "level": "info", "request_id": "366ce378d2f2", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 60.4}
+{"time": "2026-12-23T01:49:37.957+00:00", "service": "payments", "level": "info", "request_id": "e7bd751a9fa8", "message": "charge accepted", "amount": 1800, "cardnet_ms": 41}
+{"time": "2026-12-23T01:49:37.957+00:00", "service": "payments", "level": "info", "request_id": "e7bd751a9fa8", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 42.6}
+{"time": "2026-12-23T01:49:38.157+00:00", "service": "payments", "level": "info", "request_id": "c11dea03cd5b", "message": "charge accepted", "amount": 900, "cardnet_ms": 52}
+{"time": "2026-12-23T01:49:38.157+00:00", "service": "payments", "level": "info", "request_id": "c11dea03cd5b", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 52.3}
+{"time": "2026-12-23T01:49:38.625+00:00", "service": "payments", "level": "info", "request_id": "f1ed241a8e68", "message": "charge accepted", "amount": 900, "cardnet_ms": 25}
+{"time": "2026-12-23T01:49:38.625+00:00", "service": "payments", "level": "info", "request_id": "f1ed241a8e68", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 26.2}
+{"time": "2026-12-23T01:49:38.691+00:00", "service": "payments", "level": "info", "request_id": "fea984e7c7a2", "message": "charge accepted", "amount": 1800, "cardnet_ms": 48}
+{"time": "2026-12-23T01:49:38.691+00:00", "service": "payments", "level": "info", "request_id": "fea984e7c7a2", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 49.1}
+{"time": "2026-12-23T01:49:38.815+00:00", "service": "payments", "level": "info", "request_id": "8f3efffb89de", "message": "charge accepted", "amount": 1400, "cardnet_ms": 35}
+{"time": "2026-12-23T01:49:38.815+00:00", "service": "payments", "level": "info", "request_id": "8f3efffb89de", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 35.5}
+{"time": "2026-12-23T01:49:39.452+00:00", "service": "payments", "level": "info", "request_id": "a4fb7d5c1a70", "message": "charge accepted", "amount": 2800, "cardnet_ms": 40}
+{"time": "2026-12-23T01:49:39.452+00:00", "service": "payments", "level": "info", "request_id": "a4fb7d5c1a70", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 41.0}
+{"time": "2026-12-23T01:49:39.478+00:00", "service": "payments", "level": "info", "request_id": "bad8021b6720", "message": "charge accepted", "amount": 5400, "cardnet_ms": 58}
+{"time": "2026-12-23T01:49:39.479+00:00", "service": "payments", "level": "info", "request_id": "bad8021b6720", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 58.5}
+{"time": "2026-12-23T01:49:39.547+00:00", "service": "payments", "level": "info", "request_id": "9a6acc798a40", "message": "charge accepted", "amount": 1800, "cardnet_ms": 34}
+{"time": "2026-12-23T01:49:39.547+00:00", "service": "payments", "level": "info", "request_id": "9a6acc798a40", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 34.7}
+{"time": "2026-12-23T01:49:39.720+00:00", "service": "payments", "level": "info", "request_id": "61a0f3f3657a", "message": "charge accepted", "amount": 2800, "cardnet_ms": 39}
+{"time": "2026-12-23T01:49:39.720+00:00", "service": "payments", "level": "info", "request_id": "61a0f3f3657a", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 39.9}
+{"time": "2026-12-23T01:49:39.894+00:00", "service": "payments", "level": "info", "request_id": "f8b4bebe7ee8", "message": "charge accepted", "amount": 900, "cardnet_ms": 54}
+{"time": "2026-12-23T01:49:39.895+00:00", "service": "payments", "level": "info", "request_id": "f8b4bebe7ee8", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 54.5}
+{"time": "2026-12-23T01:49:40.303+00:00", "service": "payments", "level": "info", "request_id": "0441f8998a49", "message": "charge accepted", "amount": 2200, "cardnet_ms": 40}
+{"time": "2026-12-23T01:49:40.303+00:00", "service": "payments", "level": "info", "request_id": "0441f8998a49", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 41.3}
+{"time": "2026-12-23T01:49:40.400+00:00", "service": "payments", "level": "info", "request_id": "c63815377dff", "message": "charge accepted", "amount": 900, "cardnet_ms": 62}
+{"time": "2026-12-23T01:49:40.401+00:00", "service": "payments", "level": "info", "request_id": "c63815377dff", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 62.6}
+{"time": "2026-12-23T01:49:40.657+00:00", "service": "payments", "level": "info", "request_id": "7bead913e7ae", "message": "charge accepted", "amount": 4200, "cardnet_ms": 56}
+{"time": "2026-12-23T01:49:40.657+00:00", "service": "payments", "level": "info", "request_id": "7bead913e7ae", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 56.8}
+{"time": "2026-12-23T01:49:40.969+00:00", "service": "payments", "level": "info", "request_id": "797c432a0924", "message": "charge accepted", "amount": 1800, "cardnet_ms": 41}
+{"time": "2026-12-23T01:49:40.969+00:00", "service": "payments", "level": "info", "request_id": "797c432a0924", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 42.0}
+{"time": "2026-12-23T01:49:41.351+00:00", "service": "payments", "level": "info", "request_id": "1ee8a2c8dd94", "message": "charge accepted", "amount": 1400, "cardnet_ms": 23}
+{"time": "2026-12-23T01:49:41.351+00:00", "service": "payments", "level": "info", "request_id": "1ee8a2c8dd94", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 24.2}
+{"time": "2026-12-23T01:49:41.455+00:00", "service": "payments", "level": "info", "request_id": "5e9f23a082e9", "message": "charge accepted", "amount": 1800, "cardnet_ms": 43}
+{"time": "2026-12-23T01:49:41.455+00:00", "service": "payments", "level": "info", "request_id": "5e9f23a082e9", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 43.9}
+{"time": "2026-12-23T01:49:42.324+00:00", "service": "payments", "level": "info", "request_id": "375f373ac5e3", "message": "charge accepted", "amount": 900, "cardnet_ms": 58}
+{"time": "2026-12-23T01:49:42.325+00:00", "service": "payments", "level": "info", "request_id": "375f373ac5e3", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 58.5}
+{"time": "2026-12-23T01:49:42.937+00:00", "service": "payments", "level": "info", "request_id": "e8a528e22d62", "message": "charge accepted", "amount": 1400, "cardnet_ms": 55}
+{"time": "2026-12-23T01:49:42.937+00:00", "service": "payments", "level": "info", "request_id": "e8a528e22d62", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 55.6}
+{"time": "2026-12-23T01:49:43.184+00:00", "service": "payments", "level": "info", "request_id": "4bdb29ba4e16", "message": "charge accepted", "amount": 3600, "cardnet_ms": 63}
+{"time": "2026-12-23T01:49:43.184+00:00", "service": "payments", "level": "info", "request_id": "4bdb29ba4e16", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 64.4}
+{"time": "2026-12-23T01:49:43.472+00:00", "service": "payments", "level": "info", "request_id": "dce1d0807b30", "message": "charge accepted", "amount": 2200, "cardnet_ms": 36}
+{"time": "2026-12-23T01:49:43.472+00:00", "service": "payments", "level": "info", "request_id": "dce1d0807b30", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 36.7}
+{"time": "2026-12-23T01:49:44.012+00:00", "service": "payments", "level": "info", "request_id": "7702e1311583", "message": "charge accepted", "amount": 1400, "cardnet_ms": 49}
+{"time": "2026-12-23T01:49:44.012+00:00", "service": "payments", "level": "info", "request_id": "7702e1311583", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 49.8}
+{"time": "2026-12-23T01:49:44.150+00:00", "service": "payments", "level": "info", "request_id": "e7bbbc37d9b0", "message": "charge accepted", "amount": 2200, "cardnet_ms": 41}
+{"time": "2026-12-23T01:49:44.151+00:00", "service": "payments", "level": "info", "request_id": "e7bbbc37d9b0", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 42.4}
+{"time": "2026-12-23T01:49:44.413+00:00", "service": "payments", "level": "info", "request_id": "6e99ebb58334", "message": "charge accepted", "amount": 1400, "cardnet_ms": 46}
+{"time": "2026-12-23T01:49:44.413+00:00", "service": "payments", "level": "info", "request_id": "6e99ebb58334", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 47.1}
+{"time": "2026-12-23T01:49:44.516+00:00", "service": "payments", "level": "info", "request_id": "d9d0dbc2b3e2", "message": "charge accepted", "amount": 900, "cardnet_ms": 54}
+{"time": "2026-12-23T01:49:44.516+00:00", "service": "payments", "level": "info", "request_id": "d9d0dbc2b3e2", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 55.2}
+{"time": "2026-12-23T01:49:44.529+00:00", "service": "payments", "level": "info", "request_id": "4e2bf3c04407", "message": "charge accepted", "amount": 1800, "cardnet_ms": 53}
+{"time": "2026-12-23T01:49:44.529+00:00", "service": "payments", "level": "info", "request_id": "4e2bf3c04407", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 53.6}
+{"time": "2026-12-23T01:49:44.787+00:00", "service": "payments", "level": "info", "request_id": "00ff18c0539e", "message": "charge accepted", "amount": 900, "cardnet_ms": 34}
+{"time": "2026-12-23T01:49:44.787+00:00", "service": "payments", "level": "info", "request_id": "00ff18c0539e", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 35.1}
+{"time": "2026-12-23T01:49:44.828+00:00", "service": "payments", "level": "info", "request_id": "1299faf40f0e", "message": "charge accepted", "amount": 2200, "cardnet_ms": 24}
+{"time": "2026-12-23T01:49:44.829+00:00", "service": "payments", "level": "info", "request_id": "1299faf40f0e", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 24.4}
+{"time": "2026-12-23T01:49:45.355+00:00", "service": "payments", "level": "info", "request_id": "1004cc014ddd", "message": "charge accepted", "amount": 2200, "cardnet_ms": 54}
+{"time": "2026-12-23T01:49:45.355+00:00", "service": "payments", "level": "info", "request_id": "1004cc014ddd", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 54.8}
+{"time": "2026-12-23T01:49:45.965+00:00", "service": "payments", "level": "info", "request_id": null, "message": "service started", "version": "1.4.2"}
+{"time": "2026-12-23T01:49:46.115+00:00", "service": "payments", "level": "info", "request_id": "b5222d0fe956", "message": "charge accepted", "amount": 4200, "cardnet_ms": 64}
+{"time": "2026-12-23T01:49:46.115+00:00", "service": "payments", "level": "info", "request_id": "824d75fe67f0", "message": "charge accepted", "amount": 4200, "cardnet_ms": 66}
+{"time": "2026-12-23T01:49:46.115+00:00", "service": "payments", "level": "info", "request_id": "b5222d0fe956", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 65.6}
+{"time": "2026-12-23T01:49:46.115+00:00", "service": "payments", "level": "info", "request_id": "824d75fe67f0", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 70.8}
+{"time": "2026-12-23T01:49:46.125+00:00", "service": "payments", "level": "info", "request_id": "cb355398473b", "message": "charge accepted", "amount": 1800, "cardnet_ms": 63}
+{"time": "2026-12-23T01:49:46.125+00:00", "service": "payments", "level": "info", "request_id": "cb355398473b", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 64.4}
+{"time": "2026-12-23T01:49:46.261+00:00", "service": "payments", "level": "info", "request_id": "d0b44003c3fb", "message": "charge accepted", "amount": 900, "cardnet_ms": 39}
+{"time": "2026-12-23T01:49:46.261+00:00", "service": "payments", "level": "info", "request_id": "d0b44003c3fb", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 40.5}
+{"time": "2026-12-23T01:49:46.691+00:00", "service": "payments", "level": "info", "request_id": "233685a65bb0", "message": "charge accepted", "amount": 1800, "cardnet_ms": 42}
+{"time": "2026-12-23T01:49:46.691+00:00", "service": "payments", "level": "info", "request_id": "233685a65bb0", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 43.2}
+{"time": "2026-12-23T01:49:46.998+00:00", "service": "payments", "level": "info", "request_id": "9fbd0ca4817c", "message": "charge accepted", "amount": 1800, "cardnet_ms": 45}
+{"time": "2026-12-23T01:49:46.999+00:00", "service": "payments", "level": "info", "request_id": "9fbd0ca4817c", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 45.8}
+{"time": "2026-12-23T01:49:47.123+00:00", "service": "payments", "level": "info", "request_id": "a38c4f785799", "message": "charge accepted", "amount": 3600, "cardnet_ms": 56}
+{"time": "2026-12-23T01:49:47.124+00:00", "service": "payments", "level": "info", "request_id": "a38c4f785799", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 56.9}
+{"time": "2026-12-23T01:49:47.126+00:00", "service": "payments", "level": "info", "request_id": "b5907d8917fd", "message": "charge accepted", "amount": 2200, "cardnet_ms": 64}
+{"time": "2026-12-23T01:49:47.127+00:00", "service": "payments", "level": "info", "request_id": "b5907d8917fd", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 64.8}
+{"time": "2026-12-23T01:49:47.209+00:00", "service": "payments", "level": "info", "request_id": "9adece000ae6", "message": "charge accepted", "amount": 2200, "cardnet_ms": 35}
+{"time": "2026-12-23T01:49:47.210+00:00", "service": "payments", "level": "info", "request_id": "9adece000ae6", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 37.4}
+{"time": "2026-12-23T01:49:47.212+00:00", "service": "payments", "level": "info", "request_id": "4128c14eabc0", "message": "charge accepted", "amount": 6600, "cardnet_ms": 38}
+{"time": "2026-12-23T01:49:47.213+00:00", "service": "payments", "level": "info", "request_id": "4128c14eabc0", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 39.9}
+{"time": "2026-12-23T01:49:47.246+00:00", "service": "payments", "level": "info", "request_id": "efea6d8c8b85", "message": "charge accepted", "amount": 4400, "cardnet_ms": 61}
+{"time": "2026-12-23T01:49:47.246+00:00", "service": "payments", "level": "info", "request_id": "efea6d8c8b85", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 61.5}
+{"time": "2026-12-23T01:49:47.574+00:00", "service": "payments", "level": "info", "request_id": "a91eb63ce213", "message": "charge accepted", "amount": 1800, "cardnet_ms": 46}
+{"time": "2026-12-23T01:49:47.575+00:00", "service": "payments", "level": "info", "request_id": "a91eb63ce213", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 46.7}
+{"time": "2026-12-23T01:49:47.895+00:00", "service": "payments", "level": "info", "request_id": "506daebd0b7c", "message": "charge accepted", "amount": 4200, "cardnet_ms": 57}
+{"time": "2026-12-23T01:49:47.895+00:00", "service": "payments", "level": "info", "request_id": "506daebd0b7c", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 57.9}
+{"time": "2026-12-23T01:49:47.901+00:00", "service": "payments", "level": "info", "request_id": "a862824e48b3", "message": "charge accepted", "amount": 2700, "cardnet_ms": 24}
+{"time": "2026-12-23T01:49:47.901+00:00", "service": "payments", "level": "info", "request_id": "a862824e48b3", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 25.4}
+{"time": "2026-12-23T01:49:48.112+00:00", "service": "payments", "level": "info", "request_id": "aaf008f2ab61", "message": "charge accepted", "amount": 2800, "cardnet_ms": 54}
+{"time": "2026-12-23T01:49:48.112+00:00", "service": "payments", "level": "info", "request_id": "aaf008f2ab61", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 54.9}
+{"time": "2026-12-23T01:49:48.129+00:00", "service": "payments", "level": "info", "request_id": "64dcea51f40c", "message": "charge accepted", "amount": 1400, "cardnet_ms": 52}
+{"time": "2026-12-23T01:49:48.129+00:00", "service": "payments", "level": "info", "request_id": "64dcea51f40c", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 53.2}
+{"time": "2026-12-23T01:49:48.600+00:00", "service": "payments", "level": "info", "request_id": "1dbde52380a2", "message": "charge accepted", "amount": 1800, "cardnet_ms": 28}
+{"time": "2026-12-23T01:49:48.601+00:00", "service": "payments", "level": "info", "request_id": "1dbde52380a2", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 29.5}
+{"time": "2026-12-23T01:49:48.646+00:00", "service": "payments", "level": "info", "request_id": "c17f40943f2c", "message": "charge accepted", "amount": 1800, "cardnet_ms": 53}
+{"time": "2026-12-23T01:49:48.646+00:00", "service": "payments", "level": "info", "request_id": "c17f40943f2c", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 53.9}
+{"time": "2026-12-23T01:49:49.102+00:00", "service": "payments", "level": "info", "request_id": "9e49510969b9", "message": "charge accepted", "amount": 4400, "cardnet_ms": 58}
+{"time": "2026-12-23T01:49:49.102+00:00", "service": "payments", "level": "info", "request_id": "9e49510969b9", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 59.3}
+{"time": "2026-12-23T01:49:49.313+00:00", "service": "payments", "level": "info", "request_id": "8ce921e9cc6e", "message": "charge accepted", "amount": 1400, "cardnet_ms": 57}
+{"time": "2026-12-23T01:49:49.313+00:00", "service": "payments", "level": "info", "request_id": "8ce921e9cc6e", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 57.7}
+{"time": "2026-12-23T01:49:49.655+00:00", "service": "payments", "level": "info", "request_id": "9319cbba505c", "message": "charge accepted", "amount": 2200, "cardnet_ms": 33}
+{"time": "2026-12-23T01:49:49.655+00:00", "service": "payments", "level": "info", "request_id": "9319cbba505c", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 34.5}
+{"time": "2026-12-23T01:49:49.671+00:00", "service": "payments", "level": "info", "request_id": "c158c7cbc881", "message": "charge accepted", "amount": 2200, "cardnet_ms": 55}
+{"time": "2026-12-23T01:49:49.671+00:00", "service": "payments", "level": "info", "request_id": "c158c7cbc881", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 55.8}
+{"time": "2026-12-23T01:49:49.720+00:00", "service": "payments", "level": "info", "request_id": "26ebbd9e0bad", "message": "charge accepted", "amount": 1400, "cardnet_ms": 56}
+{"time": "2026-12-23T01:49:49.720+00:00", "service": "payments", "level": "info", "request_id": "26ebbd9e0bad", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 57.5}
+{"time": "2026-12-23T01:49:50.061+00:00", "service": "payments", "level": "info", "request_id": "7c8eea4e6483", "message": "charge accepted", "amount": 2800, "cardnet_ms": 47}
+{"time": "2026-12-23T01:49:50.061+00:00", "service": "payments", "level": "info", "request_id": "7c8eea4e6483", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 48.2}
+{"time": "2026-12-23T01:49:50.249+00:00", "service": "payments", "level": "info", "request_id": "15e9b4277253", "message": "charge accepted", "amount": 1400, "cardnet_ms": 60}
+{"time": "2026-12-23T01:49:50.249+00:00", "service": "payments", "level": "info", "request_id": "15e9b4277253", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 60.7}
+{"time": "2026-12-23T01:49:50.450+00:00", "service": "payments", "level": "info", "request_id": "bf5be02f9f04", "message": "charge accepted", "amount": 4400, "cardnet_ms": 53}
+{"time": "2026-12-23T01:49:50.451+00:00", "service": "payments", "level": "info", "request_id": "bf5be02f9f04", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 54.3}
+{"time": "2026-12-23T01:49:50.475+00:00", "service": "payments", "level": "info", "request_id": "b91e4584c276", "message": "charge accepted", "amount": 900, "cardnet_ms": 34}
+{"time": "2026-12-23T01:49:50.476+00:00", "service": "payments", "level": "info", "request_id": "b91e4584c276", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 36.1}
+{"time": "2026-12-23T01:49:50.500+00:00", "service": "payments", "level": "info", "request_id": "afc77496913a", "message": "charge accepted", "amount": 5400, "cardnet_ms": 49}
+{"time": "2026-12-23T01:49:50.500+00:00", "service": "payments", "level": "info", "request_id": "afc77496913a", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 50.6}
+{"time": "2026-12-23T01:49:50.793+00:00", "service": "payments", "level": "info", "request_id": "0010bdc746ea", "message": "charge accepted", "amount": 900, "cardnet_ms": 44}
+{"time": "2026-12-23T01:49:50.793+00:00", "service": "payments", "level": "info", "request_id": "0010bdc746ea", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 44.9}
+{"time": "2026-12-23T01:49:50.967+00:00", "service": "payments", "level": "info", "request_id": "341b8ff36d98", "message": "charge accepted", "amount": 3600, "cardnet_ms": 42}
+{"time": "2026-12-23T01:49:50.967+00:00", "service": "payments", "level": "info", "request_id": "341b8ff36d98", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 42.7}
+{"time": "2026-12-23T01:49:51.190+00:00", "service": "payments", "level": "info", "request_id": "3446e791bd72", "message": "charge accepted", "amount": 2700, "cardnet_ms": 50}
+{"time": "2026-12-23T01:49:51.190+00:00", "service": "payments", "level": "info", "request_id": "3446e791bd72", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 51.3}
+{"time": "2026-12-23T01:49:51.201+00:00", "service": "payments", "level": "info", "request_id": "04aed84aae60", "message": "charge accepted", "amount": 2200, "cardnet_ms": 45}
+{"time": "2026-12-23T01:49:51.201+00:00", "service": "payments", "level": "info", "request_id": "04aed84aae60", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 45.7}
+{"time": "2026-12-23T01:49:51.574+00:00", "service": "payments", "level": "info", "request_id": "d6ef639797ff", "message": "charge accepted", "amount": 1800, "cardnet_ms": 58}
+{"time": "2026-12-23T01:49:51.574+00:00", "service": "payments", "level": "info", "request_id": "d6ef639797ff", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 59.3}
+{"time": "2026-12-23T01:49:51.640+00:00", "service": "payments", "level": "info", "request_id": "ac042c3fc3a5", "message": "charge accepted", "amount": 5400, "cardnet_ms": 52}
+{"time": "2026-12-23T01:49:51.640+00:00", "service": "payments", "level": "info", "request_id": "ac042c3fc3a5", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 55.5}
+{"time": "2026-12-23T01:49:51.641+00:00", "service": "payments", "level": "info", "request_id": "3a2d21847398", "message": "charge accepted", "amount": 5400, "cardnet_ms": 44}
+{"time": "2026-12-23T01:49:51.641+00:00", "service": "payments", "level": "info", "request_id": "3a2d21847398", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 45.3}
+{"time": "2026-12-23T01:49:52.190+00:00", "service": "payments", "level": "info", "request_id": "90f19195507b", "message": "charge accepted", "amount": 3600, "cardnet_ms": 36}
+{"time": "2026-12-23T01:49:52.190+00:00", "service": "payments", "level": "info", "request_id": "90f19195507b", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 37.0}
+{"time": "2026-12-23T01:49:52.407+00:00", "service": "payments", "level": "info", "request_id": "6a68a872215b", "message": "charge accepted", "amount": 1400, "cardnet_ms": 47}
+{"time": "2026-12-23T01:49:52.407+00:00", "service": "payments", "level": "info", "request_id": "6a68a872215b", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 48.5}
+{"time": "2026-12-23T01:49:52.529+00:00", "service": "payments", "level": "info", "request_id": "4513f4ef8cb5", "message": "charge accepted", "amount": 900, "cardnet_ms": 46}
+{"time": "2026-12-23T01:49:52.530+00:00", "service": "payments", "level": "info", "request_id": "4513f4ef8cb5", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 48.4}
+{"time": "2026-12-23T01:49:52.577+00:00", "service": "payments", "level": "info", "request_id": "48a6f47a337e", "message": "charge accepted", "amount": 1400, "cardnet_ms": 48}
+{"time": "2026-12-23T01:49:52.578+00:00", "service": "payments", "level": "info", "request_id": "48a6f47a337e", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 49.8}
+{"time": "2026-12-23T01:49:52.858+00:00", "service": "payments", "level": "info", "request_id": "48327eb458fd", "message": "charge accepted", "amount": 900, "cardnet_ms": 39}
+{"time": "2026-12-23T01:49:52.858+00:00", "service": "payments", "level": "info", "request_id": "48327eb458fd", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 39.9}
+{"time": "2026-12-23T01:49:53.024+00:00", "service": "payments", "level": "info", "request_id": "e864dee44fe1", "message": "charge accepted", "amount": 900, "cardnet_ms": 64}
+{"time": "2026-12-23T01:49:53.025+00:00", "service": "payments", "level": "info", "request_id": "e864dee44fe1", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 65.4}
+{"time": "2026-12-23T01:49:53.352+00:00", "service": "payments", "level": "info", "request_id": "69ed3c945342", "message": "charge accepted", "amount": 2800, "cardnet_ms": 31}
+{"time": "2026-12-23T01:49:53.352+00:00", "service": "payments", "level": "info", "request_id": "69ed3c945342", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 31.6}
+{"time": "2026-12-23T01:49:53.356+00:00", "service": "payments", "level": "info", "request_id": "86ac288db40e", "message": "charge accepted", "amount": 900, "cardnet_ms": 63}
+{"time": "2026-12-23T01:49:53.356+00:00", "service": "payments", "level": "info", "request_id": "86ac288db40e", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 64.2}
+{"time": "2026-12-23T01:49:54.198+00:00", "service": "payments", "level": "info", "request_id": "cfdb288e8493", "message": "charge accepted", "amount": 1800, "cardnet_ms": 26}
+{"time": "2026-12-23T01:49:54.199+00:00", "service": "payments", "level": "info", "request_id": "cfdb288e8493", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 27.0}
+{"time": "2026-12-23T01:49:54.761+00:00", "service": "payments", "level": "info", "request_id": "943928c87689", "message": "charge accepted", "amount": 1800, "cardnet_ms": 57}
+{"time": "2026-12-23T01:49:54.761+00:00", "service": "payments", "level": "info", "request_id": "943928c87689", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 58.3}
+{"time": "2026-12-23T01:49:55.225+00:00", "service": "payments", "level": "info", "request_id": "a30c0a49cc16", "message": "charge accepted", "amount": 900, "cardnet_ms": 54}
+{"time": "2026-12-23T01:49:55.225+00:00", "service": "payments", "level": "info", "request_id": "a30c0a49cc16", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 54.9}
+{"time": "2026-12-23T01:49:55.427+00:00", "service": "payments", "level": "info", "request_id": "308ab7cda52b", "message": "charge accepted", "amount": 900, "cardnet_ms": 41}
+{"time": "2026-12-23T01:49:55.427+00:00", "service": "payments", "level": "info", "request_id": "308ab7cda52b", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 42.4}
+{"time": "2026-12-23T01:49:55.615+00:00", "service": "payments", "level": "info", "request_id": "da19413eea5d", "message": "charge accepted", "amount": 4200, "cardnet_ms": 33}
+{"time": "2026-12-23T01:49:55.616+00:00", "service": "payments", "level": "info", "request_id": "da19413eea5d", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 34.0}
+{"time": "2026-12-23T01:49:56.357+00:00", "service": "payments", "level": "info", "request_id": "04eefc00d2e3", "message": "charge accepted", "amount": 900, "cardnet_ms": 64}
+{"time": "2026-12-23T01:49:56.357+00:00", "service": "payments", "level": "info", "request_id": "04eefc00d2e3", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 65.4}
+{"time": "2026-12-23T01:49:56.915+00:00", "service": "payments", "level": "info", "request_id": "2539fe1e48ad", "message": "card declined", "cardnet_ms": 64}
+{"time": "2026-12-23T01:49:56.915+00:00", "service": "payments", "level": "info", "request_id": "2539fe1e48ad", "message": "request finished", "method": "POST", "path": "/charge", "status": 402, "duration_ms": 65.2}
+{"time": "2026-12-23T01:49:57.071+00:00", "service": "payments", "level": "info", "request_id": "aa53c0358270", "message": "card declined", "cardnet_ms": 42}
+{"time": "2026-12-23T01:49:57.071+00:00", "service": "payments", "level": "info", "request_id": "aa53c0358270", "message": "request finished", "method": "POST", "path": "/charge", "status": 402, "duration_ms": 43.6}
+{"time": "2026-12-23T01:49:57.783+00:00", "service": "payments", "level": "info", "request_id": "7b5a913455d8", "message": "charge accepted", "amount": 2800, "cardnet_ms": 28}
+{"time": "2026-12-23T01:49:57.783+00:00", "service": "payments", "level": "info", "request_id": "7b5a913455d8", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 28.8}
+{"time": "2026-12-23T01:49:58.002+00:00", "service": "payments", "level": "info", "request_id": "c6e3dae3d62f", "message": "charge accepted", "amount": 1800, "cardnet_ms": 42}
+{"time": "2026-12-23T01:49:58.002+00:00", "service": "payments", "level": "info", "request_id": "c6e3dae3d62f", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 43.7}
+{"time": "2026-12-23T01:49:58.238+00:00", "service": "payments", "level": "info", "request_id": "2f684a218692", "message": "charge accepted", "amount": 1800, "cardnet_ms": 37}
+{"time": "2026-12-23T01:49:58.238+00:00", "service": "payments", "level": "info", "request_id": "2f684a218692", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 37.7}
+{"time": "2026-12-23T01:49:58.307+00:00", "service": "payments", "level": "info", "request_id": "be08558f27ee", "message": "charge accepted", "amount": 1800, "cardnet_ms": 64}
+{"time": "2026-12-23T01:49:58.307+00:00", "service": "payments", "level": "info", "request_id": "be08558f27ee", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 65.0}
+{"time": "2026-12-23T01:49:58.953+00:00", "service": "payments", "level": "info", "request_id": "6e9a796baae2", "message": "charge accepted", "amount": 900, "cardnet_ms": 59}
+{"time": "2026-12-23T01:49:58.954+00:00", "service": "payments", "level": "info", "request_id": "6e9a796baae2", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 60.3}
+{"time": "2026-12-23T01:49:59.020+00:00", "service": "payments", "level": "info", "request_id": "c6f4a44cfbe2", "message": "charge accepted", "amount": 4200, "cardnet_ms": 47}
+{"time": "2026-12-23T01:49:59.020+00:00", "service": "payments", "level": "info", "request_id": "c6f4a44cfbe2", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 48.4}
+{"time": "2026-12-23T01:49:59.832+00:00", "service": "payments", "level": "info", "request_id": "6d54623f715f", "message": "charge accepted", "amount": 1800, "cardnet_ms": 39}
+{"time": "2026-12-23T01:49:59.832+00:00", "service": "payments", "level": "info", "request_id": "6d54623f715f", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 39.9}
+{"time": "2026-12-23T01:49:59.875+00:00", "service": "payments", "level": "info", "request_id": "721a2e63e748", "message": "charge accepted", "amount": 2200, "cardnet_ms": 46}
+{"time": "2026-12-23T01:49:59.876+00:00", "service": "payments", "level": "info", "request_id": "721a2e63e748", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 47.6}
+{"time": "2026-12-23T01:50:00.543+00:00", "service": "payments", "level": "info", "request_id": "dc111047d5af", "message": "charge accepted", "amount": 1800, "cardnet_ms": 42}
+{"time": "2026-12-23T01:50:00.543+00:00", "service": "payments", "level": "info", "request_id": "dc111047d5af", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 43.3}
+{"time": "2026-12-23T01:50:00.600+00:00", "service": "payments", "level": "info", "request_id": "96b7811c9bc1", "message": "charge accepted", "amount": 900, "cardnet_ms": 30}
+{"time": "2026-12-23T01:50:00.600+00:00", "service": "payments", "level": "info", "request_id": "96b7811c9bc1", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 31.2}
+{"time": "2026-12-23T01:50:01.054+00:00", "service": "payments", "level": "info", "request_id": "a994b7769fb0", "message": "charge accepted", "amount": 4200, "cardnet_ms": 43}
+{"time": "2026-12-23T01:50:01.055+00:00", "service": "payments", "level": "info", "request_id": "a994b7769fb0", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 44.1}
+{"time": "2026-12-23T01:50:02.445+00:00", "service": "payments", "level": "info", "request_id": "c30ec038ee12", "message": "charge accepted", "amount": 1800, "cardnet_ms": 37}
+{"time": "2026-12-23T01:50:02.445+00:00", "service": "payments", "level": "info", "request_id": "c30ec038ee12", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 38.3}
+{"time": "2026-12-23T01:50:02.516+00:00", "service": "payments", "level": "info", "request_id": "44e681584a4e", "message": "charge accepted", "amount": 1400, "cardnet_ms": 48}
+{"time": "2026-12-23T01:50:02.516+00:00", "service": "payments", "level": "info", "request_id": "44e681584a4e", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 49.7}
+{"time": "2026-12-23T01:50:02.659+00:00", "service": "payments", "level": "info", "request_id": "501742188a37", "message": "charge accepted", "amount": 4400, "cardnet_ms": 55}
+{"time": "2026-12-23T01:50:02.659+00:00", "service": "payments", "level": "info", "request_id": "501742188a37", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 56.7}
+{"time": "2026-12-23T01:50:02.756+00:00", "service": "payments", "level": "info", "request_id": "e66ff375d5ad", "message": "charge accepted", "amount": 2700, "cardnet_ms": 38}
+{"time": "2026-12-23T01:50:02.756+00:00", "service": "payments", "level": "info", "request_id": "e66ff375d5ad", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 39.5}
+{"time": "2026-12-23T01:50:03.011+00:00", "service": "payments", "level": "info", "request_id": "a1aee653130e", "message": "charge accepted", "amount": 4400, "cardnet_ms": 44}
+{"time": "2026-12-23T01:50:03.011+00:00", "service": "payments", "level": "info", "request_id": "a1aee653130e", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 44.9}
+{"time": "2026-12-23T01:50:03.395+00:00", "service": "payments", "level": "info", "request_id": "fedf219edbf8", "message": "charge accepted", "amount": 900, "cardnet_ms": 41}
+{"time": "2026-12-23T01:50:03.395+00:00", "service": "payments", "level": "info", "request_id": "fedf219edbf8", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 41.9}
+{"time": "2026-12-23T01:50:03.842+00:00", "service": "payments", "level": "info", "request_id": "14a7c072c8a0", "message": "charge accepted", "amount": 2800, "cardnet_ms": 34}
+{"time": "2026-12-23T01:50:03.843+00:00", "service": "payments", "level": "info", "request_id": "14a7c072c8a0", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 35.3}
+{"time": "2026-12-23T01:50:04.039+00:00", "service": "payments", "level": "info", "request_id": "0c1daef1bacb", "message": "charge accepted", "amount": 900, "cardnet_ms": 34}
+{"time": "2026-12-23T01:50:04.039+00:00", "service": "payments", "level": "info", "request_id": "0c1daef1bacb", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 34.9}
+{"time": "2026-12-23T01:50:04.600+00:00", "service": "payments", "level": "info", "request_id": "5e04012b7e54", "message": "charge accepted", "amount": 1400, "cardnet_ms": 62}
+{"time": "2026-12-23T01:50:04.600+00:00", "service": "payments", "level": "info", "request_id": "5e04012b7e54", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 62.9}
+{"time": "2026-12-23T01:50:04.771+00:00", "service": "payments", "level": "info", "request_id": "1931473df10c", "message": "charge accepted", "amount": 4200, "cardnet_ms": 31}
+{"time": "2026-12-23T01:50:04.772+00:00", "service": "payments", "level": "info", "request_id": "1931473df10c", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 31.9}
+{"time": "2026-12-23T01:50:05.276+00:00", "service": "payments", "level": "info", "request_id": "58d75abc90af", "message": "charge accepted", "amount": 4200, "cardnet_ms": 35}
+{"time": "2026-12-23T01:50:05.276+00:00", "service": "payments", "level": "info", "request_id": "58d75abc90af", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 36.2}
+{"time": "2026-12-23T01:50:05.421+00:00", "service": "payments", "level": "info", "request_id": "a8bab1c5f724", "message": "charge accepted", "amount": 1800, "cardnet_ms": 41}
+{"time": "2026-12-23T01:50:05.421+00:00", "service": "payments", "level": "info", "request_id": "a8bab1c5f724", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 42.0}
+{"time": "2026-12-23T01:50:05.544+00:00", "service": "payments", "level": "info", "request_id": "93af7f3412fb", "message": "charge accepted", "amount": 1800, "cardnet_ms": 62}
+{"time": "2026-12-23T01:50:05.544+00:00", "service": "payments", "level": "info", "request_id": "93af7f3412fb", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 63.6}
+{"time": "2026-12-23T01:50:06.456+00:00", "service": "payments", "level": "info", "request_id": "627e0b86234b", "message": "charge accepted", "amount": 2200, "cardnet_ms": 45}
+{"time": "2026-12-23T01:50:06.456+00:00", "service": "payments", "level": "info", "request_id": "627e0b86234b", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 46.5}
+{"time": "2026-12-23T01:50:06.459+00:00", "service": "payments", "level": "info", "request_id": "060a5dfdfbe5", "message": "card declined", "cardnet_ms": 52}
+{"time": "2026-12-23T01:50:06.459+00:00", "service": "payments", "level": "info", "request_id": "060a5dfdfbe5", "message": "request finished", "method": "POST", "path": "/charge", "status": 402, "duration_ms": 53.4}
+{"time": "2026-12-23T01:50:07.100+00:00", "service": "payments", "level": "info", "request_id": "18a65df49cc6", "message": "charge accepted", "amount": 1400, "cardnet_ms": 40}
+{"time": "2026-12-23T01:50:07.101+00:00", "service": "payments", "level": "info", "request_id": "18a65df49cc6", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 41.6}
+{"time": "2026-12-23T01:50:07.177+00:00", "service": "payments", "level": "info", "request_id": "eff7ae3c0fcc", "message": "charge accepted", "amount": 4200, "cardnet_ms": 37}
+{"time": "2026-12-23T01:50:07.177+00:00", "service": "payments", "level": "info", "request_id": "eff7ae3c0fcc", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 38.5}
+{"time": "2026-12-23T01:50:07.270+00:00", "service": "payments", "level": "info", "request_id": "38d4a36e89f0", "message": "charge accepted", "amount": 2200, "cardnet_ms": 47}
+{"time": "2026-12-23T01:50:07.270+00:00", "service": "payments", "level": "info", "request_id": "38d4a36e89f0", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 48.5}
+{"time": "2026-12-23T01:50:07.301+00:00", "service": "payments", "level": "info", "request_id": "7d457cea8f93", "message": "charge accepted", "amount": 4400, "cardnet_ms": 50}
+{"time": "2026-12-23T01:50:07.301+00:00", "service": "payments", "level": "info", "request_id": "7d457cea8f93", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 50.7}
+{"time": "2026-12-23T01:50:07.587+00:00", "service": "payments", "level": "info", "request_id": "bff57605f31f", "message": "charge accepted", "amount": 1800, "cardnet_ms": 48}
+{"time": "2026-12-23T01:50:07.587+00:00", "service": "payments", "level": "info", "request_id": "bff57605f31f", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 48.9}
+{"time": "2026-12-23T01:50:07.712+00:00", "service": "payments", "level": "info", "request_id": "4984b5741e76", "message": "charge accepted", "amount": 4200, "cardnet_ms": 64}
+{"time": "2026-12-23T01:50:07.713+00:00", "service": "payments", "level": "info", "request_id": "4984b5741e76", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 64.9}
+{"time": "2026-12-23T01:50:07.776+00:00", "service": "payments", "level": "info", "request_id": "4a9f5a17c750", "message": "charge accepted", "amount": 1400, "cardnet_ms": 62}
+{"time": "2026-12-23T01:50:07.776+00:00", "service": "payments", "level": "info", "request_id": "4a9f5a17c750", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 64.6}
+{"time": "2026-12-23T01:50:07.798+00:00", "service": "payments", "level": "info", "request_id": "40d5d56cd4bf", "message": "charge accepted", "amount": 900, "cardnet_ms": 28}
+{"time": "2026-12-23T01:50:07.798+00:00", "service": "payments", "level": "info", "request_id": "40d5d56cd4bf", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 29.7}
+{"time": "2026-12-23T01:50:08.631+00:00", "service": "payments", "level": "info", "request_id": "bc8866607480", "message": "charge accepted", "amount": 2200, "cardnet_ms": 42}
+{"time": "2026-12-23T01:50:08.631+00:00", "service": "payments", "level": "info", "request_id": "bc8866607480", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 43.6}
+{"time": "2026-12-23T01:50:08.694+00:00", "service": "payments", "level": "info", "request_id": "b3804df28c9e", "message": "charge accepted", "amount": 900, "cardnet_ms": 60}
+{"time": "2026-12-23T01:50:08.694+00:00", "service": "payments", "level": "info", "request_id": "b3804df28c9e", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 62.6}
+{"time": "2026-12-23T01:50:08.913+00:00", "service": "payments", "level": "info", "request_id": "192c0bb7ed18", "message": "charge accepted", "amount": 900, "cardnet_ms": 34}
+{"time": "2026-12-23T01:50:08.913+00:00", "service": "payments", "level": "info", "request_id": "192c0bb7ed18", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 35.2}
+{"time": "2026-12-23T01:50:08.962+00:00", "service": "payments", "level": "info", "request_id": "a1614ab35bdb", "message": "card declined", "cardnet_ms": 52}
+{"time": "2026-12-23T01:50:08.962+00:00", "service": "payments", "level": "info", "request_id": "a1614ab35bdb", "message": "request finished", "method": "POST", "path": "/charge", "status": 402, "duration_ms": 54.1}
+{"time": "2026-12-23T01:50:09.178+00:00", "service": "payments", "level": "info", "request_id": "bf4908692873", "message": "charge accepted", "amount": 900, "cardnet_ms": 64}
+{"time": "2026-12-23T01:50:09.178+00:00", "service": "payments", "level": "info", "request_id": "bf4908692873", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 65.5}
+{"time": "2026-12-23T01:50:09.405+00:00", "service": "payments", "level": "info", "request_id": "47b7729e11e3", "message": "charge accepted", "amount": 5400, "cardnet_ms": 26}
+{"time": "2026-12-23T01:50:09.405+00:00", "service": "payments", "level": "info", "request_id": "47b7729e11e3", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 27.4}
+{"time": "2026-12-23T01:50:09.427+00:00", "service": "payments", "level": "info", "request_id": "b8f0b3f37920", "message": "charge accepted", "amount": 900, "cardnet_ms": 58}
+{"time": "2026-12-23T01:50:09.427+00:00", "service": "payments", "level": "info", "request_id": "b8f0b3f37920", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 59.3}
+{"time": "2026-12-23T01:50:09.485+00:00", "service": "payments", "level": "info", "request_id": "90b4ccaaedb9", "message": "charge accepted", "amount": 2200, "cardnet_ms": 29}
+{"time": "2026-12-23T01:50:09.485+00:00", "service": "payments", "level": "info", "request_id": "90b4ccaaedb9", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 30.4}
+{"time": "2026-12-23T01:50:09.505+00:00", "service": "payments", "level": "info", "request_id": "29f8b4e08090", "message": "charge accepted", "amount": 4200, "cardnet_ms": 24}
+{"time": "2026-12-23T01:50:09.505+00:00", "service": "payments", "level": "info", "request_id": "29f8b4e08090", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 25.5}
+{"time": "2026-12-23T01:50:09.898+00:00", "service": "payments", "level": "info", "request_id": "f134f4c8d0ea", "message": "charge accepted", "amount": 1800, "cardnet_ms": 32}
+{"time": "2026-12-23T01:50:09.898+00:00", "service": "payments", "level": "info", "request_id": "f134f4c8d0ea", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 33.2}
+{"time": "2026-12-23T01:50:10.046+00:00", "service": "payments", "level": "info", "request_id": "83fb673cc706", "message": "charge accepted", "amount": 4400, "cardnet_ms": 28}
+{"time": "2026-12-23T01:50:10.046+00:00", "service": "payments", "level": "info", "request_id": "83fb673cc706", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 29.6}
+{"time": "2026-12-23T01:50:10.074+00:00", "service": "payments", "level": "info", "request_id": "46a789f397a6", "message": "charge accepted", "amount": 4400, "cardnet_ms": 57}
+{"time": "2026-12-23T01:50:10.074+00:00", "service": "payments", "level": "info", "request_id": "46a789f397a6", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 58.3}
+{"time": "2026-12-23T01:50:11.325+00:00", "service": "payments", "level": "info", "request_id": "74b7c2879509", "message": "charge accepted", "amount": 1800, "cardnet_ms": 53}
+{"time": "2026-12-23T01:50:11.325+00:00", "service": "payments", "level": "info", "request_id": "74b7c2879509", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 54.0}
+{"time": "2026-12-23T01:50:11.365+00:00", "service": "payments", "level": "info", "request_id": "e9b656a77b70", "message": "charge accepted", "amount": 2700, "cardnet_ms": 54}
+{"time": "2026-12-23T01:50:11.365+00:00", "service": "payments", "level": "info", "request_id": "e9b656a77b70", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 55.4}
+{"time": "2026-12-23T01:50:11.389+00:00", "service": "payments", "level": "info", "request_id": "cb826d90d087", "message": "charge accepted", "amount": 1800, "cardnet_ms": 32}
+{"time": "2026-12-23T01:50:11.390+00:00", "service": "payments", "level": "info", "request_id": "cb826d90d087", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 33.5}
+{"time": "2026-12-23T01:50:11.454+00:00", "service": "payments", "level": "info", "request_id": "cd4a3b19c93d", "message": "charge accepted", "amount": 1800, "cardnet_ms": 60}
+{"time": "2026-12-23T01:50:11.454+00:00", "service": "payments", "level": "info", "request_id": "cd4a3b19c93d", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 61.1}
+{"time": "2026-12-23T01:50:11.493+00:00", "service": "payments", "level": "info", "request_id": "b0e6ea561104", "message": "charge accepted", "amount": 2700, "cardnet_ms": 36}
+{"time": "2026-12-23T01:50:11.493+00:00", "service": "payments", "level": "info", "request_id": "b0e6ea561104", "message": "request finished", "method": "POST", "path": "/charge", "status": 200, "duration_ms": 37.3}
+{"time": "2026-12-23T01:50:11.713+00:00", "service": "payments", "level": "error", "request_id": "17e25b598761", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:11.713+00:00", "service": "payments", "level": "info", "request_id": "17e25b598761", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 29.1}
+{"time": "2026-12-23T01:50:11.754+00:00", "service": "payments", "level": "error", "request_id": "ed0b88d29eea", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:11.754+00:00", "service": "payments", "level": "info", "request_id": "ed0b88d29eea", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 26.8}
+{"time": "2026-12-23T01:50:11.769+00:00", "service": "payments", "level": "error", "request_id": "5a526d15ae16", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:11.769+00:00", "service": "payments", "level": "info", "request_id": "5a526d15ae16", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 48.5}
+{"time": "2026-12-23T01:50:12.363+00:00", "service": "payments", "level": "error", "request_id": "c65c87f17d46", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:12.363+00:00", "service": "payments", "level": "info", "request_id": "c65c87f17d46", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 34.8}
+{"time": "2026-12-23T01:50:12.493+00:00", "service": "payments", "level": "error", "request_id": "e1a1b7260491", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:12.493+00:00", "service": "payments", "level": "info", "request_id": "e1a1b7260491", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 39.8}
+{"time": "2026-12-23T01:50:13.074+00:00", "service": "payments", "level": "error", "request_id": "16ee721740ed", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:13.074+00:00", "service": "payments", "level": "info", "request_id": "16ee721740ed", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 53.6}
+{"time": "2026-12-23T01:50:13.111+00:00", "service": "payments", "level": "error", "request_id": "ed6204624040", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:13.111+00:00", "service": "payments", "level": "info", "request_id": "ed6204624040", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 57.3}
+{"time": "2026-12-23T01:50:13.525+00:00", "service": "payments", "level": "error", "request_id": "33e8d7152b38", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:13.525+00:00", "service": "payments", "level": "info", "request_id": "33e8d7152b38", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 49.5}
+{"time": "2026-12-23T01:50:13.694+00:00", "service": "payments", "level": "error", "request_id": "4eb279963cd8", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:13.695+00:00", "service": "payments", "level": "info", "request_id": "4eb279963cd8", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 32.5}
+{"time": "2026-12-23T01:50:14.008+00:00", "service": "payments", "level": "error", "request_id": "bd5fc8dbc5b3", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:14.008+00:00", "service": "payments", "level": "info", "request_id": "bd5fc8dbc5b3", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 64.0}
+{"time": "2026-12-23T01:50:14.028+00:00", "service": "payments", "level": "error", "request_id": "447b38fe6812", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:14.028+00:00", "service": "payments", "level": "info", "request_id": "447b38fe6812", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 31.3}
+{"time": "2026-12-23T01:50:14.063+00:00", "service": "payments", "level": "error", "request_id": "5edc13ea0392", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:14.063+00:00", "service": "payments", "level": "info", "request_id": "5edc13ea0392", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 53.0}
+{"time": "2026-12-23T01:50:14.447+00:00", "service": "payments", "level": "error", "request_id": "2ef6c5aa4a88", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:14.448+00:00", "service": "payments", "level": "info", "request_id": "2ef6c5aa4a88", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 43.1}
+{"time": "2026-12-23T01:50:14.472+00:00", "service": "payments", "level": "error", "request_id": "0a32072d29dd", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:14.473+00:00", "service": "payments", "level": "info", "request_id": "0a32072d29dd", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 37.1}
+{"time": "2026-12-23T01:50:15.158+00:00", "service": "payments", "level": "error", "request_id": "3212379d23b8", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:15.158+00:00", "service": "payments", "level": "info", "request_id": "3212379d23b8", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 50.5}
+{"time": "2026-12-23T01:50:15.193+00:00", "service": "payments", "level": "error", "request_id": "c3fa1753f92a", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:15.193+00:00", "service": "payments", "level": "info", "request_id": "c3fa1753f92a", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 46.5}
+{"time": "2026-12-23T01:50:15.302+00:00", "service": "payments", "level": "error", "request_id": "939e1ea861ee", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:15.303+00:00", "service": "payments", "level": "info", "request_id": "939e1ea861ee", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 29.8}
+{"time": "2026-12-23T01:50:15.491+00:00", "service": "payments", "level": "error", "request_id": "21d6349ecbc5", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:15.491+00:00", "service": "payments", "level": "info", "request_id": "21d6349ecbc5", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 42.8}
+{"time": "2026-12-23T01:50:15.980+00:00", "service": "payments", "level": "error", "request_id": "b791e02d0b46", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:15.980+00:00", "service": "payments", "level": "info", "request_id": "b791e02d0b46", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 34.0}
+{"time": "2026-12-23T01:50:16.102+00:00", "service": "payments", "level": "error", "request_id": "7864346a970f", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:16.102+00:00", "service": "payments", "level": "info", "request_id": "7864346a970f", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 27.5}
+{"time": "2026-12-23T01:50:16.260+00:00", "service": "payments", "level": "error", "request_id": "c6f7afba025f", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:16.260+00:00", "service": "payments", "level": "info", "request_id": "c6f7afba025f", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 32.5}
+{"time": "2026-12-23T01:50:16.440+00:00", "service": "payments", "level": "error", "request_id": "e39bc799f082", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:16.440+00:00", "service": "payments", "level": "info", "request_id": "e39bc799f082", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 52.0}
+{"time": "2026-12-23T01:50:16.479+00:00", "service": "payments", "level": "error", "request_id": "b6c25a46d860", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:16.479+00:00", "service": "payments", "level": "info", "request_id": "b6c25a46d860", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 61.9}
+{"time": "2026-12-23T01:50:17.359+00:00", "service": "payments", "level": "error", "request_id": "00d8f95d3ba5", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:17.359+00:00", "service": "payments", "level": "info", "request_id": "00d8f95d3ba5", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 59.3}
+{"time": "2026-12-23T01:50:17.413+00:00", "service": "payments", "level": "error", "request_id": "95a75a0614eb", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:17.414+00:00", "service": "payments", "level": "info", "request_id": "95a75a0614eb", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 34.1}
+{"time": "2026-12-23T01:50:17.516+00:00", "service": "payments", "level": "error", "request_id": "49402f0c82ce", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:17.516+00:00", "service": "payments", "level": "info", "request_id": "49402f0c82ce", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 64.5}
+{"time": "2026-12-23T01:50:17.639+00:00", "service": "payments", "level": "error", "request_id": "9558b5f08f38", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:17.639+00:00", "service": "payments", "level": "info", "request_id": "9558b5f08f38", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 48.3}
+{"time": "2026-12-23T01:50:17.781+00:00", "service": "payments", "level": "error", "request_id": "c09e6273d178", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:17.782+00:00", "service": "payments", "level": "info", "request_id": "c09e6273d178", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 47.6}
+{"time": "2026-12-23T01:50:17.947+00:00", "service": "payments", "level": "error", "request_id": "26bcda0ee149", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:17.947+00:00", "service": "payments", "level": "info", "request_id": "26bcda0ee149", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 61.6}
+{"time": "2026-12-23T01:50:18.386+00:00", "service": "payments", "level": "error", "request_id": "d3168770b4d4", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:18.386+00:00", "service": "payments", "level": "info", "request_id": "d3168770b4d4", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 60.3}
+{"time": "2026-12-23T01:50:18.659+00:00", "service": "payments", "level": "error", "request_id": "31fccc47fb8b", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:18.659+00:00", "service": "payments", "level": "info", "request_id": "31fccc47fb8b", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 59.5}
+{"time": "2026-12-23T01:50:18.672+00:00", "service": "payments", "level": "error", "request_id": "21522783f2cd", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:18.672+00:00", "service": "payments", "level": "info", "request_id": "21522783f2cd", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 47.0}
+{"time": "2026-12-23T01:50:19.056+00:00", "service": "payments", "level": "error", "request_id": "6aa2cc30c837", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:19.056+00:00", "service": "payments", "level": "info", "request_id": "6aa2cc30c837", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 31.4}
+{"time": "2026-12-23T01:50:19.131+00:00", "service": "payments", "level": "error", "request_id": "22c02d7ddd08", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:19.131+00:00", "service": "payments", "level": "info", "request_id": "22c02d7ddd08", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 48.1}
+{"time": "2026-12-23T01:50:19.985+00:00", "service": "payments", "level": "error", "request_id": "5461d187356b", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:19.986+00:00", "service": "payments", "level": "info", "request_id": "5461d187356b", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 34.5}
+{"time": "2026-12-23T01:50:20.149+00:00", "service": "payments", "level": "error", "request_id": "149b464ef5c8", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:20.149+00:00", "service": "payments", "level": "info", "request_id": "149b464ef5c8", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 28.5}
+{"time": "2026-12-23T01:50:20.580+00:00", "service": "payments", "level": "error", "request_id": "88cc9cb5428d", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:20.580+00:00", "service": "payments", "level": "info", "request_id": "88cc9cb5428d", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 35.5}
+{"time": "2026-12-23T01:50:21.347+00:00", "service": "payments", "level": "error", "request_id": "97fcfad7144d", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:21.347+00:00", "service": "payments", "level": "info", "request_id": "97fcfad7144d", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 59.3}
+{"time": "2026-12-23T01:50:21.451+00:00", "service": "payments", "level": "error", "request_id": "0d8a7820264c", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:21.451+00:00", "service": "payments", "level": "info", "request_id": "0d8a7820264c", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 31.0}
+{"time": "2026-12-23T01:50:21.595+00:00", "service": "payments", "level": "error", "request_id": "13a3e2c92323", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:21.596+00:00", "service": "payments", "level": "info", "request_id": "13a3e2c92323", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 42.9}
+{"time": "2026-12-23T01:50:21.768+00:00", "service": "payments", "level": "error", "request_id": "edcba9d336ae", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:21.768+00:00", "service": "payments", "level": "info", "request_id": "edcba9d336ae", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 40.3}
+{"time": "2026-12-23T01:50:21.789+00:00", "service": "payments", "level": "error", "request_id": "9642b779a150", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:21.789+00:00", "service": "payments", "level": "info", "request_id": "9642b779a150", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 52.7}
+{"time": "2026-12-23T01:50:21.851+00:00", "service": "payments", "level": "error", "request_id": "00896652c3b5", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:21.851+00:00", "service": "payments", "level": "info", "request_id": "00896652c3b5", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 58.4}
+{"time": "2026-12-23T01:50:22.036+00:00", "service": "payments", "level": "error", "request_id": "faff778424d2", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:22.036+00:00", "service": "payments", "level": "info", "request_id": "faff778424d2", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 58.4}
+{"time": "2026-12-23T01:50:22.079+00:00", "service": "payments", "level": "error", "request_id": "def665af1d4b", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:22.080+00:00", "service": "payments", "level": "info", "request_id": "def665af1d4b", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 36.3}
+{"time": "2026-12-23T01:50:22.087+00:00", "service": "payments", "level": "error", "request_id": "cd8ebe8cd87e", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:22.087+00:00", "service": "payments", "level": "info", "request_id": "cd8ebe8cd87e", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 33.6}
+{"time": "2026-12-23T01:50:22.243+00:00", "service": "payments", "level": "error", "request_id": "01322e9077f1", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:22.243+00:00", "service": "payments", "level": "info", "request_id": "01322e9077f1", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 37.4}
+{"time": "2026-12-23T01:50:22.343+00:00", "service": "payments", "level": "error", "request_id": "c946920f4c38", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:22.344+00:00", "service": "payments", "level": "info", "request_id": "c946920f4c38", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 52.7}
+{"time": "2026-12-23T01:50:22.622+00:00", "service": "payments", "level": "error", "request_id": "d8509a934b41", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:22.623+00:00", "service": "payments", "level": "info", "request_id": "d8509a934b41", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 53.9}
+{"time": "2026-12-23T01:50:22.722+00:00", "service": "payments", "level": "error", "request_id": "ad680dc77560", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:22.722+00:00", "service": "payments", "level": "info", "request_id": "ad680dc77560", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 49.0}
+{"time": "2026-12-23T01:50:23.968+00:00", "service": "payments", "level": "error", "request_id": "0cae38363378", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:23.968+00:00", "service": "payments", "level": "info", "request_id": "0cae38363378", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 54.9}
+{"time": "2026-12-23T01:50:23.972+00:00", "service": "payments", "level": "error", "request_id": "81c3820df0cc", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:23.972+00:00", "service": "payments", "level": "info", "request_id": "81c3820df0cc", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 53.8}
+{"time": "2026-12-23T01:50:24.438+00:00", "service": "payments", "level": "error", "request_id": "fdc41fd97774", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:24.438+00:00", "service": "payments", "level": "info", "request_id": "fdc41fd97774", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 62.4}
+{"time": "2026-12-23T01:50:24.603+00:00", "service": "payments", "level": "error", "request_id": "363e684d6223", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:24.603+00:00", "service": "payments", "level": "info", "request_id": "363e684d6223", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 38.0}
+{"time": "2026-12-23T01:50:24.672+00:00", "service": "payments", "level": "error", "request_id": "a3464b7e0ffa", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:24.672+00:00", "service": "payments", "level": "info", "request_id": "a3464b7e0ffa", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 37.7}
+{"time": "2026-12-23T01:50:25.142+00:00", "service": "payments", "level": "error", "request_id": "f6f1d4348be8", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:25.142+00:00", "service": "payments", "level": "info", "request_id": "f6f1d4348be8", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 28.4}
+{"time": "2026-12-23T01:50:25.163+00:00", "service": "payments", "level": "error", "request_id": "fe7b676c4159", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:25.163+00:00", "service": "payments", "level": "info", "request_id": "fe7b676c4159", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 32.4}
+{"time": "2026-12-23T01:50:25.308+00:00", "service": "payments", "level": "error", "request_id": "64599a65b8a0", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:25.308+00:00", "service": "payments", "level": "info", "request_id": "64599a65b8a0", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 62.4}
+{"time": "2026-12-23T01:50:25.597+00:00", "service": "payments", "level": "error", "request_id": "9eefa1900eb5", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:25.597+00:00", "service": "payments", "level": "info", "request_id": "9eefa1900eb5", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 47.0}
+{"time": "2026-12-23T01:50:25.739+00:00", "service": "payments", "level": "error", "request_id": "ff9b92456f8a", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:25.739+00:00", "service": "payments", "level": "info", "request_id": "ff9b92456f8a", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 52.1}
+{"time": "2026-12-23T01:50:26.455+00:00", "service": "payments", "level": "error", "request_id": "a74348fee836", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:26.455+00:00", "service": "payments", "level": "info", "request_id": "a74348fee836", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 60.0}
+{"time": "2026-12-23T01:50:26.602+00:00", "service": "payments", "level": "error", "request_id": "bed0fa764d33", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:26.602+00:00", "service": "payments", "level": "error", "request_id": "ad766fd56ab7", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:26.602+00:00", "service": "payments", "level": "info", "request_id": "bed0fa764d33", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 31.4}
+{"time": "2026-12-23T01:50:26.603+00:00", "service": "payments", "level": "info", "request_id": "ad766fd56ab7", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 49.3}
+{"time": "2026-12-23T01:50:27.253+00:00", "service": "payments", "level": "error", "request_id": "ba3c0b3de74d", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:27.253+00:00", "service": "payments", "level": "info", "request_id": "ba3c0b3de74d", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 55.8}
+{"time": "2026-12-23T01:50:28.203+00:00", "service": "payments", "level": "error", "request_id": "8c7d54184ae4", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:28.203+00:00", "service": "payments", "level": "info", "request_id": "8c7d54184ae4", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 39.9}
+{"time": "2026-12-23T01:50:28.262+00:00", "service": "payments", "level": "error", "request_id": "cecf3dd66d63", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:28.262+00:00", "service": "payments", "level": "info", "request_id": "cecf3dd66d63", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 44.2}
+{"time": "2026-12-23T01:50:28.283+00:00", "service": "payments", "level": "error", "request_id": "67d65cb0390c", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:28.283+00:00", "service": "payments", "level": "info", "request_id": "67d65cb0390c", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 53.7}
+{"time": "2026-12-23T01:50:28.545+00:00", "service": "payments", "level": "error", "request_id": "ed177954634f", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:28.546+00:00", "service": "payments", "level": "info", "request_id": "ed177954634f", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 34.2}
+{"time": "2026-12-23T01:50:28.546+00:00", "service": "payments", "level": "info", "request_id": "0a4a3b50cdeb", "message": "card declined", "cardnet_ms": 34}
+{"time": "2026-12-23T01:50:28.546+00:00", "service": "payments", "level": "info", "request_id": "0a4a3b50cdeb", "message": "request finished", "method": "POST", "path": "/charge", "status": 402, "duration_ms": 35.6}
+{"time": "2026-12-23T01:50:28.606+00:00", "service": "payments", "level": "error", "request_id": "e93cee273964", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:28.607+00:00", "service": "payments", "level": "info", "request_id": "e93cee273964", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 45.4}
+{"time": "2026-12-23T01:50:28.670+00:00", "service": "payments", "level": "error", "request_id": "59ded12375f9", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:28.670+00:00", "service": "payments", "level": "info", "request_id": "59ded12375f9", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 63.0}
+{"time": "2026-12-23T01:50:28.682+00:00", "service": "payments", "level": "error", "request_id": "d82d908b9994", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:28.682+00:00", "service": "payments", "level": "info", "request_id": "d82d908b9994", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 55.6}
+{"time": "2026-12-23T01:50:29.086+00:00", "service": "payments", "level": "error", "request_id": "41c4b75cf758", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:29.086+00:00", "service": "payments", "level": "info", "request_id": "41c4b75cf758", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 25.6}
+{"time": "2026-12-23T01:50:29.221+00:00", "service": "payments", "level": "error", "request_id": "46bb43b04b98", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:29.222+00:00", "service": "payments", "level": "info", "request_id": "46bb43b04b98", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 38.3}
+{"time": "2026-12-23T01:50:29.362+00:00", "service": "payments", "level": "error", "request_id": "cdc89bcf3faf", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:29.362+00:00", "service": "payments", "level": "info", "request_id": "cdc89bcf3faf", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 61.8}
+{"time": "2026-12-23T01:50:29.452+00:00", "service": "payments", "level": "error", "request_id": "893666e9f502", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:29.453+00:00", "service": "payments", "level": "info", "request_id": "893666e9f502", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 42.4}
+{"time": "2026-12-23T01:50:29.562+00:00", "service": "payments", "level": "error", "request_id": "e32e63ea20a6", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:29.562+00:00", "service": "payments", "level": "info", "request_id": "e32e63ea20a6", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 35.5}
+{"time": "2026-12-23T01:50:29.626+00:00", "service": "payments", "level": "error", "request_id": "cf37da7f5507", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:29.626+00:00", "service": "payments", "level": "info", "request_id": "cf37da7f5507", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 29.5}
+{"time": "2026-12-23T01:50:29.662+00:00", "service": "payments", "level": "error", "request_id": "45d4687b5150", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:29.662+00:00", "service": "payments", "level": "info", "request_id": "45d4687b5150", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 45.5}
+{"time": "2026-12-23T01:50:29.895+00:00", "service": "payments", "level": "error", "request_id": "24c1214dfa9c", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:29.895+00:00", "service": "payments", "level": "info", "request_id": "24c1214dfa9c", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 36.5}
+{"time": "2026-12-23T01:50:29.915+00:00", "service": "payments", "level": "error", "request_id": "6133f4c0ef0b", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:29.915+00:00", "service": "payments", "level": "info", "request_id": "6133f4c0ef0b", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 46.1}
+{"time": "2026-12-23T01:50:30.063+00:00", "service": "payments", "level": "error", "request_id": "d4cf65da6af5", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:30.063+00:00", "service": "payments", "level": "info", "request_id": "d4cf65da6af5", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 31.8}
+{"time": "2026-12-23T01:50:30.175+00:00", "service": "payments", "level": "error", "request_id": "24aec1818897", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:30.175+00:00", "service": "payments", "level": "info", "request_id": "24aec1818897", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 26.4}
+{"time": "2026-12-23T01:50:30.330+00:00", "service": "payments", "level": "error", "request_id": "b4a93453ff18", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:30.330+00:00", "service": "payments", "level": "info", "request_id": "b4a93453ff18", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 49.1}
+{"time": "2026-12-23T01:50:31.391+00:00", "service": "payments", "level": "error", "request_id": "a3f507898633", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:31.391+00:00", "service": "payments", "level": "info", "request_id": "a3f507898633", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 33.4}
+{"time": "2026-12-23T01:50:31.680+00:00", "service": "payments", "level": "error", "request_id": "d49343e0c204", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:31.681+00:00", "service": "payments", "level": "info", "request_id": "d49343e0c204", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 52.8}
+{"time": "2026-12-23T01:50:32.058+00:00", "service": "payments", "level": "error", "request_id": "7862df386204", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:32.058+00:00", "service": "payments", "level": "info", "request_id": "7862df386204", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 57.3}
+{"time": "2026-12-23T01:50:32.098+00:00", "service": "payments", "level": "error", "request_id": "0cca4adba9af", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:32.098+00:00", "service": "payments", "level": "info", "request_id": "0cca4adba9af", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 45.1}
+{"time": "2026-12-23T01:50:32.203+00:00", "service": "payments", "level": "error", "request_id": "958e67077aa7", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:32.203+00:00", "service": "payments", "level": "info", "request_id": "958e67077aa7", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 47.0}
+{"time": "2026-12-23T01:50:32.323+00:00", "service": "payments", "level": "error", "request_id": "a02d0b56b496", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:32.323+00:00", "service": "payments", "level": "info", "request_id": "a02d0b56b496", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 38.2}
+{"time": "2026-12-23T01:50:32.451+00:00", "service": "payments", "level": "error", "request_id": "4f83fe9084c8", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:32.451+00:00", "service": "payments", "level": "info", "request_id": "4f83fe9084c8", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 62.3}
+{"time": "2026-12-23T01:50:32.918+00:00", "service": "payments", "level": "error", "request_id": "cd5796a34cf4", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:32.918+00:00", "service": "payments", "level": "info", "request_id": "cd5796a34cf4", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 28.9}
+{"time": "2026-12-23T01:50:33.800+00:00", "service": "payments", "level": "error", "request_id": "5559a727ea0b", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:33.800+00:00", "service": "payments", "level": "info", "request_id": "5559a727ea0b", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 47.9}
+{"time": "2026-12-23T01:50:33.809+00:00", "service": "payments", "level": "error", "request_id": "737db471cdd4", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:33.810+00:00", "service": "payments", "level": "info", "request_id": "737db471cdd4", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 39.0}
+{"time": "2026-12-23T01:50:33.883+00:00", "service": "payments", "level": "error", "request_id": "e29ec0d06f29", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:33.883+00:00", "service": "payments", "level": "info", "request_id": "e29ec0d06f29", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 38.4}
+{"time": "2026-12-23T01:50:33.971+00:00", "service": "payments", "level": "error", "request_id": "9616fd6a8da7", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:33.971+00:00", "service": "payments", "level": "info", "request_id": "9616fd6a8da7", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 34.6}
+{"time": "2026-12-23T01:50:34.290+00:00", "service": "payments", "level": "error", "request_id": "2ed017442247", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:34.290+00:00", "service": "payments", "level": "info", "request_id": "2ed017442247", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 47.8}
+{"time": "2026-12-23T01:50:35.144+00:00", "service": "payments", "level": "error", "request_id": "8637e17f1916", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:35.145+00:00", "service": "payments", "level": "info", "request_id": "8637e17f1916", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 52.7}
+{"time": "2026-12-23T01:50:35.243+00:00", "service": "payments", "level": "error", "request_id": "8f6724771528", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:35.243+00:00", "service": "payments", "level": "info", "request_id": "8f6724771528", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 45.1}
+{"time": "2026-12-23T01:50:35.266+00:00", "service": "payments", "level": "error", "request_id": "698db2354b3c", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:35.266+00:00", "service": "payments", "level": "info", "request_id": "698db2354b3c", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 37.0}
+{"time": "2026-12-23T01:50:35.660+00:00", "service": "payments", "level": "error", "request_id": "a7dea5997eea", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:35.660+00:00", "service": "payments", "level": "info", "request_id": "a7dea5997eea", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 26.9}
+{"time": "2026-12-23T01:50:36.064+00:00", "service": "payments", "level": "error", "request_id": "6460927e021a", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:36.064+00:00", "service": "payments", "level": "info", "request_id": "6460927e021a", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 62.3}
+{"time": "2026-12-23T01:50:36.215+00:00", "service": "payments", "level": "error", "request_id": "6f07e443a2bc", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:36.215+00:00", "service": "payments", "level": "info", "request_id": "6f07e443a2bc", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 28.8}
+{"time": "2026-12-23T01:50:36.367+00:00", "service": "payments", "level": "error", "request_id": "85d4a35d5e0d", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:36.367+00:00", "service": "payments", "level": "info", "request_id": "85d4a35d5e0d", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 43.2}
+{"time": "2026-12-23T01:50:36.600+00:00", "service": "payments", "level": "error", "request_id": "713482e8d9f1", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:36.600+00:00", "service": "payments", "level": "info", "request_id": "713482e8d9f1", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 54.1}
+{"time": "2026-12-23T01:50:36.623+00:00", "service": "payments", "level": "error", "request_id": "d8691d867277", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:36.623+00:00", "service": "payments", "level": "info", "request_id": "d8691d867277", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 58.0}
+{"time": "2026-12-23T01:50:37.135+00:00", "service": "payments", "level": "error", "request_id": "bffcea6837ba", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:37.135+00:00", "service": "payments", "level": "info", "request_id": "bffcea6837ba", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 64.2}
+{"time": "2026-12-23T01:50:37.455+00:00", "service": "payments", "level": "error", "request_id": "78403083821b", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:37.455+00:00", "service": "payments", "level": "info", "request_id": "78403083821b", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 65.5}
+{"time": "2026-12-23T01:50:37.553+00:00", "service": "payments", "level": "error", "request_id": "83d5dc624c0d", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:37.553+00:00", "service": "payments", "level": "info", "request_id": "83d5dc624c0d", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 58.1}
+{"time": "2026-12-23T01:50:38.507+00:00", "service": "payments", "level": "error", "request_id": "99c3f22da00f", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:38.507+00:00", "service": "payments", "level": "info", "request_id": "99c3f22da00f", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 53.9}
+{"time": "2026-12-23T01:50:38.806+00:00", "service": "payments", "level": "error", "request_id": "7366d2efcbcd", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:38.807+00:00", "service": "payments", "level": "info", "request_id": "7366d2efcbcd", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 53.9}
+{"time": "2026-12-23T01:50:39.390+00:00", "service": "payments", "level": "error", "request_id": "2aee7220e451", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:39.390+00:00", "service": "payments", "level": "info", "request_id": "2aee7220e451", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 46.9}
+{"time": "2026-12-23T01:50:39.769+00:00", "service": "payments", "level": "error", "request_id": "72d19b6df1ba", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:39.769+00:00", "service": "payments", "level": "info", "request_id": "72d19b6df1ba", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 29.1}
+{"time": "2026-12-23T01:50:39.779+00:00", "service": "payments", "level": "error", "request_id": "d346ca4c72ca", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:39.780+00:00", "service": "payments", "level": "info", "request_id": "d346ca4c72ca", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 25.0}
+{"time": "2026-12-23T01:50:39.881+00:00", "service": "payments", "level": "error", "request_id": "0c93a4739614", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:39.881+00:00", "service": "payments", "level": "info", "request_id": "0c93a4739614", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 46.7}
+{"time": "2026-12-23T01:50:40.063+00:00", "service": "payments", "level": "error", "request_id": "1311ed47d001", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:40.063+00:00", "service": "payments", "level": "info", "request_id": "1311ed47d001", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 49.6}
+{"time": "2026-12-23T01:50:40.130+00:00", "service": "payments", "level": "error", "request_id": "d92bba44d60e", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:40.130+00:00", "service": "payments", "level": "info", "request_id": "d92bba44d60e", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 52.9}
+{"time": "2026-12-23T01:50:40.218+00:00", "service": "payments", "level": "error", "request_id": "b4478a1ef301", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:40.218+00:00", "service": "payments", "level": "info", "request_id": "b4478a1ef301", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 25.5}
+{"time": "2026-12-23T01:50:40.558+00:00", "service": "payments", "level": "error", "request_id": "889d717b5400", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:40.558+00:00", "service": "payments", "level": "info", "request_id": "889d717b5400", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 54.1}
+{"time": "2026-12-23T01:50:40.623+00:00", "service": "payments", "level": "error", "request_id": "b5324dfa23b1", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:40.623+00:00", "service": "payments", "level": "info", "request_id": "b5324dfa23b1", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 29.7}
+{"time": "2026-12-23T01:50:41.169+00:00", "service": "payments", "level": "error", "request_id": "3e1b80939df2", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:41.169+00:00", "service": "payments", "level": "info", "request_id": "3e1b80939df2", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 36.8}
+{"time": "2026-12-23T01:50:41.541+00:00", "service": "payments", "level": "error", "request_id": "33e3eb14869f", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:41.541+00:00", "service": "payments", "level": "info", "request_id": "33e3eb14869f", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 34.9}
+{"time": "2026-12-23T01:50:41.617+00:00", "service": "payments", "level": "error", "request_id": "33ed87d95902", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:41.617+00:00", "service": "payments", "level": "info", "request_id": "33ed87d95902", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 44.9}
+{"time": "2026-12-23T01:50:41.741+00:00", "service": "payments", "level": "error", "request_id": "1c4d586c00a6", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:41.742+00:00", "service": "payments", "level": "info", "request_id": "1c4d586c00a6", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 53.4}
+{"time": "2026-12-23T01:50:41.822+00:00", "service": "payments", "level": "error", "request_id": "2f9c90105c03", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:41.822+00:00", "service": "payments", "level": "info", "request_id": "2f9c90105c03", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 50.8}
+{"time": "2026-12-23T01:50:41.936+00:00", "service": "payments", "level": "error", "request_id": "db24b119e742", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:41.936+00:00", "service": "payments", "level": "info", "request_id": "db24b119e742", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 43.9}
+{"time": "2026-12-23T01:50:41.985+00:00", "service": "payments", "level": "error", "request_id": "1ce6b83d266e", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:41.985+00:00", "service": "payments", "level": "info", "request_id": "1ce6b83d266e", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 35.3}
+{"time": "2026-12-23T01:50:42.063+00:00", "service": "payments", "level": "error", "request_id": "29224cf06dfd", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:42.063+00:00", "service": "payments", "level": "info", "request_id": "29224cf06dfd", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 34.1}
+{"time": "2026-12-23T01:50:43.612+00:00", "service": "payments", "level": "error", "request_id": "01e4747d9c69", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:43.612+00:00", "service": "payments", "level": "info", "request_id": "01e4747d9c69", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 48.4}
+{"time": "2026-12-23T01:50:44.244+00:00", "service": "payments", "level": "error", "request_id": "a625b01cabae", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:44.245+00:00", "service": "payments", "level": "info", "request_id": "a625b01cabae", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 36.4}
+{"time": "2026-12-23T01:50:44.866+00:00", "service": "payments", "level": "error", "request_id": "5fdf4da911f9", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:44.867+00:00", "service": "payments", "level": "info", "request_id": "5fdf4da911f9", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 47.2}
+{"time": "2026-12-23T01:50:45.028+00:00", "service": "payments", "level": "info", "request_id": "7cdd0b30751a", "message": "card declined", "cardnet_ms": 54}
+{"time": "2026-12-23T01:50:45.028+00:00", "service": "payments", "level": "info", "request_id": "7cdd0b30751a", "message": "request finished", "method": "POST", "path": "/charge", "status": 402, "duration_ms": 54.8}
+{"time": "2026-12-23T01:50:45.187+00:00", "service": "payments", "level": "error", "request_id": "527b5d1f1ee6", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:45.187+00:00", "service": "payments", "level": "info", "request_id": "527b5d1f1ee6", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 29.8}
+{"time": "2026-12-23T01:50:45.795+00:00", "service": "payments", "level": "error", "request_id": "7d16feb5367c", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:45.795+00:00", "service": "payments", "level": "info", "request_id": "7d16feb5367c", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 41.2}
+{"time": "2026-12-23T01:50:45.881+00:00", "service": "payments", "level": "info", "request_id": "052379cda568", "message": "card declined", "cardnet_ms": 64}
+{"time": "2026-12-23T01:50:45.881+00:00", "service": "payments", "level": "info", "request_id": "052379cda568", "message": "request finished", "method": "POST", "path": "/charge", "status": 402, "duration_ms": 64.8}
+{"time": "2026-12-23T01:50:46.050+00:00", "service": "payments", "level": "error", "request_id": "80f879d343e8", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:46.050+00:00", "service": "payments", "level": "info", "request_id": "80f879d343e8", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 60.6}
+{"time": "2026-12-23T01:50:46.199+00:00", "service": "payments", "level": "error", "request_id": "abefdbd1e8de", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:46.199+00:00", "service": "payments", "level": "info", "request_id": "abefdbd1e8de", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 56.2}
+{"time": "2026-12-23T01:50:46.422+00:00", "service": "payments", "level": "error", "request_id": "348cb0bfae5e", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:46.422+00:00", "service": "payments", "level": "info", "request_id": "348cb0bfae5e", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 45.5}
+{"time": "2026-12-23T01:50:46.684+00:00", "service": "payments", "level": "error", "request_id": "c32459a4e0a9", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:46.684+00:00", "service": "payments", "level": "info", "request_id": "c32459a4e0a9", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 29.4}
+{"time": "2026-12-23T01:50:46.782+00:00", "service": "payments", "level": "error", "request_id": "ee7c35e240d0", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:46.782+00:00", "service": "payments", "level": "info", "request_id": "ee7c35e240d0", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 41.0}
+{"time": "2026-12-23T01:50:46.864+00:00", "service": "payments", "level": "error", "request_id": "9c4bd61a1644", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:46.864+00:00", "service": "payments", "level": "info", "request_id": "9c4bd61a1644", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 49.2}
+{"time": "2026-12-23T01:50:46.926+00:00", "service": "payments", "level": "error", "request_id": "d842018c0d1e", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:46.927+00:00", "service": "payments", "level": "info", "request_id": "d842018c0d1e", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 53.6}
+{"time": "2026-12-23T01:50:47.497+00:00", "service": "payments", "level": "error", "request_id": "72b77cbca20b", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:47.498+00:00", "service": "payments", "level": "info", "request_id": "72b77cbca20b", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 41.0}
+{"time": "2026-12-23T01:50:47.939+00:00", "service": "payments", "level": "error", "request_id": "ef6521cbafd3", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:47.939+00:00", "service": "payments", "level": "info", "request_id": "ef6521cbafd3", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 33.7}
+{"time": "2026-12-23T01:50:48.165+00:00", "service": "payments", "level": "error", "request_id": "cd400142812b", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:48.165+00:00", "service": "payments", "level": "info", "request_id": "cd400142812b", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 43.5}
+{"time": "2026-12-23T01:50:48.252+00:00", "service": "payments", "level": "error", "request_id": "149ff90e7bb2", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:48.252+00:00", "service": "payments", "level": "info", "request_id": "149ff90e7bb2", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 30.1}
+{"time": "2026-12-23T01:50:48.264+00:00", "service": "payments", "level": "error", "request_id": "c252a1c1e190", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:48.264+00:00", "service": "payments", "level": "info", "request_id": "c252a1c1e190", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 48.0}
+{"time": "2026-12-23T01:50:48.478+00:00", "service": "payments", "level": "info", "request_id": "03a3b1e75a17", "message": "card declined", "cardnet_ms": 56}
+{"time": "2026-12-23T01:50:48.478+00:00", "service": "payments", "level": "info", "request_id": "03a3b1e75a17", "message": "request finished", "method": "POST", "path": "/charge", "status": 402, "duration_ms": 56.6}
+{"time": "2026-12-23T01:50:48.521+00:00", "service": "payments", "level": "error", "request_id": "e2855af57b51", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:48.521+00:00", "service": "payments", "level": "info", "request_id": "e2855af57b51", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 54.6}
+{"time": "2026-12-23T01:50:48.601+00:00", "service": "payments", "level": "error", "request_id": "e34a8951c6f9", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:48.601+00:00", "service": "payments", "level": "info", "request_id": "e34a8951c6f9", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 50.3}
+{"time": "2026-12-23T01:50:48.805+00:00", "service": "payments", "level": "error", "request_id": "fc4229338916", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:48.805+00:00", "service": "payments", "level": "info", "request_id": "fc4229338916", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 25.0}
+{"time": "2026-12-23T01:50:48.904+00:00", "service": "payments", "level": "error", "request_id": "2d0550bce952", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:48.904+00:00", "service": "payments", "level": "info", "request_id": "2d0550bce952", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 29.7}
+{"time": "2026-12-23T01:50:49.067+00:00", "service": "payments", "level": "error", "request_id": "2dae991993e6", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:49.067+00:00", "service": "payments", "level": "info", "request_id": "2dae991993e6", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 46.8}
+{"time": "2026-12-23T01:50:49.090+00:00", "service": "payments", "level": "error", "request_id": "dedc092ae65f", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:49.090+00:00", "service": "payments", "level": "info", "request_id": "dedc092ae65f", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 33.7}
+{"time": "2026-12-23T01:50:49.334+00:00", "service": "payments", "level": "error", "request_id": "73f89a91c557", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:49.334+00:00", "service": "payments", "level": "info", "request_id": "73f89a91c557", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 47.7}
+{"time": "2026-12-23T01:50:49.452+00:00", "service": "payments", "level": "error", "request_id": "d97d49e41813", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:49.452+00:00", "service": "payments", "level": "info", "request_id": "d97d49e41813", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 52.0}
+{"time": "2026-12-23T01:50:50.616+00:00", "service": "payments", "level": "error", "request_id": "cc3129cd0fd7", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:50.616+00:00", "service": "payments", "level": "info", "request_id": "cc3129cd0fd7", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 49.1}
+{"time": "2026-12-23T01:50:51.177+00:00", "service": "payments", "level": "error", "request_id": "825c3d89fd55", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:51.177+00:00", "service": "payments", "level": "info", "request_id": "825c3d89fd55", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 54.6}
+{"time": "2026-12-23T01:50:51.283+00:00", "service": "payments", "level": "error", "request_id": "c0a0a79c18dd", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:51.283+00:00", "service": "payments", "level": "info", "request_id": "c0a0a79c18dd", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 42.9}
+{"time": "2026-12-23T01:50:51.540+00:00", "service": "payments", "level": "error", "request_id": "9a357c885381", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:51.540+00:00", "service": "payments", "level": "info", "request_id": "9a357c885381", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 39.3}
+{"time": "2026-12-23T01:50:51.912+00:00", "service": "payments", "level": "error", "request_id": "c5cbb1ea1286", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:51.912+00:00", "service": "payments", "level": "info", "request_id": "c5cbb1ea1286", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 32.7}
+{"time": "2026-12-23T01:50:52.277+00:00", "service": "payments", "level": "error", "request_id": "2dec1833694c", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:52.278+00:00", "service": "payments", "level": "info", "request_id": "2dec1833694c", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 41.1}
+{"time": "2026-12-23T01:50:52.812+00:00", "service": "payments", "level": "info", "request_id": "9625afac5568", "message": "card declined", "cardnet_ms": 49}
+{"time": "2026-12-23T01:50:52.812+00:00", "service": "payments", "level": "info", "request_id": "9625afac5568", "message": "request finished", "method": "POST", "path": "/charge", "status": 402, "duration_ms": 50.3}
+{"time": "2026-12-23T01:50:52.974+00:00", "service": "payments", "level": "error", "request_id": "a61587ddfbe6", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:52.974+00:00", "service": "payments", "level": "info", "request_id": "a61587ddfbe6", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 51.6}
+{"time": "2026-12-23T01:50:53.607+00:00", "service": "payments", "level": "error", "request_id": "96b852cd34e5", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:53.607+00:00", "service": "payments", "level": "info", "request_id": "96b852cd34e5", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 61.5}
+{"time": "2026-12-23T01:50:53.907+00:00", "service": "payments", "level": "error", "request_id": "ed01a9ee9663", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:53.907+00:00", "service": "payments", "level": "info", "request_id": "ed01a9ee9663", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 60.1}
+{"time": "2026-12-23T01:50:54.066+00:00", "service": "payments", "level": "error", "request_id": "9bc1e890e635", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:54.066+00:00", "service": "payments", "level": "info", "request_id": "9bc1e890e635", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 45.3}
+{"time": "2026-12-23T01:50:54.342+00:00", "service": "payments", "level": "error", "request_id": "452c79bb031a", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:54.342+00:00", "service": "payments", "level": "info", "request_id": "452c79bb031a", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 33.1}
+{"time": "2026-12-23T01:50:54.638+00:00", "service": "payments", "level": "error", "request_id": "09c8b6c601c5", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:54.638+00:00", "service": "payments", "level": "info", "request_id": "09c8b6c601c5", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 64.0}
+{"time": "2026-12-23T01:50:54.725+00:00", "service": "payments", "level": "error", "request_id": "492836402683", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:54.726+00:00", "service": "payments", "level": "info", "request_id": "492836402683", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 45.0}
+{"time": "2026-12-23T01:50:54.851+00:00", "service": "payments", "level": "error", "request_id": "079bf160d1a5", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:54.851+00:00", "service": "payments", "level": "info", "request_id": "079bf160d1a5", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 62.2}
+{"time": "2026-12-23T01:50:55.099+00:00", "service": "payments", "level": "error", "request_id": "580bf0c893e8", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:55.099+00:00", "service": "payments", "level": "info", "request_id": "580bf0c893e8", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 44.6}
+{"time": "2026-12-23T01:50:55.892+00:00", "service": "payments", "level": "error", "request_id": "721c67d53405", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:55.892+00:00", "service": "payments", "level": "info", "request_id": "721c67d53405", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 53.3}
+{"time": "2026-12-23T01:50:56.175+00:00", "service": "payments", "level": "error", "request_id": "76f1a8d19db9", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:56.175+00:00", "service": "payments", "level": "info", "request_id": "76f1a8d19db9", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 45.3}
+{"time": "2026-12-23T01:50:56.182+00:00", "service": "payments", "level": "error", "request_id": "8ac7e714d494", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:56.182+00:00", "service": "payments", "level": "info", "request_id": "8ac7e714d494", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 59.0}
+{"time": "2026-12-23T01:50:56.204+00:00", "service": "payments", "level": "error", "request_id": "1d1c1cbe1411", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:56.204+00:00", "service": "payments", "level": "info", "request_id": "1d1c1cbe1411", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 53.1}
+{"time": "2026-12-23T01:50:56.204+00:00", "service": "payments", "level": "error", "request_id": "9ddf4a4f3f9c", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:56.205+00:00", "service": "payments", "level": "info", "request_id": "9ddf4a4f3f9c", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 32.6}
+{"time": "2026-12-23T01:50:56.893+00:00", "service": "payments", "level": "error", "request_id": "4a9edb872062", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:56.894+00:00", "service": "payments", "level": "info", "request_id": "4a9edb872062", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 64.3}
+{"time": "2026-12-23T01:50:56.958+00:00", "service": "payments", "level": "error", "request_id": "0d7697a89d3c", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:56.958+00:00", "service": "payments", "level": "info", "request_id": "0d7697a89d3c", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 48.8}
+{"time": "2026-12-23T01:50:56.996+00:00", "service": "payments", "level": "error", "request_id": "ec1b44975cf2", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:56.996+00:00", "service": "payments", "level": "info", "request_id": "ec1b44975cf2", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 50.3}
+{"time": "2026-12-23T01:50:57.053+00:00", "service": "payments", "level": "error", "request_id": "c6f1826aa9b7", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:57.053+00:00", "service": "payments", "level": "info", "request_id": "c6f1826aa9b7", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 29.4}
+{"time": "2026-12-23T01:50:57.085+00:00", "service": "payments", "level": "error", "request_id": "89d0ab692e8c", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:57.085+00:00", "service": "payments", "level": "info", "request_id": "89d0ab692e8c", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 60.7}
+{"time": "2026-12-23T01:50:57.111+00:00", "service": "payments", "level": "error", "request_id": "b566501a120a", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:57.111+00:00", "service": "payments", "level": "info", "request_id": "b566501a120a", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 36.3}
+{"time": "2026-12-23T01:50:57.197+00:00", "service": "payments", "level": "error", "request_id": "c357301c83dc", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:57.197+00:00", "service": "payments", "level": "info", "request_id": "c357301c83dc", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 35.8}
+{"time": "2026-12-23T01:50:57.335+00:00", "service": "payments", "level": "error", "request_id": "a23b2b78384b", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:57.335+00:00", "service": "payments", "level": "info", "request_id": "a23b2b78384b", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 45.5}
+{"time": "2026-12-23T01:50:57.348+00:00", "service": "payments", "level": "error", "request_id": "51f6cb274a92", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:57.348+00:00", "service": "payments", "level": "info", "request_id": "51f6cb274a92", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 46.4}
+{"time": "2026-12-23T01:50:57.535+00:00", "service": "payments", "level": "error", "request_id": "5e5cfde973e4", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:57.535+00:00", "service": "payments", "level": "info", "request_id": "5e5cfde973e4", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 61.5}
+{"time": "2026-12-23T01:50:57.967+00:00", "service": "payments", "level": "error", "request_id": "6104c3cdd7bd", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:57.967+00:00", "service": "payments", "level": "info", "request_id": "6104c3cdd7bd", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 45.7}
+{"time": "2026-12-23T01:50:57.977+00:00", "service": "payments", "level": "error", "request_id": "2153c73a3d08", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:57.978+00:00", "service": "payments", "level": "info", "request_id": "2153c73a3d08", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 51.1}
+{"time": "2026-12-23T01:50:58.517+00:00", "service": "payments", "level": "error", "request_id": "03262ccfc84e", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:58.517+00:00", "service": "payments", "level": "info", "request_id": "03262ccfc84e", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 60.9}
+{"time": "2026-12-23T01:50:59.307+00:00", "service": "payments", "level": "error", "request_id": "e61c77123837", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:59.308+00:00", "service": "payments", "level": "info", "request_id": "e61c77123837", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 59.9}
+{"time": "2026-12-23T01:50:59.462+00:00", "service": "payments", "level": "error", "request_id": "ac4314a928ef", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:59.462+00:00", "service": "payments", "level": "info", "request_id": "ac4314a928ef", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 46.6}
+{"time": "2026-12-23T01:50:59.667+00:00", "service": "payments", "level": "info", "request_id": "250fc26e53ea", "message": "card declined", "cardnet_ms": 30}
+{"time": "2026-12-23T01:50:59.667+00:00", "service": "payments", "level": "info", "request_id": "250fc26e53ea", "message": "request finished", "method": "POST", "path": "/charge", "status": 402, "duration_ms": 30.9}
+{"time": "2026-12-23T01:50:59.899+00:00", "service": "payments", "level": "error", "request_id": "5a355431d727", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:50:59.899+00:00", "service": "payments", "level": "info", "request_id": "5a355431d727", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 59.0}
+{"time": "2026-12-23T01:51:00.572+00:00", "service": "payments", "level": "error", "request_id": "0bc8c4cb82de", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:51:00.573+00:00", "service": "payments", "level": "info", "request_id": "0bc8c4cb82de", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 28.9}
+{"time": "2026-12-23T01:51:00.643+00:00", "service": "payments", "level": "error", "request_id": "f1dbf92bbe55", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:51:00.643+00:00", "service": "payments", "level": "info", "request_id": "f1dbf92bbe55", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 43.8}
+{"time": "2026-12-23T01:51:00.774+00:00", "service": "payments", "level": "error", "request_id": "3e305ba42776", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:51:00.774+00:00", "service": "payments", "level": "info", "request_id": "3e305ba42776", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 47.7}
+{"time": "2026-12-23T01:51:00.789+00:00", "service": "payments", "level": "error", "request_id": "7050759927c2", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:51:00.789+00:00", "service": "payments", "level": "info", "request_id": "7050759927c2", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 43.5}
+{"time": "2026-12-23T01:51:01.103+00:00", "service": "payments", "level": "error", "request_id": "43d8747a2785", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:51:01.104+00:00", "service": "payments", "level": "info", "request_id": "43d8747a2785", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 27.4}
+{"time": "2026-12-23T01:51:01.139+00:00", "service": "payments", "level": "error", "request_id": "90c4f4a41ed9", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:51:01.139+00:00", "service": "payments", "level": "info", "request_id": "90c4f4a41ed9", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 36.2}
+{"time": "2026-12-23T01:51:01.201+00:00", "service": "payments", "level": "error", "request_id": "a4e87fbfcbe6", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:51:01.201+00:00", "service": "payments", "level": "info", "request_id": "a4e87fbfcbe6", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 64.5}
+{"time": "2026-12-23T01:51:01.283+00:00", "service": "payments", "level": "error", "request_id": "dd0de91819ab", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:51:01.283+00:00", "service": "payments", "level": "info", "request_id": "dd0de91819ab", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 42.4}
+{"time": "2026-12-23T01:51:01.375+00:00", "service": "payments", "level": "error", "request_id": "e26b7aef956e", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:51:01.375+00:00", "service": "payments", "level": "info", "request_id": "e26b7aef956e", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 45.4}
+{"time": "2026-12-23T01:51:01.780+00:00", "service": "payments", "level": "error", "request_id": "a9c447cfbaf2", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:51:01.781+00:00", "service": "payments", "level": "info", "request_id": "a9c447cfbaf2", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 45.1}
+{"time": "2026-12-23T01:51:02.336+00:00", "service": "payments", "level": "error", "request_id": "6f735c5641a7", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:51:02.336+00:00", "service": "payments", "level": "info", "request_id": "6f735c5641a7", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 26.5}
+{"time": "2026-12-23T01:51:02.343+00:00", "service": "payments", "level": "error", "request_id": "a144b42affd6", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:51:02.343+00:00", "service": "payments", "level": "info", "request_id": "a144b42affd6", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 36.3}
+{"time": "2026-12-23T01:51:02.369+00:00", "service": "payments", "level": "error", "request_id": "006c1dacae0c", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:51:02.370+00:00", "service": "payments", "level": "info", "request_id": "006c1dacae0c", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 39.9}
+{"time": "2026-12-23T01:51:02.687+00:00", "service": "payments", "level": "error", "request_id": "3c4b3389a35d", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:51:02.687+00:00", "service": "payments", "level": "info", "request_id": "3c4b3389a35d", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 45.6}
+{"time": "2026-12-23T01:51:02.968+00:00", "service": "payments", "level": "error", "request_id": "c009dc592ff9", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:51:02.968+00:00", "service": "payments", "level": "info", "request_id": "c009dc592ff9", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 29.7}
+{"time": "2026-12-23T01:51:03.214+00:00", "service": "payments", "level": "error", "request_id": "9bfbecd92d89", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:51:03.214+00:00", "service": "payments", "level": "info", "request_id": "9bfbecd92d89", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 58.1}
+{"time": "2026-12-23T01:51:03.317+00:00", "service": "payments", "level": "error", "request_id": "dec8c57d533a", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:51:03.317+00:00", "service": "payments", "level": "info", "request_id": "dec8c57d533a", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 60.6}
+{"time": "2026-12-23T01:51:03.335+00:00", "service": "payments", "level": "error", "request_id": "d0d5602efecb", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:51:03.335+00:00", "service": "payments", "level": "info", "request_id": "d0d5602efecb", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 51.6}
+{"time": "2026-12-23T01:51:04.172+00:00", "service": "payments", "level": "info", "request_id": "9290d6fdae31", "message": "card declined", "cardnet_ms": 35}
+{"time": "2026-12-23T01:51:04.172+00:00", "service": "payments", "level": "info", "request_id": "9290d6fdae31", "message": "request finished", "method": "POST", "path": "/charge", "status": 402, "duration_ms": 36.3}
+{"time": "2026-12-23T01:51:04.335+00:00", "service": "payments", "level": "error", "request_id": "3eb0d8ff4369", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:51:04.335+00:00", "service": "payments", "level": "info", "request_id": "3eb0d8ff4369", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 59.3}
+{"time": "2026-12-23T01:51:04.453+00:00", "service": "payments", "level": "error", "request_id": "9cd85610d394", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:51:04.453+00:00", "service": "payments", "level": "info", "request_id": "9cd85610d394", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 53.8}
+{"time": "2026-12-23T01:51:04.833+00:00", "service": "payments", "level": "error", "request_id": "74c5f7b06518", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:51:04.833+00:00", "service": "payments", "level": "info", "request_id": "74c5f7b06518", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 26.0}
+{"time": "2026-12-23T01:51:05.247+00:00", "service": "payments", "level": "error", "request_id": "dfd23d489d85", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:51:05.247+00:00", "service": "payments", "level": "info", "request_id": "dfd23d489d85", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 52.7}
+{"time": "2026-12-23T01:51:05.422+00:00", "service": "payments", "level": "error", "request_id": "c9aa45fa8682", "message": "could not save receipt", "error": "No space left on device"}
+{"time": "2026-12-23T01:51:05.422+00:00", "service": "payments", "level": "info", "request_id": "c9aa45fa8682", "message": "request finished", "method": "POST", "path": "/charge", "status": 500, "duration_ms": 27.6}

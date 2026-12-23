@@ -1,15 +1,18 @@
-# The demo shop: three services and a database. Local use only (ports bind to 127.0.0.1).
+# The demo shop. Local use only: ports bind to 127.0.0.1.
 x-service: &service
   build: .
   image: incident-investigator-shop
-  volumes: ["${SHOP_LOG_DIR:-./runtime/logs}:/logs"]
+  restart: on-failure
+  volumes: ["${SHOP_RUN_DIR:-./runtime/shop}:/run-data"]
 
 x-env: &env
   HOST: 0.0.0.0
-  LOG_DIR: /logs
+  LOG_DIR: /run-data
+  DATA_DIR: /run-data/data
   DATABASE_URL: postgresql://shop:shop@db:5432/shop
   PAYMENTS_URL: http://payments:8001
   STOCK_URL: http://stock:8002
+  CARDNET_URL: http://cardnet:8003
 
 services:
   db:
@@ -19,26 +22,31 @@ services:
       test: ["CMD-SHELL", "pg_isready -U shop"]
       interval: 2s
       retries: 20
+  # The lab writes <service>.env into the run folder to change a version or a setting.
+  cardnet:
+    <<: *service
+    command: cardnet
+    ports: ["127.0.0.1:8003:8003"]
+    environment: *env
+    env_file: [{path: "${SHOP_RUN_DIR:-./runtime/shop}/cardnet.env", required: false}]
   payments:
     <<: *service
     command: payments
     ports: ["127.0.0.1:8001:8001"]
-    environment:
-      <<: *env
-      SERVICE_VERSION: "${PAYMENTS_VERSION:-1.4.1}"
+    environment: *env
+    env_file: [{path: "${SHOP_RUN_DIR:-./runtime/shop}/payments.env", required: false}]
+    depends_on: [cardnet]
   stock:
     <<: *service
     command: stock
     ports: ["127.0.0.1:8002:8002"]
-    environment:
-      <<: *env
-      SERVICE_VERSION: "${STOCK_VERSION:-2.3.0}"
+    environment: *env
+    env_file: [{path: "${SHOP_RUN_DIR:-./runtime/shop}/stock.env", required: false}]
     depends_on: {db: {condition: service_healthy}}
   web:
     <<: *service
     command: web
     ports: ["127.0.0.1:8000:8000"]
-    environment:
-      <<: *env
-      SERVICE_VERSION: "${WEB_VERSION:-3.1.0}"
+    environment: *env
+    env_file: [{path: "${SHOP_RUN_DIR:-./runtime/shop}/web.env", required: false}]
     depends_on: [payments, stock]

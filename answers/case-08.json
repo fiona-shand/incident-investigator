@@ -1,0 +1,8 @@
+{
+  "status": "cause_found",
+  "category": "disk_full",
+  "services": [
+    "payments"
+  ],
+  "explanation": "Payments 1.4.2 writes huge debug logs. They filled its disk, so it can no longer save receipts and payments fail."
+}

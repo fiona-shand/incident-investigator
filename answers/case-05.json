@@ -1,0 +1,8 @@
+{
+  "status": "cause_found",
+  "category": "external_provider",
+  "services": [
+    "cardnet"
+  ],
+  "explanation": "CardNet, the outside card provider, became slow, so charges wait and many time out."
+}

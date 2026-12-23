@@ -1,23 +1,29 @@
 {
  "web": {
-  "description": "Customer-facing shop and checkout",
+  "description": "Customer-facing shop, order history and checkout",
   "calls": [
    "stock",
    "payments"
   ]
  },
  "payments": {
-  "description": "Charges cards",
-  "calls": []
+  "description": "Charges cards and saves receipts",
+  "calls": [
+   "cardnet"
+  ]
  },
  "stock": {
-  "description": "Products and stock levels",
+  "description": "Products, stock levels and past orders",
   "calls": [
    "database"
   ]
  },
  "database": {
   "description": "Postgres",
+  "calls": []
+ },
+ "cardnet": {
+  "description": "Outside card provider. We have no logs or metrics from it",
   "calls": []
  }
 }

@@ -6,29 +6,42 @@ import random
 import httpx
 
 
-async def send_traffic(url: str, stop: asyncio.Event, per_second: float = 8, seed: int = 7) -> int:
-    chance = random.Random(seed)
-    tasks: set[asyncio.Task] = set()
-    sent = 0
+class Customers:
+    def __init__(self, url: str, per_second: float, seed: int = 7):
+        self.url = url
+        self.per_second = per_second
+        self.sent = 0
+        self._chance = random.Random(seed)
+        self._stopped = False
 
-    async with httpx.AsyncClient(base_url=url, timeout=10) as client:
-        async def one():
-            try:
-                if chance.random() < 0.4:
-                    await client.get("/products")
-                else:
-                    await client.post("/orders", json={
-                        "product_id": chance.choices([1, 2, 3, 4, 5], [30, 30, 20, 16, 4])[0],
-                        "quantity": chance.choice([1, 1, 1, 2, 3]),
-                        "card": "card_declined" if chance.random() < 0.03 else "card_ok"})
-            except httpx.HTTPError:
-                pass  # a customer whose request failed; the services log what they saw
+    def stop(self) -> None:
+        self._stopped = True
 
-        while not stop.is_set():
-            task = asyncio.create_task(one())
-            tasks.add(task)
-            task.add_done_callback(tasks.discard)
-            sent += 1
-            await asyncio.sleep(chance.expovariate(per_second))
-        await asyncio.gather(*tasks)
-    return sent
+    def _next_request(self) -> tuple[str, str, dict | None]:
+        pick = self._chance.random()
+        if pick < 0.3:
+            return "GET", "/products", None
+        if pick < 0.5:
+            return "GET", f"/account/{self._chance.randrange(100_000)}/orders", None
+        return "POST", "/orders", {
+            "product_id": self._chance.choices([1, 2, 3, 4, 5], [30, 30, 20, 16, 4])[0],
+            "quantity": self._chance.choice([1, 1, 1, 2, 3]),
+            "card": "card_declined" if self._chance.random() < 0.03 else "card_ok"}
+
+    async def shop(self) -> None:
+        tasks: set[asyncio.Task] = set()
+        limits = httpx.Limits(max_connections=None)
+        async with httpx.AsyncClient(base_url=self.url, timeout=15, limits=limits) as client:
+            async def send(method, path, body):
+                try:
+                    await client.request(method, path, json=body)
+                except httpx.HTTPError:
+                    pass  # a customer whose request failed; the services log what they saw
+
+            while not self._stopped:
+                task = asyncio.create_task(send(*self._next_request()))
+                tasks.add(task)
+                task.add_done_callback(tasks.discard)
+                self.sent += 1
+                await asyncio.sleep(self._chance.expovariate(self.per_second))
+            await asyncio.gather(*tasks)

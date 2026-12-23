@@ -1,0 +1,16 @@
+[
+ {
+  "time": "2026-12-23T01:37:32.268+00:00",
+  "service": "stock",
+  "from_version": "2.3.0",
+  "to_version": "2.5.0",
+  "summary": "Keep popular product pages in memory"
+ },
+ {
+  "time": "2026-12-23T01:38:07.268+00:00",
+  "service": "web",
+  "from_version": "3.1.0",
+  "to_version": "3.1.1",
+  "summary": "Update the returns policy text"
+ }
+]

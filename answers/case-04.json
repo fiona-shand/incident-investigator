@@ -1,0 +1,9 @@
+{
+  "status": "cause_found",
+  "category": "expired_credential",
+  "services": [
+    "payments",
+    "cardnet"
+  ],
+  "explanation": "CardNet started rejecting payments' credentials (401) with no deploy on our side."
+}

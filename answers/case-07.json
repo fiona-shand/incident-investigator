@@ -1,0 +1,8 @@
+{
+  "status": "cause_found",
+  "category": "retry_storm",
+  "services": [
+    "web"
+  ],
+  "explanation": "Web 3.2.0 gives up on stock after 90 ms and retries straight away, up to eight times. The repeats overload stock while customer traffic is flat."
+}

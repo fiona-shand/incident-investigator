@@ -1,0 +1,14 @@
+[
+ {
+  "time": "2026-12-23T01:53:35.000+00:00",
+  "service": "payments",
+  "title": "payments: more than 10% of requests are failing",
+  "value": 1.0
+ },
+ {
+  "time": "2026-12-23T01:53:35.000+00:00",
+  "service": "web",
+  "title": "web: more than 10% of requests are failing",
+  "value": 0.535
+ }
+]

@@ -1,0 +1,8 @@
+[
+ {
+  "time": "2026-12-23T01:38:35.857+00:00",
+  "service": "stock",
+  "title": "stock: restarted without a deploy",
+  "value": 3
+ }
+]

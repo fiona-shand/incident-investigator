@@ -1,0 +1,16 @@
+[
+ {
+  "time": "2026-12-23T02:00:19.691+00:00",
+  "service": "web",
+  "from_version": "3.1.0",
+  "to_version": "3.1.1",
+  "summary": "Refresh the footer links"
+ },
+ {
+  "time": "2026-12-23T02:00:24.692+00:00",
+  "service": "stock",
+  "from_version": "2.3.0",
+  "to_version": "2.4.0",
+  "summary": "Tidy up old database objects"
+ }
+]

@@ -1,0 +1,8 @@
+{
+  "status": "cause_found",
+  "category": "memory_leak",
+  "services": [
+    "stock"
+  ],
+  "explanation": "Stock 2.5.0 never frees what it keeps in memory. It climbs to its limit, is killed, restarts and climbs again."
+}
