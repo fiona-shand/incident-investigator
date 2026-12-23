@@ -7,7 +7,7 @@ deploys), then ask the agent for the cause. It can only look: it has six read-on
 no way to change anything. Code then checks that every piece of evidence it cites is real.
 
 **[Try the demo](https://fiona-shand.github.io/incident-investigator/):** watch a failure spread across a 3D map of
-the shop, guess the cause, then step through what the agent did. Or see
+the shop, then follow the agent as it looks for the cause. Or see
 [how it was tested](https://fiona-shand.github.io/incident-investigator/results.html). The demo replays saved
 runs, so it needs no key. Locally: `python3 -m http.server -d demo`.
 

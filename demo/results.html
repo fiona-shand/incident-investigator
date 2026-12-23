@@ -4,32 +4,32 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>How I tested the agent</title>
-<meta name="claude:search" content="Eval results for an AI agent that investigates software incidents, compared with a single prompt. Charts with likely ranges for four runs, a case-by-case grid of right and wrong answers, the decisions behind the test, mistakes found on the way, and guardrails with the tests that prove them. Navy and magenta. Also: AI evaluation case study, agent versus prompt comparison, portfolio write-up.">
+<meta name="claude:search" content="Eval results for an AI agent that investigates software incidents, compared with a single prompt. Charts with likely ranges for four runs, a case-by-case grid of right and wrong answers, the decisions behind the test, mistakes found on the way, and guardrails with the tests that prove them. Near-black, quiet and minimal. Also: AI evaluation case study, agent versus prompt comparison, portfolio write-up.">
 <meta name="description" content="My AI agent tied with a single prompt. How the test was designed, what went wrong, and what I changed.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <style>
-.row{display:grid;gap:4px 24px;padding:16px 0;border-top:1px solid #2c4180}
+.row{display:grid;gap:4px 24px;padding:16px 0;border-top:1px solid rgba(255,255,255,.1)}
 @media(min-width:800px){.row{grid-template-columns:minmax(0,4fr) minmax(0,7fr);align-items:center}}
-.row b{font-size:18px}.row svg{display:block;width:100%;height:78px;overflow:visible}
-.key2{display:flex;flex-wrap:wrap;gap:4px 22px;font-size:14px;color:#c9d4f5}.key2 i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:7px;vertical-align:-1px}
+.row b{font-size:16px;font-weight:500}.row svg{display:block;width:100%;height:78px;overflow:visible}
+.key2{display:flex;flex-wrap:wrap;gap:4px 22px;font-size:14px;color:#9aa0a8}.key2 i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:7px;vertical-align:-1px}
 </style>
-<header class="band dark"><div class="in">
-  <nav aria-label="Main"><a href="https://www.linkedin.com/in/fiona-shand">Fiona Shand</a><a href="index.html">Demo</a><a href="results.html" aria-current="page">How I tested it</a><a href="https://github.com/fiona-shand/incident-investigator">Code</a></nav>
+<nav aria-label="Main"><div><a href="https://www.linkedin.com/in/fiona-shand">Fiona Shand</a><a href="index.html">Demo</a><a href="results.html" aria-current="page">How I tested it</a><a href="https://github.com/fiona-shand/incident-investigator">Code</a></div></nav>
+<header class="band"><div class="in">
   <h1>My agent tied with a single prompt</h1>
   <p>I built an agent that uses tools to investigate broken software. Then I gave the same evidence to one well-written prompt with no tools, to see if the agent was worth it. It got 34 of 36 right. The prompt got 33.</p>
   <p>The rules, set before the run, say a tie means using the simpler option. So for these incidents, that's the prompt.</p>
   <div id="runs"></div>
-  <div class="key2"><span><i style="background:#ff5c98"></i>Agent with tools</span><span><i style="background:#8fa3dd"></i>One good prompt</span><span>Lines show how far luck could move each score (95% range)</span></div>
+  <div class="key2"><span><i style="background:#ff5c7f"></i>Agent with tools</span><span><i style="background:#8fa3dd"></i>One good prompt</span><span>Lines show how far luck could move each score (95% range)</span></div>
 </div></header>
 
 <style>
 #tabs{display:flex;gap:8px;padding-bottom:4px}#tabs button{flex:none}
 #tabs button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .grid li{display:grid;grid-template-columns:minmax(0,1fr) 84px 84px;gap:4px 14px;padding:12px 0;border-top:1px solid var(--line);align-items:center}
-.grid .hd{font-weight:600;border:0;padding-bottom:4px}
-.dots{display:flex;gap:7px}.dots i{width:18px;height:18px;border-radius:50%;background:var(--c);border:3px solid var(--c)}.dots .no{background:transparent}
+.grid .hd{font-weight:500;border:0;padding-bottom:4px}
+.dots{display:flex;gap:7px}.dots i{width:14px;height:14px;border-radius:50%;background:var(--c);border:2px solid var(--c)}.dots .no{background:transparent}
 .grid .why{grid-column:1/-1;font-size:14px;color:var(--soft)}
 </style>
 <main>
@@ -42,9 +42,9 @@
 </div></section>
 
 <style>
-.wash{background:var(--wash)}
+.wash{background:var(--panel);border-block:1px solid var(--line)}
 .calls{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:28px 36px}
-.calls div{border-top:4px solid var(--ink);padding-top:14px}
+.calls div{border-top:1px solid rgba(255,255,255,.28);padding-top:14px}
 </style>
 <section class="band wash"><div class="in">
   <h2>The decisions that made it a fair test</h2>
@@ -69,8 +69,8 @@
 
 <style>
 .guard{width:100%;border-collapse:collapse}.guard th,.guard td{text-align:left;vertical-align:top;padding:12px 16px 12px 0;border-top:1px solid var(--line)}
-.guard th{border:0;font-weight:600}
-@media(max-width:700px){.guard thead{display:none}.guard tr{display:grid;gap:2px;padding:12px 0;border-top:1px solid var(--line)}.guard td{border:0;padding:0}.guard td:first-child{font-weight:600}}
+.guard th{border:0;font-weight:500;color:var(--soft)}
+@media(max-width:700px){.guard thead{display:none}.guard tr{display:grid;gap:2px;padding:12px 0;border-top:1px solid var(--line)}.guard td{border:0;padding:0}.guard td:first-child{font-weight:500}}
 </style>
 <section class="band wash"><div class="in">
   <h2>What keeps the agent safe</h2>
@@ -88,7 +88,7 @@
   <p>The hard incidents are simulated, and were written alongside the agent with Claude's help, so they aren't independent. Twelve is a small number. It has never been connected to a real company's systems. I'd want incidents from other people before trusting either score.</p>
 </div></section>
 
-<section class="band dark"><div class="in">
+<section class="band wash"><div class="in">
   <h2>How it's built</h2>
   <p>Python, the Claude Agent SDK, a custom Model Context Protocol (MCP) server for the evidence, FastAPI and Postgres for the first ten incidents, and GitHub Actions for tests and evals. The map on the demo page is three.js, with no framework.</p>
   <div class="links"><a class="btn go" href="index.html">Try the demo</a><a class="btn" href="https://github.com/fiona-shand/incident-investigator">Read the code</a><a class="btn" href="https://github.com/fiona-shand/incident-investigator/blob/main/docs/eval-decisions.md">Rules and predictions</a><a class="btn" href="https://www.linkedin.com/in/fiona-shand">Get in touch on LinkedIn</a></div>
@@ -108,8 +108,8 @@ function drawRuns(){
   for(const svg of $('runs').querySelectorAll('svg')){
     const r=data.runs[svg.dataset.i],w=svg.clientWidth,room=w-92,x=v=>4+(v-.5)/.5*(room-12);
     svg.setAttribute('viewBox',`0 0 ${w} 78`);
-    svg.innerHTML=[.5,.75,1].map(v=>`<line x1="${x(v)}" x2="${x(v)}" y1="0" y2="58" stroke="#2c4180"/><text x="${x(v)}" y="75" font-size="13" fill="#c9d4f5" text-anchor="${v===.5?'start':'middle'}">${v*100}%</text>`).join('')
-      +[['agent','#ff5c98',16],['prompt','#8fa3dd',42]].map(([k,c,y])=>`<line x1="${x(Math.max(.5,r[k].low))}" x2="${x(r[k].high)}" y1="${y}" y2="${y}" stroke="${c}" stroke-width="4" stroke-linecap="round" opacity=".5"/><circle cx="${x(r[k].right/r[k].of)}" cy="${y}" r="8" fill="${c}"/><text x="${w}" y="${y+5}" text-anchor="end" font-size="15" font-weight="600" fill="#fff">${r[k].right} of ${r[k].of}</text>`).join('');
+    svg.innerHTML=[.5,.75,1].map(v=>`<line x1="${x(v)}" x2="${x(v)}" y1="0" y2="58" stroke="rgba(255,255,255,.1)"/><text x="${x(v)}" y="75" font-size="13" fill="#9aa0a8" text-anchor="${v===.5?'start':'middle'}">${v*100}%</text>`).join('')
+      +[['agent','#ff5c7f',16],['prompt','#8fa3dd',42]].map(([k,c,y])=>`<line x1="${x(Math.max(.5,r[k].low))}" x2="${x(r[k].high)}" y1="${y}" y2="${y}" stroke="${c}" stroke-width="4" stroke-linecap="round" opacity=".5"/><circle cx="${x(r[k].right/r[k].of)}" cy="${y}" r="8" fill="${c}"/><text x="${w}" y="${y+5}" text-anchor="end" font-size="15" font-weight="500" fill="#f7f8f8">${r[k].right} of ${r[k].of}</text>`).join('');
   }
 }
 const dots=(s,c)=>`<span class="dots" style="--c:var(--${c})" role="img" aria-label="${s.right} of ${s.of} right">${Array.from({length:s.of},(_,i)=>`<i class="${i<s.right?'':'no'}"></i>`).join('')}</span>`;

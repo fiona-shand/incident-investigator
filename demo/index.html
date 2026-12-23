@@ -4,116 +4,86 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Incident investigator demo</title>
-<meta name="claude:search" content="Interactive demo that replays an AI agent investigating twelve broken-software incidents in a pretend online shop. A glowing 3D map of the shop's services shows trouble spreading over two hours. Guess the cause, step through what the agent checked, then compare its answer with the right one. Links to a page on how it was tested. Also: root cause analysis game, incident response simulator, AI eval portfolio.">
-<meta name="description" content="Watch an AI agent investigate broken software, guess the cause yourself, and see how it was tested.">
+<meta name="claude:search" content="Interactive demo that replays an AI agent investigating twelve software incidents in a pretend online shop. One quiet, near-black panel: incidents on the left, a 3D map of services where failures glow, a scrubbable two-hour timeline, and the agent's steps and finding on the right. Links to a page on how it was tested. Also: root cause analysis, incident response, AI agent portfolio.">
+<meta name="description" content="Watch an AI agent investigate broken software, and see how it was tested.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<nav aria-label="Main"><div><a href="https://www.linkedin.com/in/fiona-shand">Fiona Shand</a><a href="index.html" aria-current="page">Demo</a><a href="results.html">How I tested it</a><a href="https://github.com/fiona-shand/incident-investigator">Code</a></div></nav>
 <style>
-#pick{display:flex;gap:8px;padding-bottom:6px}
-#pick button{flex:none;width:44px;padding:0}
-#pick button[aria-pressed=true]{background:#fff;color:#0b1f4b;border-color:#fff}
-.hero{display:grid;gap:22px 40px}
-@media(min-width:960px){.hero{grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:center}}
-.lead{display:grid;gap:20px;align-content:center}
-#map{position:relative;height:clamp(430px,62vw,560px);touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none}
+.intro{padding-block:clamp(28px,3.4vw,44px) clamp(18px,2vw,28px)}.intro .in{gap:10px}.intro h1{font-size:clamp(32px,4vw,46px)}.intro p{font-size:16px}
+.app{max-width:1200px;margin:0 auto;border:1px solid var(--line);border-radius:14px;background:var(--panel);overflow:hidden;display:grid;grid-template-columns:232px minmax(0,1fr) 336px;grid-template-rows:minmax(0,1fr);height:clamp(560px,calc(100vh - 230px),720px)}
+.app>*,.mid>*,.side>*{min-height:0}
+.shell{padding-inline:max(4vw,16px)}
+#list{border-right:1px solid var(--line);padding:10px;overflow-y:auto;scrollbar-width:thin;scrollbar-color:#2b2d31 transparent}
+#list button{display:block;width:100%;text-align:left;background:none;border-color:transparent;color:var(--soft);font-weight:400;font-size:13.5px;line-height:1.4;padding:10px 12px}
+#list button:hover{color:var(--ink);background:rgba(255,255,255,.03)}#list button[aria-pressed=true]{background:var(--raise);color:var(--ink)}
+.mid{display:grid;grid-template-rows:minmax(0,1fr) auto}
+#map{position:relative;touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none;background:radial-gradient(90% 70% at 50% 40%,#15171a,transparent)}
 #map canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
 #tags{position:absolute;inset:0;overflow:hidden;pointer-events:none}
-#tags span{position:absolute;left:0;top:0;font-size:13px;line-height:1.2;font-weight:600;color:#dbe4ff;white-space:nowrap;text-shadow:0 1px 5px #070f26,0 0 3px #070f26}
-#tags .out{color:#8fa3dd;font-weight:400}#tags .hot{color:#ffb3cf}#tags .look{color:#230014;background:#fff;text-shadow:none;border-radius:4px;padding:1px 6px}
-.time{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px;align-items:center}
-#clock{font:700 24px/1 "Red Hat Display",system-ui,sans-serif;font-variant-numeric:tabular-nums;min-width:3.1em;text-align:right}
-#scrub{width:100%;height:44px;accent-color:#ff5c98;margin:0}
-#now{min-height:3.1em}
-blockquote{margin:0;font:700 clamp(20px,2.8vw,28px)/1.2 "Red Hat Display",system-ui,sans-serif}
-#chart{display:block;width:100%;height:190px;overflow:visible}
-.key{display:flex;flex-wrap:wrap;gap:4px 20px;font-size:14px;color:#c9d4f5}
-.key i{display:inline-block;width:12px;height:12px;margin-right:7px;vertical-align:-1px}
-</style>
-<header class="band dark"><div class="in">
-  <nav aria-label="Main"><a href="https://www.linkedin.com/in/fiona-shand">Fiona Shand</a><a href="index.html" aria-current="page">Demo</a><a href="results.html">How I tested it</a><a href="https://github.com/fiona-shand/incident-investigator">Code</a></nav>
-  <div class="hero">
-    <div class="lead">
-      <h1>Can an AI find what broke?</h1>
-      <p>When software fails, the loudest alarm often isn't the cause. I built an AI agent that investigates like an engineer would, then tested whether it was worth building. Pick an incident and watch.</p>
-      <div class="scroll" id="pick" role="group" aria-label="Choose an incident"></div>
-      <div><p id="which"></p><blockquote id="reported"></blockquote></div>
-    </div>
-    <div>
-      <div id="map"><div id="tags"></div></div>
-      <p id="nomap" hidden>The 3D map needs WebGL, which this browser doesn't offer. Everything else works.</p>
-      <div class="time"><button class="go" id="play">Play</button><input type="range" id="scrub" min="0" max="119" value="100" aria-label="Time in the two-hour incident"><span id="clock"></span></div>
-      <p id="now"></p>
-    </div>
-  </div>
-  <div><p id="ctitle"></p><svg id="chart" role="img"></svg>
-  <div class="key"><span><i style="background:#ff5c98"></i>What customers felt</span><span><i style="background:#8fa3dd;width:3px"></i>A new release went out</span><span><i style="background:#fff;border-radius:50%"></i>An alarm went off</span></div></div>
-</div></header>
-<section class="band" style="padding-bottom:0"><div class="in facts">
-  <div><strong>34 of 36</strong>The agent's best score on twelve hard incidents, run three times each.</div>
-  <div><strong>It tied</strong>One good prompt with no tools got 33. The rules were set first, so that's the result. <a href="results.html">See how I tested it</a></div>
-  <div><strong>Half a cent</strong>Cost of each run. The agent can only read, and code checks that its evidence is real.</div>
-</div></section>
-
-<style>
-.clues{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:28px}
-.clues li{display:grid;grid-template-columns:52px minmax(0,1fr);gap:10px;padding:7px 0;border-top:1px solid var(--line);font-size:15px}
-.clues time{color:var(--soft);font-variant-numeric:tabular-nums}
-#opts{display:flex;flex-wrap:wrap;gap:8px}
-#opts button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-#said{min-height:1.6em;font-weight:600}
+#tags span{position:absolute;left:0;top:0;font-size:13px;line-height:1.2;color:#a9aeb6;white-space:nowrap}
+#tags .out{color:#6d727a}#tags .hot{color:#ffb0c0}#tags .look{color:#fff;font-weight:500}
+#nomap{padding:40px 24px}
+.time{border-top:1px solid var(--line);padding:12px 18px 14px}
+.cap{display:flex;justify-content:space-between;gap:12px;font-size:13px;color:var(--soft);margin-bottom:6px}
+#clock{color:var(--ink);font-variant-numeric:tabular-nums}
+.track{position:relative;height:64px}#chart{display:block;width:100%;height:64px;overflow:visible}
+#scrub{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize}
+.track:has(#scrub:focus-visible){outline:2px solid #fff;outline-offset:4px;border-radius:4px}
+.side{border-left:1px solid var(--line);display:grid;grid-template-rows:auto minmax(0,1fr)}
+#find{padding:18px;border-bottom:1px solid var(--line);display:grid;gap:8px;align-content:start;min-height:216px}
+#find h2{font-size:18px;line-height:1.3}#find p{font-size:13.5px;line-height:1.55}
+.tag{font-size:13px;font-weight:500;display:flex;align-items:center;gap:8px}.tag::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor}
+.right{color:var(--good)}.wrong{color:var(--hot)}.busy{color:var(--soft)}
+#steps{overflow-y:auto;padding:8px;scrollbar-width:thin;scrollbar-color:#2b2d31 transparent}
+#steps button{display:block;width:100%;text-align:left;background:none;border:0;padding:9px 10px;min-height:40px;font-weight:400;font-size:13.5px;line-height:1.45;color:#6d727a}
+#steps button:hover{background:rgba(255,255,255,.03)}#steps .done button{color:var(--soft)}#steps .on button{color:var(--ink);background:var(--raise)}
+.more{padding:4px 10px 12px;font-size:13px;color:var(--soft);display:grid;gap:6px}
+.more li{display:grid;grid-template-columns:42px minmax(0,1fr);gap:8px;overflow-wrap:anywhere}.more time{color:#6d727a;font-variant-numeric:tabular-nums}
+.more svg{width:100%;height:44px;overflow:visible;display:block}
+#mobile{display:none}
+@media(max-width:980px){
+  .app{grid-template-columns:minmax(0,1fr);grid-template-rows:none;height:auto}
+  #list{display:none}#mobile{display:grid;grid-template-columns:44px minmax(0,1fr) 44px;gap:10px;align-items:center;padding:12px;border-bottom:1px solid var(--line);text-align:center}
+  #mobile button{padding:0;font-size:18px;background:none}#mobile span{display:block;font-size:13px;color:var(--soft)}#mobile div{min-height:68px;align-content:center;line-height:1.4}
+  #map{height:430px}.side{border-left:0;border-top:1px solid var(--line)}#steps{overflow:visible}#find{min-height:250px}
+}
 </style>
 <main>
-<section class="band"><div class="in">
-  <h2>Your turn: where did it start?</h2>
-  <p>This is what an engineer would see first. Most of these releases are harmless, and an alarm shows where it hurts, not always what caused it.</p>
-  <div class="clues"><div><h3>Alarms</h3><ul id="alerts"></ul></div><div><h3>Releases</h3><ul id="deploys"></ul></div></div>
-  <div id="opts" role="group" aria-label="Your guess"></div>
-  <p id="said" aria-live="polite"></p>
-</div></section>
+<header class="band intro"><div class="in">
+  <h1>Can an AI find what broke?</h1>
+  <p>An agent that investigates failing software the way an engineer would. Pick an incident and watch it work.</p>
+</div></header>
 
-<style>
-.work{background:var(--wash)}
-.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
-.steps{display:grid;gap:10px}
-.steps>li{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px;display:grid;gap:8px}
-.steps b{font-weight:600}.steps small{font-size:14px;color:var(--soft)}
-.steps table{border-collapse:collapse;width:100%;font-size:14px}
-.steps td{padding:4px 12px 4px 0;vertical-align:top;border-top:1px solid var(--line)}
-.steps td:first-child{width:1%;white-space:nowrap;color:var(--soft);font-variant-numeric:tabular-nums}
-.steps svg{display:block;width:100%;height:64px;overflow:visible}
-</style>
-<section class="band work"><div class="in">
-  <h2>Watch the agent work</h2>
-  <p id="intro"></p>
-  <div class="bar"><button class="go" id="next">Next step</button><button id="all">Show every step</button><span id="count" aria-live="polite"></span></div>
-  <ol class="steps" id="steps"></ol>
-</div></section>
-
-<style>
-.end{display:grid;gap:20px}
-.trio{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:24px}
-.trio>div{border-top:4px solid var(--ink);padding-top:14px;display:grid;gap:8px;align-content:start}
-.trio .miss{border-color:var(--hot)}.trio strong{font-size:18px}.miss strong{color:var(--hot)}
-#proof li{padding:7px 0;border-top:1px solid var(--line);font-size:15px}
-code{font-size:13px;color:var(--soft);overflow-wrap:anywhere}
-</style>
-<section class="band"><div class="in">
-  <h2>The answer</h2>
-  <button class="go" id="reveal" style="justify-self:start">Show the answer</button>
-  <div class="end" id="end" hidden>
-    <div class="trio" id="trio"></div>
-    <div><h3>The agent's evidence</h3><p style="font-size:15px;color:var(--soft)">Code checks that each item is real and that the agent actually looked at it.</p><ul id="proof"></ul></div>
+<div class="shell"><div class="app">
+  <div id="mobile"><button id="prev" aria-label="Previous incident">←</button><div><span id="which"></span><b id="said" style="font-weight:500"></b></div><button id="nextone" aria-label="Next incident">→</button></div>
+  <div id="list" role="group" aria-label="Incidents"></div>
+  <div class="mid">
+    <div id="map"><div id="tags"></div><p id="nomap" hidden>The 3D map needs WebGL, which this browser doesn't offer. Everything else works.</p></div>
+    <div class="time">
+      <div class="cap"><span id="now"></span><span id="clock"></span></div>
+      <div class="track"><svg id="chart" aria-hidden="true"></svg><input type="range" id="scrub" min="0" max="119" step="1" value="0" aria-label="Time in the two-hour incident"></div>
+    </div>
   </div>
-</div></section>
+  <div class="side">
+    <div id="find" aria-live="polite"></div>
+    <ol id="steps" aria-label="What the agent did"></ol>
+  </div>
+</div></div>
 
-<section class="band dark"><div class="in">
-  <h2>So was it worth building?</h2>
-  <p>On these incidents, not yet proven: one good prompt did just as well. Finding that out, and being able to show it, was the point of the project.</p>
-  <div class="links"><a class="btn go" href="results.html">How I tested it</a><a class="btn" href="https://github.com/fiona-shand/incident-investigator">Read the code</a><a class="btn" href="https://www.linkedin.com/in/fiona-shand">Get in touch on LinkedIn</a></div>
-  <p>The incidents are simulated. The replays are the agent's first try at each one, from a run where it got 10 of these 12 right. Built by Fiona Shand with Claude's help.</p>
-</div></section>
+<style>
+.facts{grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:28px 40px}
+.facts h2{margin-bottom:6px}
+</style>
+<section class="band"><div class="in facts">
+  <div><h2>34 of 36 right</h2><p>Its best score on twelve hard incidents, run three times each.</p></div>
+  <div><h2>One prompt got 33</h2><p>That's a tie. The rules were set first, so it's the result I report.</p></div>
+  <div><h2>Half a cent a run</h2><p>It can only read, and code checks that its evidence is real.</p></div>
+</div>
+<div class="in" style="padding-top:36px"><div class="links"><a class="btn go" href="results.html">How I tested it</a><a class="btn" href="https://github.com/fiona-shand/incident-investigator">Read the code</a></div></div></section>
 </main>
+<footer><p>Simulated incidents. Each replay is the agent's first try, from a run where it got 10 of these 12 right. Built by Fiona Shand with Claude's help.</p></footer>
 
 <script src="vendor/three-0.149.0.min.js"></script>
 <script src="map.js"></script>
@@ -122,129 +92,100 @@ code{font-size:13px;color:var(--soft);overflow-wrap:anywhere}
 const $=id=>document.getElementById(id);
 const esc=v=>String(v).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const clock=m=>{const t=17*60+Math.floor(m);return Math.floor(t/60)+':'+String(t%60).padStart(2,'0')};
-const plain={failure_rate:'share of requests failing',rejection_rate:'share of requests refused',p95_ms:'slowest response times',request_count:'number of requests',memory_mb:'memory use',disk_used_pct:'disk use',db_connections_in_use:'database connections in use',db_connections_limit:'database connection limit'};
-const kinds={bad_deploy:'a bad release',config_limit:'a limit set too low',missing_index:'a missing database index',expired_credential:'an expired password or key',external_provider:'an outside company’s service',memory_leak:'a memory leak',retry_storm:'too many retries',disk_full:'a full disk',traffic_spike:'a traffic spike',other:'something else'};
-const NONE='Nothing is wrong',UNSURE='Can’t tell from this';
-let cases=[],now,shown,guess,minute=100,playing=false,before=0;
+const plain={failure_rate:'failing requests',rejection_rate:'refused requests',p95_ms:'response times',request_count:'number of requests',memory_mb:'memory',disk_used_pct:'disk space',db_connections_in_use:'database connections',db_connections_limit:'database connection limit'};
+const kinds={bad_deploy:'a bad release',config_limit:'a limit set too low',missing_index:'a missing database index',expired_credential:'an expired key',external_provider:'an outside company is slow',memory_leak:'a memory leak',retry_storm:'too many retries',disk_full:'a full disk',traffic_spike:'a traffic spike',other:'something else'};
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let cases=[],index=0,now,minute=0,step=-1,open=-1,mode='idle',before=0,wait=0;
 const map=makeMap($('map'),$('tags'));
-if(!map){$('map').hidden=true;$('nomap').hidden=false}
+if(!map)$('nomap').hidden=false;
 
-const verdict=r=>r.status==='no_fault'?NONE:r.status==='not_enough_evidence'?'Not enough evidence to say':`${r.service||r.services[0]}: ${kinds[r.category]}`;
-const rightPlaces=a=>a.status==='no_fault'?[NONE]:a.status==='not_enough_evidence'?[UNSURE]:a.services;
-
-function line(values,w,h,max){const x=i=>values.length<2?0:i/(values.length-1)*w;return values.map((v,i)=>`${i?'L':'M'}${x(i).toFixed(1)} ${(h-(v||0)/max*h).toFixed(1)}`).join('')}
+const verdict=r=>r.status==='no_fault'?'Nothing is wrong':r.status==='not_enough_evidence'?'Not enough evidence to say':`${r.service||r.services[0]}: ${kinds[r.category]}`;
 
 function drawChart(){
-  const svg=$('chart'),w=svg.clientWidth,left=60,h=140,iw=w-left-6,c=now.chart,max=Math.max(...c.values,c.metric==='failure_rate'?.1:0)*1.08||1;
-  const smooth=c.values.map((_,i)=>{const s=c.values.slice(Math.max(0,i-2),i+3);return s.reduce((a,b)=>a+b,0)/s.length});
-  const x=m=>left+m/120*iw,fmt=v=>c.metric==='failure_rate'?Math.round(v*100)+'%':c.metric==='p95_ms'?Math.round(v)+' ms':Math.round(v);
-  const path=line(smooth,iw,h,max);
-  svg.setAttribute('viewBox',`0 0 ${w} 190`);
-  svg.setAttribute('aria-label',`${c.title} over two hours, with ${now.deploys.length} releases and ${now.alerts.length} alarms marked`);
-  svg.innerHTML=[0,.5,1].map(f=>`<line x1="${left}" x2="${w-6}" y1="${14+h-f*h}" y2="${14+h-f*h}" stroke="#2c4180"/><text x="0" y="${19+h-f*h}" fill="#c9d4f5" font-size="13">${fmt(f*max)}</text>`).join('')
-    +now.deploys.map(d=>`<line x1="${x(d.at)}" x2="${x(d.at)}" y1="14" y2="${14+h}" stroke="#8fa3dd" stroke-width="2" opacity=".75"><title>${esc(clock(d.at)+' '+d.service+': '+d.summary)}</title></line>`).join('')
-    +`<g transform="translate(${left} 14)"><path d="${path}L${iw} ${h}L0 ${h}Z" fill="#ff5c98" opacity=".28"/><path d="${path}" fill="none" stroke="#ff5c98" stroke-width="3" stroke-linejoin="round"/></g>`
-    +now.alerts.map(a=>`<circle cx="${x(a.at)}" cy="14" r="5" fill="#fff"><title>${esc(clock(a.at)+' '+a.title)}</title></circle>`).join('')
-    +[0,30,60,90,120].map(m=>`<text x="${x(m)}" y="180" fill="#c9d4f5" font-size="13" text-anchor="${m===120?'end':m?'middle':'start'}">${clock(m)}</text>`).join('')
-    +`<line id="head" y1="6" y2="${14+h}" stroke="#fff" stroke-width="2"/>`;
-  chartX=x;moveHead();
+  const svg=$('chart'),w=svg.clientWidth,h=52,c=now.chart.values,max=Math.max(...c,now.chart.metric==='failure_rate'?.1:0)*1.05||1,x=m=>m/119*w;
+  const smooth=c.map((_,i)=>{const s=c.slice(Math.max(0,i-2),i+3);return s.reduce((a,b)=>a+b,0)/s.length});
+  const path=smooth.map((v,i)=>`${i?'L':'M'}${x(i).toFixed(1)} ${(h-v/max*(h-8)).toFixed(1)}`).join('');
+  svg.setAttribute('viewBox',`0 0 ${w} 64`);
+  svg.innerHTML=`<line x1="0" x2="${w}" y1="${h}" y2="${h}" stroke="#2b2d31"/><path d="${path}L${w} ${h}L0 ${h}Z" fill="#ff5c7f" opacity=".12"/><path d="${path}" fill="none" stroke="#ff5c7f" stroke-width="1.5"/>`
+    +now.deploys.map(d=>`<line x1="${x(d.at)}" x2="${x(d.at)}" y1="${h+4}" y2="${h+11}" stroke="#7b8089" stroke-width="1.5"/>`).join('')
+    +`<line id="head" y1="0" y2="64" stroke="#fff" stroke-width="1.5"/>`;
+  moveHead();
 }
-let chartX=()=>0;
-function moveHead(){const l=$('head');if(l){l.setAttribute('x1',chartX(minute));l.setAttribute('x2',chartX(minute))}}
+function moveHead(){const l=$('head'),w=$('chart').clientWidth;if(l){l.setAttribute('x1',minute/119*w);l.setAttribute('x2',minute/119*w)}}
 
 function setTime(m,quiet){
   const old=minute;minute=Math.max(0,Math.min(119,m));
-  $('scrub').value=minute;$('clock').textContent=clock(minute);moveHead();
+  $('scrub').value=minute;$('scrub').setAttribute('aria-valuetext',clock(minute));$('clock').textContent=clock(minute);moveHead();
   if(map){map.show(now.heat,minute);if(!quiet)now.deploys.forEach(d=>{if(d.at>old&&d.at<=minute)map.release(d.service)})}
-  const recent=[...now.deploys.map(d=>[d.at,`${d.service} was updated: ${d.summary}`]),...now.alerts.map(a=>[a.at,`Alarm: ${a.title}`])].filter(e=>e[0]<=minute).sort((a,b)=>b[0]-a[0])[0];
-  $('now').textContent=recent?`${clock(recent[0])}  ${recent[1]}`:'A normal evening so far.';
+  const last=[...now.deploys.map(d=>[d.at,`${d.service} updated: ${d.summary.toLowerCase()}`]),...now.alerts.map(a=>[a.at,`Alarm: ${a.title}`])].filter(e=>e[0]<=minute).sort((a,b)=>b[0]-a[0])[0];
+  $('now').textContent=last?last[1]:now.chart.title;
 }
-function tick(t){
-  if(!playing)return;
-  setTime(minute+Math.min(100,t-before)/1000*8);before=t;
-  if(minute>=119)stop();else requestAnimationFrame(tick);
-}
-function stop(){playing=false;$('play').textContent='Play'}
-function play(){if(minute>=118)setTime(0,true);playing=true;$('play').textContent='Pause';before=performance.now();requestAnimationFrame(tick)}
 
-function stepTitle({tool,asked}){
-  const span=asked.start||asked.end?`, ${asked.start?asked.start.slice(11,16):'17:00'} to ${asked.end?asked.end.slice(11,16):'19:00'}`:'';
-  if(tool==='list_alerts')return'Checked which alarms went off';
-  if(tool==='list_deploys')return'Checked what was released';
-  if(tool==='get_service_map')return'Checked which services depend on each other';
-  if(tool==='get_metrics')return`Charted ${asked.service}: ${plain[asked.metric]||asked.metric}${span}`;
-  const about=[asked.level&&asked.level+' lines',asked.contains&&`“${asked.contains}”`,asked.request_id&&'one customer’s request'].filter(Boolean).join(', ');
-  return`Searched the ${asked.service||'whole shop’s'} logs${about?' for '+about:''}${span}`;
+function title({tool,asked}){
+  if(tool==='list_alerts')return'Read the alarms';
+  if(tool==='list_deploys')return'Listed what was released';
+  if(tool==='get_service_map')return'Checked how the services connect';
+  if(tool==='get_metrics')return`Charted ${asked.service}: ${plain[asked.metric]||asked.metric}`;
+  if(asked.request_id)return'Followed one customer’s request';
+  const about=asked.contains?` for “${asked.contains}”`:asked.level?` for ${asked.level}s`:'';
+  return`Searched ${asked.service||'all'} logs${about}`;
 }
 const skip=new Set(['ref','time','service','level','request_id','message','from_version','to_version','title','summary','value']);
-function rowText(r){
-  if(r.title)return r.title;
-  if(r.summary)return`${r.service}: ${r.summary}`;
-  return`${r.service}: ${r.message}`+Object.entries(r).filter(([k])=>!skip.has(k)).map(([k,v])=>` · ${k.replaceAll('_',' ')} ${Array.isArray(v)?v.join(', '):v}`).join('');
-}
+const text=r=>r.title||(r.summary?`${r.service}: ${r.summary}`:`${r.service}: ${r.message}`+Object.entries(r).filter(([k])=>!skip.has(k)).map(([k,v])=>`, ${k.replaceAll('_',' ')} ${Array.isArray(v)?v.join(' and '):v}`).join(''));
 const amount=(v,m)=>/_rate$/.test(m)?Math.round(v*100)+'%':m==='p95_ms'?Math.round(v)+' ms':m==='memory_mb'?Math.round(v)+' MB':m==='disk_used_pct'?Math.round(v)+'%':Math.round(v).toLocaleString('en-US');
-function stepBody({tool,asked,saw}){
-  if(saw.error)return`<small>It asked for something that doesn’t exist, and was told: ${esc(saw.error)}</small>`;
-  if(saw.services)return`<small>${saw.services} services, databases and outside companies.</small>`;
+function detail({tool,asked,saw}){
+  if(saw.error)return`It asked for something that doesn’t exist: ${esc(saw.error)}`;
+  if(saw.services)return`${saw.services} services, databases and outside companies.`;
   if(saw.points){
-    const v=saw.points.map(p=>p[2]);if(!v.length)return'<small>No data for that time.</small>';
-    const max=Math.max(...v)||1,lo=Math.min(...v),hi=Math.max(...v);
-    return`<svg viewBox="0 0 600 64" preserveAspectRatio="none" aria-hidden="true"><path d="${v.length>1?line(v,600,60,max):'M0 0H600'}" transform="translate(0 2)" fill="none" stroke="var(--hot)" stroke-width="2.5" vector-effect="non-scaling-stroke"/></svg><small>${esc(saw.points[0][1])} to ${esc(saw.points.at(-1)[1])}. Lowest ${amount(lo,asked.metric)}, highest ${amount(hi,asked.metric)}.</small>`;
+    const v=saw.points.map(p=>p[2]||0);if(!v.length)return'No data for that time.';
+    const max=Math.max(...v)||1;
+    return`<svg viewBox="0 0 300 44" preserveAspectRatio="none" aria-hidden="true"><path d="${v.length>1?v.map((y,i)=>`${i?'L':'M'}${i/(v.length-1)*300} ${42-y/max*38}`).join(''):'M0 2H300'}" fill="none" stroke="#f7f8f8" stroke-width="1.5" vector-effect="non-scaling-stroke"/></svg><span>${esc(saw.points[0][1])} to ${esc(saw.points.at(-1)[1])}, between ${amount(Math.min(...v),asked.metric)} and ${amount(max===1&&!Math.max(...v)?0:Math.max(...v),asked.metric)}</span>`;
   }
-  if(!saw.total)return'<small>Nothing found.</small>';
-  return`<div class="scroll"><table>${saw.rows.map(r=>`<tr><td>${esc(r.time.slice(11,16))}</td><td>${esc(rowText(r))}</td></tr>`).join('')}</table></div>`+(saw.total>saw.rows.length?`<small>${saw.rows.length} of ${saw.total.toLocaleString('en-US')} lines that matched.</small>`:'');
+  if(!saw.total)return'Nothing found.';
+  return`<ul>${saw.rows.map(r=>`<li><time>${esc(r.time.slice(11,16))}</time><span>${esc(text(r))}</span></li>`).join('')}</ul>`+(saw.total>saw.rows.length?`<span>${saw.rows.length} of ${saw.total.toLocaleString('en-US')} lines</span>`:'');
 }
 
 function drawSteps(){
-  const n=now.steps.length;
-  $('steps').innerHTML=now.steps.slice(0,shown).map((s,i)=>`<li><b>${i+1}. ${esc(stepTitle(s))}</b>${stepBody(s)}</li>`).join('');
-  $('count').textContent=`${shown} of ${n} steps`;
-  $('next').disabled=$('all').disabled=shown>=n;
-  $('next').textContent=shown>=n?'That’s every step':'Next step';
-  const step=now.steps[shown-1];if(map)map.look(step.asked.service);
+  $('steps').innerHTML=now.steps.map((s,i)=>`<li class="${i===step?'on':i<step?'done':''}"><button data-i="${i}" aria-expanded="${i===open}">${esc(title(s))}</button>${i===open?`<div class="more">${detail(s)}</div>`:''}</li>`).join('');
+  if(innerWidth>980&&step>=0&&open<0){const li=$('steps').children[Math.min(step,now.steps.length-1)];$('steps').scrollTop=li.offsetTop-$('steps').offsetTop-140}
+}
+function drawFinding(){
+  const f=$('find'),n=now.steps.length;
+  if(mode!=='done'){
+    f.innerHTML=mode==='steps'?`<span class="tag busy">Investigating</span><h2>Step ${step+1} of ${n}</h2><p>It has ${now.logs.toLocaleString('en-US')} log lines to search and two hours of measurements.</p>`
+      :`<span class="tag busy">Reported</span><h2>${esc(now.reported)}</h2><p>Two hours at the shop. Services glow as their requests fail or slow down.</p>`;
+    return;
+  }
+  const g=now.agent,a=now.answer,p=now.prompt;
+  f.innerHTML=`<span class="tag ${g.right?'right':'wrong'}">${g.right?'Correct':'Wrong'}</span><h2>${esc(verdict(g)).replace(/^./,c=>c.toUpperCase())}</h2>`
+    +(g.right?`<p>${esc(a.explanation)}</p>`:`<p>The answer was “${esc(verdict(a))}”. ${esc(a.explanation)}</p>`)
+    +`<p>One prompt with no tools was ${!p||p.right?'also '.repeat(g.right?1:0)+'correct':g.right?'wrong':'also wrong'}.</p><div><button id="again">Replay</button></div>`;
+  $('again').addEventListener('click',()=>{begin();$('find').scrollIntoView({block:'nearest'})});
 }
 
-function drawGuess(){
-  const places=[...new Set([...now.deploys.map(d=>d.service),...now.alerts.map(a=>a.title.split(':')[0]),'cardnet','parcelnet',...(now.answer.services||[])])].filter(p=>!p.endsWith('-db')).sort();
-  const names={cardnet:'cardnet (outside card company)',parcelnet:'parcelnet (outside delivery company)'};
-  $('opts').innerHTML=[...places,NONE,UNSURE].map(p=>`<button data-p="${esc(p)}" aria-pressed="${p===guess}">${esc(names[p]||p)}</button>`).join('');
-  $('said').textContent=guess?`You said: ${guess}. Now see what the agent found.`:'';
+function setStep(i){step=i;const s=now.steps[i];if(map)map.look(s?s.asked.service:null);drawSteps();drawFinding()}
+function finish(){mode='done';step=now.steps.length;if(map){map.look(null);map.cause(now.answer.services||[])}drawSteps();drawFinding()}
+function begin(){mode='time';step=open=-1;if(map){map.cause([]);map.look(null)}setTime(0,true);drawSteps();drawFinding();before=performance.now()}
+function frame(t){
+  requestAnimationFrame(frame);
+  const dt=Math.min(100,t-before);before=t;if(!now||document.hidden)return;
+  if(mode==='time'){setTime(minute+dt/1000*13);if(minute>=112){mode='steps';wait=0;setStep(0)}}
+  else if(mode==='steps'){wait+=dt;if(wait>Math.min(900,15000/now.steps.length)){wait=0;if(step+1<now.steps.length)setStep(step+1);else finish()}}
 }
 
-function reveal(){
-  const a=now.answer,g=now.agent,p=now.prompt;
-  const mark=ok=>ok?'Right':'Wrong';
-  $('trio').innerHTML=`<div><h3>What really happened</h3><strong>${esc(verdict(a))}</strong><p>${esc(a.explanation)}</p>${guess?`<p><b>Your guess was ${rightPlaces(a).includes(guess)?'right':'wrong'}:</b> ${esc(guess)}</p>`:''}</div>`
-    +`<div class="${g.right?'':'miss'}"><h3>The agent</h3><strong>${mark(g.right)}: ${esc(verdict(g))}</strong><p>${esc(g.cause)}</p><p>Its confidence: ${esc(g.confidence)}.</p></div>`
-    +(p?`<div class="${p.right?'':'miss'}"><h3>One prompt, no tools</h3><strong>${mark(p.right)}</strong><p>${esc(p.cause)}</p></div>`:'<div><h3>One prompt, no tools</h3><strong>Right</strong><p>Its written answer was cut short in the saved log, but the scorer marked it right.</p></div>');
-  $('proof').innerHTML=g.evidence.map(e=>`<li>${esc(e.shows)} <code>${esc(e.ref)}</code></li>`).join('');
-  $('end').hidden=false;$('reveal').hidden=true;
-  if(map)map.cause(a.services||[]);
+function choose(i){
+  index=(i+cases.length)%cases.length;now=cases[index];
+  $('list').innerHTML=cases.map((c,j)=>`<button data-i="${j}" aria-pressed="${j===index}">${esc(c.reported)}</button>`).join('');
+  $('which').textContent=`Incident ${index+1} of ${cases.length}`;$('said').textContent=now.reported;
+  minute=0;drawChart();
+  if(still){open=-1;setTime(105,true);finish()}else begin();
 }
-
-function open(i){
-  now=cases[i];shown=3;guess=null;stop();
-  $('pick').innerHTML=cases.map((c,j)=>`<button data-i="${j}" aria-pressed="${j===i}" aria-label="Incident ${j+1}: ${esc(c.reported)}">${j+1}</button>`).join('');
-  $('which').textContent=`Incident ${i+1} of ${cases.length}. What people reported:`;
-  $('reported').textContent=now.reported;
-  $('ctitle').textContent=now.chart.title;
-  $('alerts').innerHTML=now.alerts.map(a=>`<li><time>${clock(a.at)}</time><span>${esc(a.title)}</span></li>`).join('');
-  $('deploys').innerHTML=now.deploys.map(d=>`<li><time>${clock(d.at)}</time><span>${esc(d.service)}: ${esc(d.summary)}</span></li>`).join('');
-  $('intro').textContent=`Each step also lights up the service it looked at on the map. It had ${now.logs.toLocaleString('en-US')} log lines to search and could look but not change anything. It took ${now.steps.length} steps.`;
-  $('end').hidden=true;$('reveal').hidden=false;
-  if(map){map.cause([]);map.look(null)}
-  drawChart();drawGuess();drawSteps();setTime(100,true);
-}
-
-$('pick').addEventListener('click',e=>{const b=e.target.closest('button');if(b){open(+b.dataset.i);$('pick').children[b.dataset.i].focus()}});
-$('opts').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;guess=b.dataset.p;drawGuess();[...$('opts').children].find(x=>x.dataset.p===guess).focus();if(!$('end').hidden)reveal()});
-$('next').addEventListener('click',()=>{shown++;drawSteps()});
-$('all').addEventListener('click',()=>{shown=now.steps.length;drawSteps()});
-$('reveal').addEventListener('click',reveal);
-$('play').addEventListener('click',()=>playing?stop():play());
-$('scrub').addEventListener('input',e=>{stop();setTime(+e.target.value)});
-fetch('data.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{cases=d;open(0);if(!matchMedia('(prefers-reduced-motion:reduce)').matches){setTime(48,true);play()}const ro=new ResizeObserver(()=>drawChart());ro.observe($('chart'))})
-  .catch(()=>{$('reported').textContent='The incidents could not be loaded. Try refreshing the page.'});
+$('list').addEventListener('click',e=>{const b=e.target.closest('button');if(b){const top=$('list').scrollTop;choose(+b.dataset.i);$('list').scrollTop=top;$('list').children[index].focus({preventScroll:true})}});
+$('prev').addEventListener('click',()=>choose(index-1));$('nextone').addEventListener('click',()=>choose(index+1));
+$('scrub').addEventListener('input',e=>{if(mode!=='done')finish();setTime(+e.target.value)});
+$('steps').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.i,top=$('steps').scrollTop;if(mode!=='done')finish();open=open===i?-1:i;step=open<0?now.steps.length:i;if(map)map.look(open<0?null:now.steps[i].asked.service);drawSteps();$('steps').scrollTop=top;$('steps').children[i].firstChild.focus({preventScroll:true})});
+fetch('data.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{cases=d;choose(8);const ro=new ResizeObserver(drawChart);ro.observe($('chart'));requestAnimationFrame(frame)})
+  .catch(()=>{$('find').innerHTML='<h2>The incidents could not be loaded</h2><p>Try refreshing the page.</p>'});
 }
 </script>
 </body>
