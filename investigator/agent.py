@@ -101,6 +101,7 @@ async def investigate(case: Path, run_dir: Path, baseline: bool = False) -> Inve
     store = CaseStore(case)
     run_dir.mkdir(parents=True, exist_ok=True)
     result = Investigation()
+    api_error = ""
     started = time.monotonic()
 
     with open(run_dir / "trace.jsonl", "w") as trace, tempfile.TemporaryDirectory() as workdir:
@@ -141,6 +142,8 @@ async def investigate(case: Path, run_dir: Path, baseline: bool = False) -> Inve
                            errors=message.errors, output=message.structured_output)
                     if message.is_error:
                         result.problems = message.errors or [message.result or "the run failed"]
+                        if message.subtype in ("success", "error_during_execution"):
+                            api_error = "; ".join(result.problems)
                     elif message.structured_output is None:
                         result.problems = ["the agent finished without a report"]
                     else:
@@ -157,6 +160,8 @@ async def investigate(case: Path, run_dir: Path, baseline: bool = False) -> Inve
 
     if result.outcome == "no_result":
         raise InvestigationError("Claude stopped before returning a result")
+    if api_error:  # no credit, a bad key or an outage says nothing about the agent, so never score it
+        raise InvestigationError(api_error)
     result.seconds = round(time.monotonic() - started, 1)
     summary = {**asdict(result), "report": result.report.model_dump(mode="json") if result.report else None}
     (run_dir / "result.json").write_text(json.dumps(summary, indent=2) + "\n")

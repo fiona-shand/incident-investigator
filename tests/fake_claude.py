@@ -14,7 +14,8 @@ REPORT_TOOL = "StructuredOutput"
 
 
 class FakeClaude:
-    def __init__(self, invented_ref: str | None = None, input_tokens: int = 100):
+    def __init__(self, invented_ref: str | None = None, input_tokens: int = 100, no_credit: bool = False):
+        self.no_credit = no_credit
         self.input_tokens = input_tokens
         self.invented_ref = invented_ref
         self.offered_tools: set[str] = set()
@@ -31,9 +32,9 @@ class FakeClaude:
             def do_GET(self):
                 self.reply_json({"data": []})
 
-            def reply_json(self, body):
+            def reply_json(self, body, status=200):
                 data = json.dumps(body).encode()
-                self.send_response(200)
+                self.send_response(status)
                 self.send_header("content-type", "application/json")
                 self.send_header("content-length", str(len(data)))
                 self.end_headers()
@@ -45,6 +46,10 @@ class FakeClaude:
                     return self.reply_json({})
                 if "count_tokens" in self.path:
                     return self.reply_json({"input_tokens": 100})
+                if fake.no_credit:
+                    return self.reply_json({"type": "error", "error": {
+                        "type": "invalid_request_error",
+                        "message": "Your credit balance is too low to access the Anthropic API."}}, status=400)
                 blocks = fake.next_blocks(body)
                 if not body.get("stream"):
                     return self.reply_json(fake.message(body, blocks))

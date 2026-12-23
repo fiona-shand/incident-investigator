@@ -50,7 +50,7 @@ def write_report(scores: list[Score], about: dict) -> str:
         "# Eval results",
         f"{about['date']} · {about['set']} · model `{about['model']}` · commit `{about['commit']}` · "
         f"total cost ${sum(s.cost_usd for s in scores):.2f} (SDK estimate)"
-        + ("" if about["finished"] else "\n\n**Stopped early** at the spending limit, so this is a partial result."),
+        + (f"\n\n**Partial result.** The eval stopped early because {about['stopped']}" if about["stopped"] else ""),
         table(overall, ["", "Correct", "Likely range", "Cases always right", "Wrong but highly confident",
                         "Runs with bad citations", "Cost per run", "Time per run"]),
         "The likely range is a 95% interval. With this few cases, small differences can be luck.",
@@ -64,16 +64,20 @@ def commit() -> str:
     return (git("rev-parse", "--short", "HEAD") or "none") + changed
 
 
-async def run(cases: list[str], modes: list[str], repeats: int, max_usd: float, out: Path) -> tuple[list[Score], bool]:
+async def run(cases: list[str], modes: list[str], repeats: int, max_usd: float, out: Path) -> tuple[list[Score], str]:
+    """Returns the scores, and why it stopped early if it did."""
     scores, spent = [], 0.0
     for case in cases:
         answer = json.loads((ROOT / "answers" / f"{case}.json").read_text())
         for mode in modes:
             for attempt in range(1, repeats + 1):
                 if spent >= max_usd:
-                    return scores, False
-                result = await investigate(ROOT / "cases" / case, out / "runs" / f"{case}-{mode}-{attempt}",
-                                           baseline=mode == "baseline")
+                    return scores, "it reached the spending limit"
+                try:
+                    result = await investigate(ROOT / "cases" / case, out / "runs" / f"{case}-{mode}-{attempt}",
+                                               baseline=mode == "baseline")
+                except (InvestigationError, ClaudeSDKError) as error:
+                    return scores, f"Claude could not be reached: {error}"
                 record = {**asdict(result), "report": result.report.model_dump(mode="json") if result.report else None}
                 scored = score(case, mode, record, answer)
                 scores.append(scored)
@@ -82,7 +86,7 @@ async def run(cases: list[str], modes: list[str], repeats: int, max_usd: float, 
                       f"  (${scored.cost_usd:.3f}, {scored.seconds:.0f}s, ${spent:.2f} so far)", flush=True)
                 if result.report is None:
                     print(f"  {'; '.join(result.problems)}", flush=True)
-    return scores, True
+    return scores, ""
 
 
 def main() -> None:
@@ -110,12 +114,9 @@ def main() -> None:
              "set": "chosen cases" if args.cases else f"{args.set} cases",
              "model": os.environ.get("INVESTIGATOR_MODEL", "claude-sonnet-5-6")}
     print(f"{len(cases) * len(modes) * args.repeats} runs, stopping at about ${args.max_usd:.2f}")
-    try:
-        scores, about["finished"] = asyncio.run(run(cases, modes, args.repeats, args.max_usd, out))
-    except (InvestigationError, ClaudeSDKError) as error:
-        sys.exit(f"Eval stopped: {error}")
+    scores, about["stopped"] = asyncio.run(run(cases, modes, args.repeats, args.max_usd, out))
     if not scores:
-        sys.exit("Nothing ran: the spending limit is zero.")
+        sys.exit(f"No scores: {about['stopped']}")
 
     report = write_report(scores, about)
     (out / "results.md").write_text(report)
@@ -126,6 +127,8 @@ def main() -> None:
         for name in ("results.md", "results.json"):
             (kept / f"{args.save}{Path(name).suffix}").write_text((out / name).read_text())
     print(f"\n{report}\nEvery run is in {out}")
+    if about["stopped"]:
+        sys.exit(1)
 
 
 if __name__ == "__main__":

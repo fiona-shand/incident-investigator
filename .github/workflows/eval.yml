@@ -41,7 +41,15 @@ jobs:
           if [ "$CASES" = "one case" ]; then set -- --cases case-01; else set --; fi
           .venv/bin/python -m evals "$@" --max-usd "$MAX_USD"
       - name: Show the results table
-        run: cat runs/eval-*/results.md >> "$GITHUB_STEP_SUMMARY"
+        if: always()
+        run: cat runs/eval-*/results.md >> "$GITHUB_STEP_SUMMARY" || echo "No results"
+      - name: Print what the agent did, step by step
+        if: always()
+        run: |
+          for trace in runs/eval-*/runs/*/trace.jsonl; do
+            echo "== $trace"
+            cut -c1-1500 "$trace" || true
+          done
       - name: Keep every run, so misses can be read
         if: always()
         uses: actions/upload-artifact@v4

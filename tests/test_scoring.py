@@ -56,8 +56,8 @@ def test_summary_counts_cases_that_are_right_every_time():
     assert (totals["correct"], totals["runs"]) == (3, 4)
     assert (totals["always_right"], totals["cases"]) == (1, 2)
     assert totals["runs_with_bad_citations"] == 1
-    about = {"date": "d", "set": "s", "model": "m", "commit": "c", "finished": False}
-    assert "Stopped early" in write_report(scores, about) and "3 of 4" in write_report(scores, about)
+    about = {"date": "d", "set": "s", "model": "m", "commit": "c", "stopped": "it broke"}
+    assert "Partial result" in write_report(scores, about) and "3 of 4" in write_report(scores, about)
 
 
 def test_a_small_perfect_score_still_has_a_wide_range():
@@ -92,3 +92,13 @@ def test_the_eval_command_runs_and_can_mark_answers_wrong(monkeypatch):
     assert {(s["case"], s["mode"]): s["correct"] for s in scores} == {
         ("case-01", "agent"): True, ("case-01", "baseline"): True,
         ("case-09", "agent"): False, ("case-09", "baseline"): False}
+
+
+def test_an_account_problem_is_never_scored_as_a_wrong_answer(monkeypatch):
+    with FakeClaude(no_credit=True) as fake:
+        monkeypatch.setenv("ANTHROPIC_BASE_URL", fake.url)
+        monkeypatch.setenv("ANTHROPIC_API_KEY", "fake-key-for-tests")
+        done = subprocess.run([sys.executable, "-m", "evals", "--cases", "case-01"], cwd=ROOT,
+                              capture_output=True, text=True, timeout=120)
+    assert done.returncode == 1
+    assert "WRONG" not in done.stdout and "redit balance is too low" in done.stderr
