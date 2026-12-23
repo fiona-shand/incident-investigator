@@ -20,7 +20,7 @@ jobs:
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
-      - run: mkdir site && cp demo/index.html demo/data.json site/
+      - run: mkdir site && cp -r demo/*.html demo/*.css demo/*.js demo/*.json demo/vendor site/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

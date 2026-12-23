@@ -1,0 +1,692 @@
+{
+ "runs": [
+  {
+   "id": "first-score",
+   "title": "Small cases",
+   "about": "Ten short incidents, once each, Claude Sonnet 5.6",
+   "cases": [
+    {
+     "id": "case-01",
+     "agent": {
+      "right": 1,
+      "of": 1,
+      "why": ""
+     },
+     "prompt": {
+      "right": 1,
+      "of": 1,
+      "why": ""
+     }
+    },
+    {
+     "id": "case-02",
+     "agent": {
+      "right": 1,
+      "of": 1,
+      "why": ""
+     },
+     "prompt": {
+      "right": 1,
+      "of": 1,
+      "why": ""
+     }
+    },
+    {
+     "id": "case-03",
+     "agent": {
+      "right": 1,
+      "of": 1,
+      "why": ""
+     },
+     "prompt": {
+      "right": 1,
+      "of": 1,
+      "why": ""
+     }
+    },
+    {
+     "id": "case-04",
+     "agent": {
+      "right": 1,
+      "of": 1,
+      "why": ""
+     },
+     "prompt": {
+      "right": 1,
+      "of": 1,
+      "why": ""
+     }
+    },
+    {
+     "id": "case-05",
+     "agent": {
+      "right": 1,
+      "of": 1,
+      "why": ""
+     },
+     "prompt": {
+      "right": 1,
+      "of": 1,
+      "why": ""
+     }
+    },
+    {
+     "id": "case-06",
+     "agent": {
+      "right": 1,
+      "of": 1,
+      "why": ""
+     },
+     "prompt": {
+      "right": 1,
+      "of": 1,
+      "why": ""
+     }
+    },
+    {
+     "id": "case-07",
+     "agent": {
+      "right": 1,
+      "of": 1,
+      "why": ""
+     },
+     "prompt": {
+      "right": 1,
+      "of": 1,
+      "why": ""
+     }
+    },
+    {
+     "id": "case-08",
+     "agent": {
+      "right": 1,
+      "of": 1,
+      "why": ""
+     },
+     "prompt": {
+      "right": 1,
+      "of": 1,
+      "why": ""
+     }
+    },
+    {
+     "id": "case-09",
+     "agent": {
+      "right": 1,
+      "of": 1,
+      "why": ""
+     },
+     "prompt": {
+      "right": 1,
+      "of": 1,
+      "why": ""
+     }
+    },
+    {
+     "id": "case-10",
+     "agent": {
+      "right": 1,
+      "of": 1,
+      "why": ""
+     },
+     "prompt": {
+      "right": 1,
+      "of": 1,
+      "why": ""
+     }
+    }
+   ],
+   "agent": {
+    "right": 10,
+    "of": 10,
+    "low": 0.722,
+    "high": 1
+   },
+   "prompt": {
+    "right": 10,
+    "of": 10,
+    "low": 0.722,
+    "high": 1
+   }
+  },
+  {
+   "id": "hard-run-1",
+   "title": "Hard cases, first try",
+   "about": "Twelve long incidents, three times each, Claude Haiku 5.5",
+   "cases": [
+    {
+     "id": "hard-01",
+     "agent": {
+      "right": 3,
+      "of": 3,
+      "why": ""
+     },
+     "prompt": {
+      "right": 3,
+      "of": 3,
+      "why": ""
+     }
+    },
+    {
+     "id": "hard-02",
+     "agent": {
+      "right": 1,
+      "of": 3,
+      "why": "no report"
+     },
+     "prompt": {
+      "right": 1,
+      "of": 3,
+      "why": "no report"
+     }
+    },
+    {
+     "id": "hard-03",
+     "agent": {
+      "right": 1,
+      "of": 3,
+      "why": "said bad_deploy, expected missing_index"
+     },
+     "prompt": {
+      "right": 3,
+      "of": 3,
+      "why": ""
+     }
+    },
+    {
+     "id": "hard-04",
+     "agent": {
+      "right": 3,
+      "of": 3,
+      "why": ""
+     },
+     "prompt": {
+      "right": 3,
+      "of": 3,
+      "why": ""
+     }
+    },
+    {
+     "id": "hard-05",
+     "agent": {
+      "right": 2,
+      "of": 3,
+      "why": "no report"
+     },
+     "prompt": {
+      "right": 2,
+      "of": 3,
+      "why": "said not_enough_evidence, expected cause_found"
+     }
+    },
+    {
+     "id": "hard-06",
+     "agent": {
+      "right": 2,
+      "of": 3,
+      "why": "no report"
+     },
+     "prompt": {
+      "right": 3,
+      "of": 3,
+      "why": ""
+     }
+    },
+    {
+     "id": "hard-07",
+     "agent": {
+      "right": 2,
+      "of": 3,
+      "why": "said bad_deploy, expected retry_storm"
+     },
+     "prompt": {
+      "right": 3,
+      "of": 3,
+      "why": ""
+     }
+    },
+    {
+     "id": "hard-08",
+     "agent": {
+      "right": 3,
+      "of": 3,
+      "why": ""
+     },
+     "prompt": {
+      "right": 3,
+      "of": 3,
+      "why": ""
+     }
+    },
+    {
+     "id": "hard-09",
+     "agent": {
+      "right": 3,
+      "of": 3,
+      "why": ""
+     },
+     "prompt": {
+      "right": 2,
+      "of": 3,
+      "why": "no report"
+     }
+    },
+    {
+     "id": "hard-10",
+     "agent": {
+      "right": 2,
+      "of": 3,
+      "why": "said not_enough_evidence, expected no_fault"
+     },
+     "prompt": {
+      "right": 1,
+      "of": 3,
+      "why": "said cause_found, expected no_fault; said not_enough_evidence, expected no_fault"
+     }
+    },
+    {
+     "id": "hard-11",
+     "agent": {
+      "right": 2,
+      "of": 3,
+      "why": "said cause_found, expected not_enough_evidence"
+     },
+     "prompt": {
+      "right": 3,
+      "of": 3,
+      "why": ""
+     }
+    },
+    {
+     "id": "hard-12",
+     "agent": {
+      "right": 3,
+      "of": 3,
+      "why": ""
+     },
+     "prompt": {
+      "right": 3,
+      "of": 3,
+      "why": ""
+     }
+    }
+   ],
+   "agent": {
+    "right": 27,
+    "of": 36,
+    "low": 0.589,
+    "high": 0.862
+   },
+   "prompt": {
+    "right": 30,
+    "of": 36,
+    "low": 0.681,
+    "high": 0.921
+   }
+  },
+  {
+   "id": "hard-run-2",
+   "title": "Hard cases, test fixed",
+   "about": "Same incidents, after fixing two faults in the test",
+   "cases": [
+    {
+     "id": "hard-01",
+     "agent": {
+      "right": 3,
+      "of": 3,
+      "why": ""
+     },
+     "prompt": {
+      "right": 2,
+      "of": 3,
+      "why": "said other, expected bad_deploy"
+     }
+    },
+    {
+     "id": "hard-02",
+     "agent": {
+      "right": 3,
+      "of": 3,
+      "why": ""
+     },
+     "prompt": {
+      "right": 3,
+      "of": 3,
+      "why": ""
+     }
+    },
+    {
+     "id": "hard-03",
+     "agent": {
+      "right": 1,
+      "of": 3,
+      "why": "said bad_deploy, expected missing_index"
+     },
+     "prompt": {
+      "right": 3,
+      "of": 3,
+      "why": ""
+     }
+    },
+    {
+     "id": "hard-04",
+     "agent": {
+      "right": 3,
+      "of": 3,
+      "why": ""
+     },
+     "prompt": {
+      "right": 3,
+      "of": 3,
+      "why": ""
+     }
+    },
+    {
+     "id": "hard-05",
+     "agent": {
+      "right": 3,
+      "of": 3,
+      "why": ""
+     },
+     "prompt": {
+      "right": 3,
+      "of": 3,
+      "why": ""
+     }
+    },
+    {
+     "id": "hard-06",
+     "agent": {
+      "right": 3,
+      "of": 3,
+      "why": ""
+     },
+     "prompt": {
+      "right": 3,
+      "of": 3,
+      "why": ""
+     }
+    },
+    {
+     "id": "hard-07",
+     "agent": {
+      "right": 3,
+      "of": 3,
+      "why": ""
+     },
+     "prompt": {
+      "right": 2,
+      "of": 3,
+      "why": "said config_limit, expected retry_storm"
+     }
+    },
+    {
+     "id": "hard-08",
+     "agent": {
+      "right": 3,
+      "of": 3,
+      "why": ""
+     },
+     "prompt": {
+      "right": 3,
+      "of": 3,
+      "why": ""
+     }
+    },
+    {
+     "id": "hard-09",
+     "agent": {
+      "right": 3,
+      "of": 3,
+      "why": ""
+     },
+     "prompt": {
+      "right": 3,
+      "of": 3,
+      "why": ""
+     }
+    },
+    {
+     "id": "hard-10",
+     "agent": {
+      "right": 3,
+      "of": 3,
+      "why": ""
+     },
+     "prompt": {
+      "right": 2,
+      "of": 3,
+      "why": "said not_enough_evidence, expected no_fault"
+     }
+    },
+    {
+     "id": "hard-11",
+     "agent": {
+      "right": 3,
+      "of": 3,
+      "why": ""
+     },
+     "prompt": {
+      "right": 3,
+      "of": 3,
+      "why": ""
+     }
+    },
+    {
+     "id": "hard-12",
+     "agent": {
+      "right": 3,
+      "of": 3,
+      "why": ""
+     },
+     "prompt": {
+      "right": 3,
+      "of": 3,
+      "why": ""
+     }
+    }
+   ],
+   "agent": {
+    "right": 34,
+    "of": 36,
+    "low": 0.819,
+    "high": 0.985
+   },
+   "prompt": {
+    "right": 33,
+    "of": 36,
+    "low": 0.782,
+    "high": 0.971
+   }
+  },
+  {
+   "id": "hard-run-3-no-counts",
+   "title": "Without the error summary",
+   "about": "Same incidents, with a summary taken away from both",
+   "cases": [
+    {
+     "id": "hard-01",
+     "agent": {
+      "right": 3,
+      "of": 3,
+      "why": ""
+     },
+     "prompt": {
+      "right": 3,
+      "of": 3,
+      "why": ""
+     }
+    },
+    {
+     "id": "hard-02",
+     "agent": {
+      "right": 3,
+      "of": 3,
+      "why": ""
+     },
+     "prompt": {
+      "right": 3,
+      "of": 3,
+      "why": ""
+     }
+    },
+    {
+     "id": "hard-03",
+     "agent": {
+      "right": 2,
+      "of": 3,
+      "why": "said bad_deploy, expected missing_index"
+     },
+     "prompt": {
+      "right": 3,
+      "of": 3,
+      "why": ""
+     }
+    },
+    {
+     "id": "hard-04",
+     "agent": {
+      "right": 3,
+      "of": 3,
+      "why": ""
+     },
+     "prompt": {
+      "right": 3,
+      "of": 3,
+      "why": ""
+     }
+    },
+    {
+     "id": "hard-05",
+     "agent": {
+      "right": 3,
+      "of": 3,
+      "why": ""
+     },
+     "prompt": {
+      "right": 3,
+      "of": 3,
+      "why": ""
+     }
+    },
+    {
+     "id": "hard-06",
+     "agent": {
+      "right": 3,
+      "of": 3,
+      "why": ""
+     },
+     "prompt": {
+      "right": 3,
+      "of": 3,
+      "why": ""
+     }
+    },
+    {
+     "id": "hard-07",
+     "agent": {
+      "right": 3,
+      "of": 3,
+      "why": ""
+     },
+     "prompt": {
+      "right": 3,
+      "of": 3,
+      "why": ""
+     }
+    },
+    {
+     "id": "hard-08",
+     "agent": {
+      "right": 3,
+      "of": 3,
+      "why": ""
+     },
+     "prompt": {
+      "right": 3,
+      "of": 3,
+      "why": ""
+     }
+    },
+    {
+     "id": "hard-09",
+     "agent": {
+      "right": 3,
+      "of": 3,
+      "why": ""
+     },
+     "prompt": {
+      "right": 1,
+      "of": 3,
+      "why": "said other, expected bad_deploy"
+     }
+    },
+    {
+     "id": "hard-10",
+     "agent": {
+      "right": 0,
+      "of": 3,
+      "why": "said not_enough_evidence, expected no_fault"
+     },
+     "prompt": {
+      "right": 2,
+      "of": 3,
+      "why": "said not_enough_evidence, expected no_fault"
+     }
+    },
+    {
+     "id": "hard-11",
+     "agent": {
+      "right": 3,
+      "of": 3,
+      "why": ""
+     },
+     "prompt": {
+      "right": 3,
+      "of": 3,
+      "why": ""
+     }
+    },
+    {
+     "id": "hard-12",
+     "agent": {
+      "right": 3,
+      "of": 3,
+      "why": ""
+     },
+     "prompt": {
+      "right": 3,
+      "of": 3,
+      "why": ""
+     }
+    }
+   ],
+   "agent": {
+    "right": 32,
+    "of": 36,
+    "low": 0.747,
+    "high": 0.956
+   },
+   "prompt": {
+    "right": 33,
+    "of": 36,
+    "low": 0.782,
+    "high": 0.971
+   }
+  }
+ ],
+ "reported": {
+  "hard-01": "Some customers can't check out. Others are fine.",
+  "hard-02": "The shop got slow and flaky in the evening.",
+  "hard-03": "People say their account page takes forever.",
+  "hard-04": "Nobody can place an order.",
+  "hard-05": "Checkout hangs, and sometimes fails.",
+  "hard-06": "Every so often the account page breaks for a minute, then comes back.",
+  "hard-07": "Product pages and checkout are failing.",
+  "hard-08": "Orders stopped going through.",
+  "hard-09": "Customers can't complete checkout.",
+  "hard-10": "An alert went off about traffic. Is anything wrong?",
+  "hard-11": "Product pages and checkout are failing for lots of people.",
+  "hard-12": "Checkout errors are climbing."
+ }
+}

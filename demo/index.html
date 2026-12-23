@@ -4,44 +4,56 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Incident investigator demo</title>
-<meta name="claude:search" content="Interactive demo that replays an AI agent investigating twelve broken-software incidents in a pretend online shop. Pick an incident, look at the two-hour chart, guess the cause, step through what the agent checked, then compare its answer with the right one. Navy and magenta, with timeline charts. Also: root cause analysis game, AI eval demo, incident response simulator.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700&family=Red+Hat+Text:wght@400;600&display=swap">
-<style>
-:root{color-scheme:light dark;--navy:light-dark(#0b1f4b,#070f26);--bg:light-dark(#fff,#0d1733);--panel:light-dark(#fff,#14204a);--ink:light-dark(#0b1f4b,#eef2ff);--soft:light-dark(#4b5a80,#a9b5da);--line:light-dark(#d5dbea,#2b3a6e);--hot:light-dark(#e0115f,#ff5c98);--wash:light-dark(#f1f4fb,#1a2857);--onhot:light-dark(#fff,#230014)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Red Hat Display",system-ui,sans-serif;line-height:1.08;margin:0;text-wrap:balance}
-h1{font-size:clamp(32px,5.4vw,52px)}h2{font-size:clamp(24px,3.4vw,34px)}h3{font-size:19px;margin-bottom:6px}
-p{margin:0;max-width:68ch}a{color:inherit}ul,ol{margin:0;padding:0;list-style:none}
-.band{padding-block:clamp(28px,4vw,56px);padding-inline:max(5vw,16px)}.in{max-width:1180px;margin:auto;display:grid;gap:22px}
-button{font:600 16px/1.3 "Red Hat Text",system-ui,sans-serif;min-height:44px;padding:10px 18px;border-radius:8px;border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer}
-button:hover{border-color:var(--ink)}button:focus-visible,a:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
-button.go{background:var(--hot);border-color:var(--hot);color:var(--onhot)}
-.scroll{overflow-x:auto}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-</style>
+<meta name="claude:search" content="Interactive demo that replays an AI agent investigating twelve broken-software incidents in a pretend online shop. A glowing 3D map of the shop's services shows trouble spreading over two hours. Guess the cause, step through what the agent checked, then compare its answer with the right one. Links to a page on how it was tested. Also: root cause analysis game, incident response simulator, AI eval portfolio.">
+<meta name="description" content="Watch an AI agent investigate broken software, guess the cause yourself, and see how it was tested.">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 <style>
-.top{background:var(--navy);color:#fff;color-scheme:dark}
-.top p{color:#c9d4f5}
 #pick{display:flex;gap:8px;padding-bottom:6px}
-#pick button{flex:none;width:44px;padding:0;background:transparent;color:#fff;border-color:#4a5e9c}
+#pick button{flex:none;width:44px;padding:0}
 #pick button[aria-pressed=true]{background:#fff;color:#0b1f4b;border-color:#fff}
+.hero{display:grid;gap:22px 40px}
+@media(min-width:960px){.hero{grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:center}}
+.lead{display:grid;gap:20px;align-content:center}
+#map{position:relative;height:clamp(430px,62vw,560px);touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none}
+#map canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+#tags{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+#tags span{position:absolute;left:0;top:0;font-size:13px;line-height:1.2;font-weight:600;color:#dbe4ff;white-space:nowrap;text-shadow:0 1px 5px #070f26,0 0 3px #070f26}
+#tags .out{color:#8fa3dd;font-weight:400}#tags .hot{color:#ffb3cf}#tags .look{color:#230014;background:#fff;text-shadow:none;border-radius:4px;padding:1px 6px}
+.time{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px;align-items:center}
+#clock{font:700 24px/1 "Red Hat Display",system-ui,sans-serif;font-variant-numeric:tabular-nums;min-width:3.1em;text-align:right}
+#scrub{width:100%;height:44px;accent-color:#ff5c98;margin:0}
+#now{min-height:3.1em}
 blockquote{margin:0;font:700 clamp(20px,2.8vw,28px)/1.2 "Red Hat Display",system-ui,sans-serif}
-.top svg{display:block;width:100%;height:250px;overflow:visible}
+#chart{display:block;width:100%;height:190px;overflow:visible}
 .key{display:flex;flex-wrap:wrap;gap:4px 20px;font-size:14px;color:#c9d4f5}
 .key i{display:inline-block;width:12px;height:12px;margin-right:7px;vertical-align:-1px}
 </style>
-<header class="band top"><div class="in">
-  <h1>Can an AI find what broke?</h1>
-  <p>I set up twelve incidents in a pretend online shop, then asked an AI agent to explain each one. Pick an incident, make your own guess, then watch what it did. These are replays of real runs, including the ones it got wrong.</p>
-  <div class="scroll" id="pick" role="group" aria-label="Choose an incident"></div>
-  <div><p id="which"></p><blockquote id="reported"></blockquote></div>
+<header class="band dark"><div class="in">
+  <nav aria-label="Main"><a href="https://www.linkedin.com/in/fiona-shand">Fiona Shand</a><a href="index.html" aria-current="page">Demo</a><a href="results.html">How I tested it</a><a href="https://github.com/fiona-shand/incident-investigator">Code</a></nav>
+  <div class="hero">
+    <div class="lead">
+      <h1>Can an AI find what broke?</h1>
+      <p>When software fails, the loudest alarm often isn't the cause. I built an AI agent that investigates like an engineer would, then tested whether it was worth building. Pick an incident and watch.</p>
+      <div class="scroll" id="pick" role="group" aria-label="Choose an incident"></div>
+      <div><p id="which"></p><blockquote id="reported"></blockquote></div>
+    </div>
+    <div>
+      <div id="map"><div id="tags"></div></div>
+      <p id="nomap" hidden>The 3D map needs WebGL, which this browser doesn't offer. Everything else works.</p>
+      <div class="time"><button class="go" id="play">Play</button><input type="range" id="scrub" min="0" max="119" value="100" aria-label="Time in the two-hour incident"><span id="clock"></span></div>
+      <p id="now"></p>
+    </div>
+  </div>
   <div><p id="ctitle"></p><svg id="chart" role="img"></svg>
   <div class="key"><span><i style="background:#ff5c98"></i>What customers felt</span><span><i style="background:#8fa3dd;width:3px"></i>A new release went out</span><span><i style="background:#fff;border-radius:50%"></i>An alarm went off</span></div></div>
 </div></header>
+<section class="band" style="padding-bottom:0"><div class="in facts">
+  <div><strong>34 of 36</strong>The agent's best score on twelve hard incidents, run three times each.</div>
+  <div><strong>It tied</strong>One good prompt with no tools got 33. The rules were set first, so that's the result. <a href="results.html">See how I tested it</a></div>
+  <div><strong>Half a cent</strong>Cost of each run. The agent can only read, and code checks that its evidence is real.</div>
+</div></section>
 
 <style>
 .clues{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:28px}
@@ -53,7 +65,7 @@ blockquote{margin:0;font:700 clamp(20px,2.8vw,28px)/1.2 "Red Hat Display",system
 </style>
 <main>
 <section class="band"><div class="in">
-  <h2>Your turn: where is the problem?</h2>
+  <h2>Your turn: where did it start?</h2>
   <p>This is what an engineer would see first. Most of these releases are harmless, and an alarm shows where it hurts, not always what caused it.</p>
   <div class="clues"><div><h3>Alarms</h3><ul id="alerts"></ul></div><div><h3>Releases</h3><ul id="deploys"></ul></div></div>
   <div id="opts" role="group" aria-label="Your guess"></div>
@@ -95,25 +107,16 @@ code{font-size:13px;color:var(--soft);overflow-wrap:anywhere}
   </div>
 </div></section>
 
-<style>
-.score{background:var(--navy);color:#fff}.score p{color:#c9d4f5}
-.bars{display:grid;gap:14px;max-width:820px}
-.bars div div{height:34px;border-radius:4px;background:#8fa3dd;color:#070f26;font-weight:600;padding:5px 12px;white-space:nowrap}
-.bars div:first-child div{background:#ff5c98}
-.links{display:flex;flex-wrap:wrap;gap:10px 24px}
-</style>
-<section class="band score"><div class="in">
-  <h2>Was the agent worth building? Not yet proven</h2>
-  <p>I also gave one well-written prompt the same evidence, with no tools. Over the twelve incidents, three runs each, in the best setup:</p>
-  <div class="bars"><div>Agent with tools<div style="width:94.4%">34 of 36 right</div></div><div>One good prompt<div style="width:91.7%">33 of 36 right</div></div></div>
-  <p>One run apart is luck. The rules, written before the run, say a tie means using the simpler option, which is the prompt.</p>
-  <p>I guessed why they tied: code had counted the errors for them. I took that away from both, and the scores barely moved, 32 and 33, so I was wrong. The replays above are from that run, using the agent's first try at each incident.</p>
-  <p>The incidents are simulated, and were written by the same people who built the agent. The model was Claude Haiku 5.5, at about half a cent a run.</p>
-  <p class="links"><a href="https://github.com/fiona-shand/incident-investigator">Code and every result</a><a href="https://github.com/fiona-shand/incident-investigator/blob/main/docs/eval-decisions.md">The rules and predictions</a></p>
-  <p>By Fiona Shand, built with Claude's help.</p>
+<section class="band dark"><div class="in">
+  <h2>So was it worth building?</h2>
+  <p>On these incidents, not yet proven: one good prompt did just as well. Finding that out, and being able to show it, was the point of the project.</p>
+  <div class="links"><a class="btn go" href="results.html">How I tested it</a><a class="btn" href="https://github.com/fiona-shand/incident-investigator">Read the code</a><a class="btn" href="https://www.linkedin.com/in/fiona-shand">Get in touch on LinkedIn</a></div>
+  <p>The incidents are simulated. The replays are the agent's first try at each one, from a run where it got 10 of these 12 right. Built by Fiona Shand with Claude's help.</p>
 </div></section>
 </main>
 
+<script src="vendor/three-0.149.0.min.js"></script>
+<script src="map.js"></script>
 <script>
 {
 const $=id=>document.getElementById(id);
@@ -122,7 +125,9 @@ const clock=m=>{const t=17*60+Math.floor(m);return Math.floor(t/60)+':'+String(t
 const plain={failure_rate:'share of requests failing',rejection_rate:'share of requests refused',p95_ms:'slowest response times',request_count:'number of requests',memory_mb:'memory use',disk_used_pct:'disk use',db_connections_in_use:'database connections in use',db_connections_limit:'database connection limit'};
 const kinds={bad_deploy:'a bad release',config_limit:'a limit set too low',missing_index:'a missing database index',expired_credential:'an expired password or key',external_provider:'an outside company’s service',memory_leak:'a memory leak',retry_storm:'too many retries',disk_full:'a full disk',traffic_spike:'a traffic spike',other:'something else'};
 const NONE='Nothing is wrong',UNSURE='Can’t tell from this';
-let cases=[],now,shown,guess;
+let cases=[],now,shown,guess,minute=100,playing=false,before=0;
+const map=makeMap($('map'),$('tags'));
+if(!map){$('map').hidden=true;$('nomap').hidden=false}
 
 const verdict=r=>r.status==='no_fault'?NONE:r.status==='not_enough_evidence'?'Not enough evidence to say':`${r.service||r.services[0]}: ${kinds[r.category]}`;
 const rightPlaces=a=>a.status==='no_fault'?[NONE]:a.status==='not_enough_evidence'?[UNSURE]:a.services;
@@ -130,18 +135,37 @@ const rightPlaces=a=>a.status==='no_fault'?[NONE]:a.status==='not_enough_evidenc
 function line(values,w,h,max){const x=i=>values.length<2?0:i/(values.length-1)*w;return values.map((v,i)=>`${i?'L':'M'}${x(i).toFixed(1)} ${(h-(v||0)/max*h).toFixed(1)}`).join('')}
 
 function drawChart(){
-  const svg=$('chart'),w=svg.clientWidth,left=52,h=200,iw=w-left-6,c=now.chart,max=Math.max(...c.values,c.metric==='failure_rate'?.1:0)*1.08||1;
+  const svg=$('chart'),w=svg.clientWidth,left=60,h=140,iw=w-left-6,c=now.chart,max=Math.max(...c.values,c.metric==='failure_rate'?.1:0)*1.08||1;
   const smooth=c.values.map((_,i)=>{const s=c.values.slice(Math.max(0,i-2),i+3);return s.reduce((a,b)=>a+b,0)/s.length});
   const x=m=>left+m/120*iw,fmt=v=>c.metric==='failure_rate'?Math.round(v*100)+'%':c.metric==='p95_ms'?Math.round(v)+' ms':Math.round(v);
   const path=line(smooth,iw,h,max);
-  svg.setAttribute('viewBox',`0 0 ${w} 250`);
+  svg.setAttribute('viewBox',`0 0 ${w} 190`);
   svg.setAttribute('aria-label',`${c.title} over two hours, with ${now.deploys.length} releases and ${now.alerts.length} alarms marked`);
   svg.innerHTML=[0,.5,1].map(f=>`<line x1="${left}" x2="${w-6}" y1="${14+h-f*h}" y2="${14+h-f*h}" stroke="#2c4180"/><text x="0" y="${19+h-f*h}" fill="#c9d4f5" font-size="13">${fmt(f*max)}</text>`).join('')
     +now.deploys.map(d=>`<line x1="${x(d.at)}" x2="${x(d.at)}" y1="14" y2="${14+h}" stroke="#8fa3dd" stroke-width="2" opacity=".75"><title>${esc(clock(d.at)+' '+d.service+': '+d.summary)}</title></line>`).join('')
     +`<g transform="translate(${left} 14)"><path d="${path}L${iw} ${h}L0 ${h}Z" fill="#ff5c98" opacity=".28"/><path d="${path}" fill="none" stroke="#ff5c98" stroke-width="3" stroke-linejoin="round"/></g>`
     +now.alerts.map(a=>`<circle cx="${x(a.at)}" cy="14" r="5" fill="#fff"><title>${esc(clock(a.at)+' '+a.title)}</title></circle>`).join('')
-    +[0,30,60,90,120].map(m=>`<text x="${x(m)}" y="240" fill="#c9d4f5" font-size="13" text-anchor="${m===120?'end':m?'middle':'start'}">${clock(m)}</text>`).join('');
+    +[0,30,60,90,120].map(m=>`<text x="${x(m)}" y="180" fill="#c9d4f5" font-size="13" text-anchor="${m===120?'end':m?'middle':'start'}">${clock(m)}</text>`).join('')
+    +`<line id="head" y1="6" y2="${14+h}" stroke="#fff" stroke-width="2"/>`;
+  chartX=x;moveHead();
 }
+let chartX=()=>0;
+function moveHead(){const l=$('head');if(l){l.setAttribute('x1',chartX(minute));l.setAttribute('x2',chartX(minute))}}
+
+function setTime(m,quiet){
+  const old=minute;minute=Math.max(0,Math.min(119,m));
+  $('scrub').value=minute;$('clock').textContent=clock(minute);moveHead();
+  if(map){map.show(now.heat,minute);if(!quiet)now.deploys.forEach(d=>{if(d.at>old&&d.at<=minute)map.release(d.service)})}
+  const recent=[...now.deploys.map(d=>[d.at,`${d.service} was updated: ${d.summary}`]),...now.alerts.map(a=>[a.at,`Alarm: ${a.title}`])].filter(e=>e[0]<=minute).sort((a,b)=>b[0]-a[0])[0];
+  $('now').textContent=recent?`${clock(recent[0])}  ${recent[1]}`:'A normal evening so far.';
+}
+function tick(t){
+  if(!playing)return;
+  setTime(minute+Math.min(100,t-before)/1000*8);before=t;
+  if(minute>=119)stop();else requestAnimationFrame(tick);
+}
+function stop(){playing=false;$('play').textContent='Play'}
+function play(){if(minute>=118)setTime(0,true);playing=true;$('play').textContent='Pause';before=performance.now();requestAnimationFrame(tick)}
 
 function stepTitle({tool,asked}){
   const span=asked.start||asked.end?`, ${asked.start?asked.start.slice(11,16):'17:00'} to ${asked.end?asked.end.slice(11,16):'19:00'}`:'';
@@ -177,6 +201,7 @@ function drawSteps(){
   $('count').textContent=`${shown} of ${n} steps`;
   $('next').disabled=$('all').disabled=shown>=n;
   $('next').textContent=shown>=n?'That’s every step':'Next step';
+  const step=now.steps[shown-1];if(map)map.look(step.asked.service);
 }
 
 function drawGuess(){
@@ -194,19 +219,21 @@ function reveal(){
     +(p?`<div class="${p.right?'':'miss'}"><h3>One prompt, no tools</h3><strong>${mark(p.right)}</strong><p>${esc(p.cause)}</p></div>`:'<div><h3>One prompt, no tools</h3><strong>Right</strong><p>Its written answer was cut short in the saved log, but the scorer marked it right.</p></div>');
   $('proof').innerHTML=g.evidence.map(e=>`<li>${esc(e.shows)} <code>${esc(e.ref)}</code></li>`).join('');
   $('end').hidden=false;$('reveal').hidden=true;
+  if(map)map.cause(a.services||[]);
 }
 
 function open(i){
-  now=cases[i];shown=3;guess=null;
+  now=cases[i];shown=3;guess=null;stop();
   $('pick').innerHTML=cases.map((c,j)=>`<button data-i="${j}" aria-pressed="${j===i}" aria-label="Incident ${j+1}: ${esc(c.reported)}">${j+1}</button>`).join('');
   $('which').textContent=`Incident ${i+1} of ${cases.length}. What people reported:`;
   $('reported').textContent=now.reported;
   $('ctitle').textContent=now.chart.title;
   $('alerts').innerHTML=now.alerts.map(a=>`<li><time>${clock(a.at)}</time><span>${esc(a.title)}</span></li>`).join('');
   $('deploys').innerHTML=now.deploys.map(d=>`<li><time>${clock(d.at)}</time><span>${esc(d.service)}: ${esc(d.summary)}</span></li>`).join('');
-  $('intro').textContent=`It had ${now.logs.toLocaleString('en-US')} log lines to search and could look but not change anything. It took ${now.steps.length} steps.`;
+  $('intro').textContent=`Each step also lights up the service it looked at on the map. It had ${now.logs.toLocaleString('en-US')} log lines to search and could look but not change anything. It took ${now.steps.length} steps.`;
   $('end').hidden=true;$('reveal').hidden=false;
-  drawChart();drawGuess();drawSteps();
+  if(map){map.cause([]);map.look(null)}
+  drawChart();drawGuess();drawSteps();setTime(100,true);
 }
 
 $('pick').addEventListener('click',e=>{const b=e.target.closest('button');if(b){open(+b.dataset.i);$('pick').children[b.dataset.i].focus()}});
@@ -214,7 +241,9 @@ $('opts').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)
 $('next').addEventListener('click',()=>{shown++;drawSteps()});
 $('all').addEventListener('click',()=>{shown=now.steps.length;drawSteps()});
 $('reveal').addEventListener('click',reveal);
-fetch('data.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{cases=d;open(0);const ro=new ResizeObserver(()=>drawChart());ro.observe($('chart'))})
+$('play').addEventListener('click',()=>playing?stop():play());
+$('scrub').addEventListener('input',e=>{stop();setTime(+e.target.value)});
+fetch('data.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{cases=d;open(0);if(!matchMedia('(prefers-reduced-motion:reduce)').matches){setTime(48,true);play()}const ro=new ResizeObserver(()=>drawChart());ro.observe($('chart'))})
   .catch(()=>{$('reported').textContent='The incidents could not be loaded. Try refreshing the page.'});
 }
 </script>

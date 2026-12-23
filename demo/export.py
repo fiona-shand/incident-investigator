@@ -16,6 +16,7 @@ from evidence_server.store import CaseStore
 from lab.hard import CASES, answer_to, find_case
 
 ROWS = 5
+EVERY = 2  # minutes between points on the map
 CHARTS = {  # what the customer in the report would have noticed; everything else shows failing pages
     "hard-03": ("accounts", "p95_ms", "Slowest account pages, in milliseconds"),
     "hard-05": ("checkout", "p95_ms", "Slowest checkouts, in milliseconds"),
@@ -52,6 +53,29 @@ def show(store: CaseStore, tool: str, asked: dict) -> dict:
     return {"total": found["total"], "rows": rows if tool.startswith("list_") else rows[:ROWS]}
 
 
+def trouble(store: CaseStore) -> dict[str, list[float | None]]:
+    """How unhealthy each service was over time, from 0 to 1, compared with its first twenty minutes.
+
+    It is the worse of two things: requests failing or refused, and requests being slower than usual.
+    None means the metrics are missing.
+    """
+    heat = {}
+    for service, series in store.metrics.items():
+        failing = [a["value"] + b["value"] for a, b in zip(series["failure_rate"], series["rejection_rate"])]
+        slow = [point["value"] or 0 for point in series["p95_ms"]]
+        usual_failing, usual_slow = sum(failing[:20]) / 20, max(1, sum(slow[:20]) / 20)
+        points = []
+        for start in range(0, 120, EVERY):
+            f, s = failing[start:start + EVERY], slow[start:start + EVERY]
+            if not f:
+                points.append(None)
+                continue
+            worse = max(sum(f) / len(f) - usual_failing, (sum(s) / len(s) / usual_slow - 1.5) / 6)
+            points.append(round(min(1, max(0, worse)), 2))
+        heat[service] = points
+    return heat
+
+
 def export(folder: Path) -> list[dict]:
     demo = []
     for name, case in CASES.items():
@@ -68,6 +92,7 @@ def export(folder: Path) -> list[dict]:
             "id": name, "reported": case.reported, "logs": len(store.logs), "answer": answer,
             "chart": {"title": title, "metric": metric,
                       "values": [point["value"] or 0 for point in store.metrics[service][metric]]},
+            "heat": trouble(store),
             "alerts": [{"at": minute(a["time"]), "ref": a["ref"], "title": a["title"]} for a in store.alerts],
             "deploys": [{"at": minute(d["time"]), "ref": d["ref"], "service": d["service"],
                          "summary": d["summary"]} for d in store.deploys],

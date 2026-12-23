@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How I tested the agent</title>
+<meta name="claude:search" content="Eval results for an AI agent that investigates software incidents, compared with a single prompt. Charts with likely ranges for four runs, a case-by-case grid of right and wrong answers, the decisions behind the test, mistakes found on the way, and guardrails with the tests that prove them. Navy and magenta. Also: AI evaluation case study, agent versus prompt comparison, portfolio write-up.">
+<meta name="description" content="My AI agent tied with a single prompt. How the test was designed, what went wrong, and what I changed.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<style>
+.row{display:grid;gap:4px 24px;padding:16px 0;border-top:1px solid #2c4180}
+@media(min-width:800px){.row{grid-template-columns:minmax(0,4fr) minmax(0,7fr);align-items:center}}
+.row b{font-size:18px}.row svg{display:block;width:100%;height:78px;overflow:visible}
+.key2{display:flex;flex-wrap:wrap;gap:4px 22px;font-size:14px;color:#c9d4f5}.key2 i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:7px;vertical-align:-1px}
+</style>
+<header class="band dark"><div class="in">
+  <nav aria-label="Main"><a href="https://www.linkedin.com/in/fiona-shand">Fiona Shand</a><a href="index.html">Demo</a><a href="results.html" aria-current="page">How I tested it</a><a href="https://github.com/fiona-shand/incident-investigator">Code</a></nav>
+  <h1>My agent tied with a single prompt</h1>
+  <p>I built an agent that uses tools to investigate broken software. Then I gave the same evidence to one well-written prompt with no tools, to see if the agent was worth it. It got 34 of 36 right. The prompt got 33.</p>
+  <p>The rules, set before the run, say a tie means using the simpler option. So for these incidents, that's the prompt.</p>
+  <div id="runs"></div>
+  <div class="key2"><span><i style="background:#ff5c98"></i>Agent with tools</span><span><i style="background:#8fa3dd"></i>One good prompt</span><span>Lines show how far luck could move each score (95% range)</span></div>
+</div></header>
+
+<style>
+#tabs{display:flex;gap:8px;padding-bottom:4px}#tabs button{flex:none}
+#tabs button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grid li{display:grid;grid-template-columns:minmax(0,1fr) 84px 84px;gap:4px 14px;padding:12px 0;border-top:1px solid var(--line);align-items:center}
+.grid .hd{font-weight:600;border:0;padding-bottom:4px}
+.dots{display:flex;gap:7px}.dots i{width:18px;height:18px;border-radius:50%;background:var(--c);border:3px solid var(--c)}.dots .no{background:transparent}
+.grid .why{grid-column:1/-1;font-size:14px;color:var(--soft)}
+</style>
+<main>
+<section class="band"><div class="in">
+  <h2>Every case, right and wrong</h2>
+  <p>A full circle is a right answer, and an empty one is a miss. Right means the correct kind of cause and the correct service, checked by plain code, not by another AI.</p>
+  <div class="scroll" id="tabs" role="group" aria-label="Choose a run"></div>
+  <p id="about" class="soft"></p>
+  <ul class="grid" id="grid"></ul>
+</div></section>
+
+<style>
+.wash{background:var(--wash)}
+.calls{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:28px 36px}
+.calls div{border-top:4px solid var(--ink);padding-top:14px}
+</style>
+<section class="band wash"><div class="in">
+  <h2>The decisions that made it a fair test</h2>
+  <div class="calls">
+    <div><h3>A rival that was hard to beat</h3><p>The prompt got the same model and rules, every alarm and release, and a summary of every kind of error. Beating a weak opponent would prove nothing.</p></div>
+    <div><h3>An easy test, thrown out</h3><p>Both sides got 10 of 10 on the first ten incidents. That looked great and proved nothing, so twelve harder ones replaced them: two hours each, about 32,000 log lines, and at least twelve harmless releases as distractions.</p></div>
+    <div><h3>Rules before results</h3><p>What counts as a win, a tie and a loss went into the repo before the hard run. So did the prediction for the follow-up, which turned out to be wrong.</p></div>
+    <div><h3>Reading the failures, not just the score</h3><p>The first hard run scored 27 and 30. Reading the misses showed two faults in the test itself. They were fixed for both sides, no incident was changed, and the bad run stays on record.</p></div>
+    <div><h3>Cheap enough to repeat</h3><p>A lighter model took each run from about 9 cents to about half a cent, so every incident could run three times instead of once.</p></div>
+    <div><h3>Stopping when more runs wouldn't help</h3><p>Rerunning the same twelve incidents until one side wins would only be fooling ourselves. The next step is incidents written by someone else.</p></div>
+  </div>
+</div></section>
+
+<section class="band"><div class="in">
+  <h2>What went wrong</h2>
+  <div class="calls">
+    <div><h3>The form broke good answers</h3><p>The light model garbled whatever came after a long text field, so 7 of 15 misses were rejected forms, not wrong answers. Moving the long text to the end fixed it.</p></div>
+    <div><h3>The AI got blamed for bad formatting</h3><p>27 runs were marked down for bad evidence. The references were real, but extra numbers were printed beside them and the model copied those too.</p></div>
+    <div><h3>The guess about the tie was wrong</h3><p>The guess was that a ready-made error summary did the work. It was taken away from both sides, and the scores barely moved: 32 and 33.</p></div>
+  </div>
+</div></section>
+
+<style>
+.guard{width:100%;border-collapse:collapse}.guard th,.guard td{text-align:left;vertical-align:top;padding:12px 16px 12px 0;border-top:1px solid var(--line)}
+.guard th{border:0;font-weight:600}
+@media(max-width:700px){.guard thead{display:none}.guard tr{display:grid;gap:2px;padding:12px 0;border-top:1px solid var(--line)}.guard td{border:0;padding:0}.guard td:first-child{font-weight:600}}
+</style>
+<section class="band wash"><div class="in">
+  <h2>What keeps the agent safe</h2>
+  <table class="guard"><thead><tr><th>What could go wrong</th><th>What stops it</th><th>How I know</th></tr></thead><tbody>
+    <tr><td>It changes something</td><td>It gets six read-only tools. Everything else is switched off.</td><td>A test checks which tools are really sent to the model.</td></tr>
+    <tr><td>It makes up evidence</td><td>Every reference must exist and must have been shown to it.</td><td>A test feeds it a fake one and checks it's caught.</td></tr>
+    <tr><td>It runs too long or costs too much</td><td>A limit on steps and a limit on spending.</td><td>One test for each limit.</td></tr>
+    <tr><td>Text in the logs gives it orders</td><td>It's told that logs are data, and it couldn't do harm anyway.</td><td>One incident plants fake orders. It ignored them in all nine runs, but that's one wording of one trick.</td></tr>
+  </tbody></table>
+  <p>These run on every change to the code, using a scripted stand-in for the AI, so they're free.</p>
+</div></section>
+
+<section class="band"><div class="in">
+  <h2>What this doesn't show</h2>
+  <p>The hard incidents are simulated, and were written alongside the agent with Claude's help, so they aren't independent. Twelve is a small number. It has never been connected to a real company's systems. I'd want incidents from other people before trusting either score.</p>
+</div></section>
+
+<section class="band dark"><div class="in">
+  <h2>How it's built</h2>
+  <p>Python, the Claude Agent SDK, a custom Model Context Protocol (MCP) server for the evidence, FastAPI and Postgres for the first ten incidents, and GitHub Actions for tests and evals. The map on the demo page is three.js, with no framework.</p>
+  <div class="links"><a class="btn go" href="index.html">Try the demo</a><a class="btn" href="https://github.com/fiona-shand/incident-investigator">Read the code</a><a class="btn" href="https://github.com/fiona-shand/incident-investigator/blob/main/docs/eval-decisions.md">Rules and predictions</a><a class="btn" href="https://www.linkedin.com/in/fiona-shand">Get in touch on LinkedIn</a></div>
+  <p>Built by Fiona Shand with Claude's help.</p>
+</div></section>
+</main>
+
+<script>
+{
+const $=id=>document.getElementById(id),esc=v=>String(v).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const small=['Payments release breaks checkout','Database limit too low','Missing database index','Expired card-company key','Slow card company','Memory leak','Too many retries','Full disk','Nothing wrong, just busy','Key logs missing'];
+const words={bad_deploy:'bad release',config_limit:'limit too low',missing_index:'missing index',retry_storm:'too many retries',not_enough_evidence:'not enough evidence',cause_found:'a cause',no_fault:'nothing wrong',other:'something else'};
+const plain=t=>t.replace(/[a-z]+(_[a-z]+)+|\bother\b/g,w=>words[w]||w).replace(/no report/g,'its form was rejected');
+let data,pick=2;
+function drawRuns(){
+  $('runs').innerHTML=data.runs.map((r,i)=>`<div class="row"><div><b>${esc(r.title)}</b><p>${esc(r.about)}</p></div><svg data-i="${i}" role="img" aria-label="Agent ${r.agent.right} of ${r.agent.of}, prompt ${r.prompt.right} of ${r.prompt.of}"></svg></div>`).join('');
+  for(const svg of $('runs').querySelectorAll('svg')){
+    const r=data.runs[svg.dataset.i],w=svg.clientWidth,room=w-92,x=v=>4+(v-.5)/.5*(room-12);
+    svg.setAttribute('viewBox',`0 0 ${w} 78`);
+    svg.innerHTML=[.5,.75,1].map(v=>`<line x1="${x(v)}" x2="${x(v)}" y1="0" y2="58" stroke="#2c4180"/><text x="${x(v)}" y="75" font-size="13" fill="#c9d4f5" text-anchor="${v===.5?'start':'middle'}">${v*100}%</text>`).join('')
+      +[['agent','#ff5c98',16],['prompt','#8fa3dd',42]].map(([k,c,y])=>`<line x1="${x(Math.max(.5,r[k].low))}" x2="${x(r[k].high)}" y1="${y}" y2="${y}" stroke="${c}" stroke-width="4" stroke-linecap="round" opacity=".5"/><circle cx="${x(r[k].right/r[k].of)}" cy="${y}" r="8" fill="${c}"/><text x="${w}" y="${y+5}" text-anchor="end" font-size="15" font-weight="600" fill="#fff">${r[k].right} of ${r[k].of}</text>`).join('');
+  }
+}
+const dots=(s,c)=>`<span class="dots" style="--c:var(--${c})" role="img" aria-label="${s.right} of ${s.of} right">${Array.from({length:s.of},(_,i)=>`<i class="${i<s.right?'':'no'}"></i>`).join('')}</span>`;
+function drawGrid(){
+  const r=data.runs[pick];
+  $('tabs').innerHTML=data.runs.map((x,i)=>`<button data-i="${i}" aria-pressed="${i===pick}">${esc(x.title)}</button>`).join('');
+  $('about').textContent=`${r.about}. Agent ${r.agent.right} of ${r.agent.of}, prompt ${r.prompt.right} of ${r.prompt.of}.`;
+  $('grid').innerHTML='<li class="hd"><span>What people reported</span><span>Agent</span><span>Prompt</span></li>'+r.cases.map((c,i)=>{
+    const why=[c.agent.why&&'Agent: '+plain(c.agent.why),c.prompt.why&&'Prompt: '+plain(c.prompt.why)].filter(Boolean).join('. ');
+    return`<li><span>${esc(data.reported[c.id]||small[i])}</span>${dots(c.agent,'hot')}${dots(c.prompt,'cool')}${why?`<span class="why">${esc(why)}.</span>`:''}</li>`}).join('');
+}
+$('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b){pick=+b.dataset.i;drawGrid();$('tabs').children[pick].focus()}});
+fetch('results.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{data=d;drawRuns();drawGrid();let w=innerWidth;addEventListener('resize',()=>{if(innerWidth!==w){w=innerWidth;drawRuns()}})})
+  .catch(()=>{$('about').textContent='The results could not be loaded. They are also in the repo, under evals/results.'});
+}
+</script>
+</body>
+</html>
