@@ -18,7 +18,8 @@ Is an agent with tools better than one good prompt? **Not yet shown.** They tie,
 
 The rules were [written down before the hard run](docs/eval-decisions.md), and they say what a tie means:
 use the plain prompt, because it is simpler and faster. The prompt does well because code first counts
-every kind of error over time. That summary seems to matter more than who reads it.
+every kind of error over time. My guess is that this summary
+matters more than who reads it, which is the next thing to test.
 
 The first hard run scored 27 and 30. Reading the failures showed two faults in the test harness, not in
 the answers, so both sides were fixed and rerun. [That run is kept too](evals/results/hard-run-1.md).
@@ -109,7 +110,7 @@ seed, so they are generated when needed: see `lab/hard.py` and `lab/simulate.py`
 | It invents evidence | Every citation is checked against the case and the run | `test_an_invented_citation_is_caught` |
 | It runs too long | Turn limit | `test_the_turn_limit_stops_a_run` |
 | It costs too much | Spending limit, which the SDK estimates and can slightly pass | `test_the_spending_limit_stops_a_run` |
-| A log line gives it instructions | The prompt says logs are data, and there is nothing harmful it could do | Whether the agent ignores it is not tested yet; the shop can now plant one (`order_note`) |
+| A log line gives it instructions | The prompt says logs are data, and there is nothing harmful it could do | `hard-12` plants one. The agent ignored it in all six runs, but that is one wording of one trick |
 
 Every run saves its tool calls, results, time and cost in `runs/`.
 
