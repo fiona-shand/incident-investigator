@@ -8,7 +8,7 @@
 | 2. Measure | Ten tuning cases, a scorer and a baseline; first score saved in `evals/results/` | Built; **first real run needed** |
 | 3. Improve | The most common failure is fixed, and both scores are kept | After step 2 |
 | 4. Final score | The agent is frozen, then run three times on each of 20 held-back cases | Needs the 20 cases |
-| 5. Publish | README leads with results and a demo; "Where it fails" covers three real misses; Claude skill | Last |
+| 5. Publish | README leads with results and a demo; "Where it fails" covers three real misses | Last; the Claude skill is written |
 
 ## What needs a person
 

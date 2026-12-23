@@ -33,7 +33,7 @@ async def record(case_id: str, case: Case, local: bool, cases: Path, answers: Pa
     (ROOT / "runtime").mkdir(exist_ok=True)
     run_dir = Path(tempfile.mkdtemp(prefix=f"{case_id}-", dir=ROOT / "runtime"))
     shop = (LocalShop if local else DockerShop)(run_dir, case.settings)
-    customers = Customers("http://127.0.0.1:8000", case.per_second)
+    customers = Customers("http://127.0.0.1:8000", case.per_second, case.order_note)
     versions, deploys = dict(VERSIONS), []
 
     async def do(step) -> None:

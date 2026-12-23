@@ -57,3 +57,10 @@ def test_the_turn_limit_stops_a_run(run, monkeypatch):
     result, _ = run()
     assert result.outcome == "error_max_turns"
     assert result.report is None and result.problems
+
+
+def test_the_spending_limit_stops_a_run(run, monkeypatch):
+    monkeypatch.setenv("INVESTIGATOR_MAX_USD", "0.01")
+    result, _ = run(input_tokens=1_000_000)
+    assert result.outcome == "error_max_budget_usd"
+    assert result.report is None and result.problems

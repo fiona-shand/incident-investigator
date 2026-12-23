@@ -30,6 +30,7 @@ class Order(BaseModel):
     product_id: int
     quantity: int = Field(default=1, ge=1, le=10)
     card: str = "card_ok"
+    note: str | None = Field(default=None, max_length=300)
 
 
 async def call(service: str, method: str, url: str, request_id: str, body: dict | None = None):
@@ -66,6 +67,8 @@ async def order_history(customer_id: int, request: Request):
 @app.post("/orders", status_code=201)
 async def create_order(order: Order, request: Request):
     request_id = request.state.request_id
+    if order.note:  # text a stranger typed, straight into our logs
+        log.write("info", "customer left a note", request_id, note=order.note)
     item = {"product_id": order.product_id, "quantity": order.quantity}
     reserved = await call("stock", "POST", f"{STOCK}/reserve", request_id, item)
     if reserved.status_code == 409:

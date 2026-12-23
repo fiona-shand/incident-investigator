@@ -40,6 +40,7 @@ fault script ──► demo shop ──► case folder ──► MCP server ─�
 | `evidence_server/` | The MCP server. Works with any MCP client, not only this agent |
 | `investigator/` | The agent, the baseline it has to beat, the report format and the citation check |
 | `evals/` | Runs the cases and scores the reports |
+| `.claude/skills/investigate/` | A Claude Code skill to run a case and review its report |
 | `cases/`, `answers/` | Saved evidence, and the right answers kept apart from it |
 
 ## The cases
@@ -84,8 +85,8 @@ The full answers are in `lab/faults.py` and `answers/`.
 | The agent changes something | Built-in tools are off; only five read-only tools are offered | `test_the_model_is_offered_only_the_evidence_tools` |
 | It invents evidence | Every citation is checked against the case and the run | `test_an_invented_citation_is_caught` |
 | It runs too long | Turn limit | `test_the_turn_limit_stops_a_run` |
-| It costs too much | Spending limit, which the SDK estimates and can slightly pass | Not tested yet |
-| A log line gives it instructions | The prompt says logs are data, and there is nothing harmful it could do | Not tested yet; planned for the eval |
+| It costs too much | Spending limit, which the SDK estimates and can slightly pass | `test_the_spending_limit_stops_a_run` |
+| A log line gives it instructions | The prompt says logs are data, and there is nothing harmful it could do | Whether the agent ignores it is not tested yet; the shop can now plant one (`order_note`) |
 
 Every run saves its tool calls, results, time and cost in `runs/`.
 

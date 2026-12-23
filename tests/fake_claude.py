@@ -14,7 +14,8 @@ REPORT_TOOL = "StructuredOutput"
 
 
 class FakeClaude:
-    def __init__(self, invented_ref: str | None = None):
+    def __init__(self, invented_ref: str | None = None, input_tokens: int = 100):
+        self.input_tokens = input_tokens
         self.invented_ref = invented_ref
         self.offered_tools: set[str] = set()
         fake = self
@@ -88,12 +89,11 @@ class FakeClaude:
                                   {"ref": self.invented_ref or log_ref, "shows": "a rejected charge"}])]
         return [{"type": "text", "text": "Done."}]
 
-    @staticmethod
-    def message(body, blocks):
+    def message(self, body, blocks):
         used_tool = any(block["type"] == "tool_use" for block in blocks)
         return {"id": f"msg_{uuid.uuid4().hex}", "type": "message", "role": "assistant", "model": body["model"],
                 "content": blocks, "stop_reason": "tool_use" if used_tool else "end_turn",
-                "stop_sequence": None, "usage": {"input_tokens": 100, "output_tokens": 10}}
+                "stop_sequence": None, "usage": {"input_tokens": self.input_tokens, "output_tokens": 10}}
 
     def events(self, body, blocks):
         message = self.message(body, blocks)

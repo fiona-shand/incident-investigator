@@ -36,6 +36,7 @@ class Case:
     per_second: float = 8
     settings: dict = field(default_factory=dict)  # service -> settings it starts with
     lose_evidence: tuple | None = None  # (service, seconds): drop its logs and metrics from then on
+    order_note: str | None = None  # some customers type this into their order, and web logs it
 
 
 def cause(category: str, services: list[str], explanation: str) -> dict:
