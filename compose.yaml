@@ -1,0 +1,44 @@
+# The demo shop: three services and a database. Local use only (ports bind to 127.0.0.1).
+x-service: &service
+  build: .
+  image: incident-investigator-shop
+  volumes: ["${SHOP_LOG_DIR:-./runtime/logs}:/logs"]
+
+x-env: &env
+  HOST: 0.0.0.0
+  LOG_DIR: /logs
+  DATABASE_URL: postgresql://shop:shop@db:5432/shop
+  PAYMENTS_URL: http://payments:8001
+  STOCK_URL: http://stock:8002
+
+services:
+  db:
+    image: postgres:16-alpine
+    environment: {POSTGRES_USER: shop, POSTGRES_PASSWORD: shop, POSTGRES_DB: shop}
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U shop"]
+      interval: 2s
+      retries: 20
+  payments:
+    <<: *service
+    command: payments
+    ports: ["127.0.0.1:8001:8001"]
+    environment:
+      <<: *env
+      SERVICE_VERSION: "${PAYMENTS_VERSION:-1.4.1}"
+  stock:
+    <<: *service
+    command: stock
+    ports: ["127.0.0.1:8002:8002"]
+    environment:
+      <<: *env
+      SERVICE_VERSION: "${STOCK_VERSION:-2.3.0}"
+    depends_on: {db: {condition: service_healthy}}
+  web:
+    <<: *service
+    command: web
+    ports: ["127.0.0.1:8000:8000"]
+    environment:
+      <<: *env
+      SERVICE_VERSION: "${WEB_VERSION:-3.1.0}"
+    depends_on: [payments, stock]

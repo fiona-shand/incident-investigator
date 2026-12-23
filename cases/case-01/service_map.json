@@ -1,0 +1,23 @@
+{
+ "web": {
+  "description": "Customer-facing shop and checkout",
+  "calls": [
+   "stock",
+   "payments"
+  ]
+ },
+ "payments": {
+  "description": "Charges cards",
+  "calls": []
+ },
+ "stock": {
+  "description": "Products and stock levels",
+  "calls": [
+   "database"
+  ]
+ },
+ "database": {
+  "description": "Postgres",
+  "calls": []
+ }
+}

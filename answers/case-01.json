@@ -1,0 +1,6 @@
+{
+  "status": "cause_found",
+  "category": "bad_deploy",
+  "service": "payments",
+  "explanation": "Payments 1.5.0 requires amount_minor, but web still sends amount_cents, so payments rejects every charge and checkout fails."
+}

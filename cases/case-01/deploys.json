@@ -1,0 +1,16 @@
+[
+ {
+  "time": "2026-12-23T01:04:09.127+00:00",
+  "service": "stock",
+  "from_version": "2.3.0",
+  "to_version": "2.3.1",
+  "summary": "Update base image and dependencies"
+ },
+ {
+  "time": "2026-12-23T01:04:39.965+00:00",
+  "service": "payments",
+  "from_version": "1.4.1",
+  "to_version": "1.5.0",
+  "summary": "Align money fields with the shared style guide"
+ }
+]
